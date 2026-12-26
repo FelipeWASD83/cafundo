@@ -105,12 +105,14 @@ def best_ones(q, items, level_of):
 
 def reviews():
     """`id: command; command`. Commands: top=A,B,C (order of the first ones), tie=2, trap=A or trap=-, 10=A,B 30= 60= 85= 100=, drop=A,B,
-    add=A|points|other forms|what it is, name=Old>New, form=A>x,y, noform=A>x,y, nope=A>why, noreverse, lead=x,y, level=2, out."""
+    add=A|points|other forms|what it is (+points: only if it was not there), name=Old>New, form=A>x,y, noform=A>x,y, nope=A>why, noreverse, lead=x,y, level=2, out."""
     out = defaultdict(list)
     for p in sorted(REVIEW.glob("*.txt")):
         for line in p.read_text(encoding="utf-8").splitlines():
             if line.strip() and not line.startswith("#"):
                 qid, _, rest = line.partition(":")
+                if p.stem in ("cego", "formas"):
+                    rest = re.sub(r"(add=[^|;]+\|)(\d)", r"\1+\2", rest)
                 out[qid.strip()] += [c.strip() for c in rest.split(";;") if c.strip()]
     return out
 
@@ -231,13 +233,15 @@ def build(q):
             cells = (arg.split("|") + ["", "", ""])[:4]
             if find(items, cells[0]):
                 it = find(items, cells[0])
+                if it["score"] > -8.9 and cells[1].startswith("+"):
+                    cells[1] = ""
             else:
                 it = {"name": cells[0], "forms": [], "what": "", "from": ["review"], "page": "", "score": -9.0, "pride": 2, "smart": 0, "crowd": 0, "judge": 0}
                 items.append(it)
             it["forms"] += [f for f in cells[2].split(",") if f]
             it["what"] = cells[3] or it["what"]
             if cells[1]:
-                extra.append((it["name"], int(cells[1])))
+                extra.append((it["name"], int(cells[1].lstrip("+"))))
         elif name == "nope":
             who, why = arg.split(">")
             nope[who] = why
@@ -406,6 +410,10 @@ def build(q):
         out["lead"] = lead
     out["sources"] = [dict(zip(("name", "url", "date", "license"), SOURCES[k])) for k in kinds]
     out["nope"] = sorted(nope.items())
+    # A comma inside a name would split the lists on the way here, so it travels as two spaces.
+    for a in answers:
+        name = re.sub(r" {2,}", ", ", a[0].strip())
+        a[0] = name[:1].upper() + name[1:] if a[0] != a[0].strip() else name
     out["answers"] = answers
     out["tail"] = tail
     return out, notes, items

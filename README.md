@@ -31,7 +31,7 @@ Os Achados guardam a sequência, os recordes, as médias e as respostas mais rar
 
 ## Teclas
 
-Tudo funciona só com o teclado, só com o mouse ou só com o controle (menos escrever a resposta, que é do teclado).
+Tudo funciona só com o teclado, só com o mouse nos menus ou só com o controle, que abre um teclado na tela.
 
 | Tecla | O que faz |
 |---|---|

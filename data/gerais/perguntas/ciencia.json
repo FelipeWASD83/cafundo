@@ -246,7 +246,7 @@
   ["Telúrio", 85, "", "Elemento usado em ligas metálicas e em painéis solares", ""],
   ["Solda de estanho e prata", 85, "", "Material de soldagem usado em eletrônica e encanamentos", ""],
   ["Solda de estanho e cobre", 85, "", "Material de soldagem sem chumbo usado em eletrônica", ""],
-  ["Solda de estanho  prata e cobre", 85, "", "Material de soldagem sem chumbo usado em circuitos eletrônicos", ""],
+  ["Solda de estanho, prata e cobre", 85, "", "Material de soldagem sem chumbo usado em circuitos eletrônicos", ""],
   ["Ferro fundido branco", 85, "", "Tipo de ferro fundido com superfície dura e resistente ao desgaste", ""],
   ["Ferro fundido nodular", 85, "", "Ferro fundido com grafite arredondado, usado em peças resistentes", ""],
   ["Ferro fundido maleável", 85, "", "Ferro fundido que pode ser tratado para ganhar ductilidade", ""],

@@ -1,0 +1,27 @@
+# Fontes
+
+Cada pergunta guarda, no próprio arquivo de dados, as fontes da lista dela, com data e licença. Aqui está o resumo, sem dizer quais são as perguntas.
+
+| Grupo | Perguntas | Respostas |
+|---|---|---|
+| Gerais | 432 | 113.990 |
+| Futebol | 56 | 12.722 |
+| Anime | 55 | 14.263 |
+| Jogos | 55 | 18.874 |
+| Bíblia | 52 | 9.518 |
+
+| Fonte | Perguntas que usam | Colhida em | Licença |
+|---|---|---|---|
+| Lista feita com modelos de linguagem e revisada | 628 | 25/12/2026 | própria |
+| [Wikipédia em português (artigos e listas)](https://dumps.wikimedia.org/ptwiki/20261201/) | 600 | 01/12/2026 | CC BY-SA 4.0 |
+| [Títulos da Wikipédia em inglês (nomes estrangeiros)](https://dumps.wikimedia.org/enwiki/latest/) | 526 | 26/12/2026 | CC BY-SA 4.0 |
+| [Wikcionário em português](https://dumps.wikimedia.org/ptwiktionary/20261201/) | 45 | 01/12/2026 | CC BY-SA 4.0 |
+| [STEPBible TIPNR, com nomes de NTLH, NAA, ARA, ARC e NVI](https://github.com/STEPBible/STEPBible-Data) | 39 | 25/12/2026 | CC BY 4.0 |
+| [VERO, dicionário ortográfico do LibreOffice](https://pt-br.libreoffice.org/projetos/vero) | 28 | 25/12/2026 | LGPLv3 ou MPL |
+| [IBGE, localidades e população estimada](https://servicodados.ibge.gov.br/) | 22 | 25/12/2026 | dados públicos, uso livre com citação |
+
+Os nomes da Bíblia também foram conferidos com os de um projeto pessoal de árvore bíblica, só lendo. Os nomes das espécies de Pokémon vêm da [PokéAPI](https://pokeapi.co) (26/12/2026, licença BSD de 3 cláusulas).
+
+**Como a raridade foi estimada.** Uma simulação de brasileiros de idades, regiões e gostos diferentes respondendo com pressa, visitas da Wikipédia em português, frequência da palavra em português do Brasil, população no caso de cidade, e uma revisão pergunta por pergunta. É estimativa, não pesquisa com gente.
+
+**O resto.** As letras são Jersey 10, 15 e 25, do Soft Type Project (github.com/scfried/soft-type-jersey), licença SIL OFL 1.1 (o texto está na pasta `fontes`). Desenhos, sons e música foram feitos para o jogo.

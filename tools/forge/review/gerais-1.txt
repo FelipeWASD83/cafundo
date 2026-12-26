@@ -62,3 +62,4 @@ palavra-v: 100=Viés,Verve,Vetor
 parente: 100=Concunhado,Trisavô,Consogro,Tio-avô,Tataravô,Bisneto;; nope=Padrinho>é de batismo ou de casamento: pode nem ser da família
 universidade: 100=Universidade Federal da Integração Latino-Americana,Instituto Tecnológico de Aeronáutica,Universidade Federal do Recôncavo da Bahia
 bicho-l: 85=Leontopithecus rosalia,Leopardus wiedii,Leontopithecus chrysomelas,Leopardus pardalis
+celular: noform=Bang & Olufsen>B&O

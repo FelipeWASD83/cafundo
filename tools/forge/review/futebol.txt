@@ -147,3 +147,5 @@ fut-idolo-sp: add=Calleri|60|Jonathan Calleri|
 fut-real-barca: form=Jude Bellingham>Bellingham;; form=Thomas Gravesen>Gravesen
 fut-escandalo: add=Dodô|60||;; add=Kleber Gladiador|30|Kleber|;; add=Souza|60|Souza Caveirão|;; add=Kerlon Foquinha|60|Kerlon,Foquinha|
 fut-marca: add=Rafamania|85||
+fut-mascote: drop=Papagaio
+fut-marca: drop=Continental

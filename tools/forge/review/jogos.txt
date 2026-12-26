@@ -33,3 +33,5 @@ jog-criador: add=Baiano|30||
 jog-filme: form=Cyberpunk 2077>Cyberpunk
 jog-estrategia: drop=Project Rene
 jog-mundo: drop=Stranger Than Heaven
+jog-item: drop=Pistola M6D
+jog-tiro: drop=Dino Crisis
