@@ -293,13 +293,19 @@ impl World {
     pub fn play(&mut self, kit: &mut Kit, mode: Mode, inside_out: bool) {
         let kept = match &mode {
             Mode::Daily(d) | Mode::Archive(d) => self.save.daily.get(&d.to_string()).cloned(),
+            Mode::Endless(_) => self.save.endless.clone().filter(|m| m.mode == mode),
             _ => self.save.current.clone().filter(|m| m.mode == mode && m.inside_out == inside_out),
         };
         if let Some(m) = kept {
             if m.done() { self.show(kit, m, None) } else { self.begin(kit, m) }
             return;
         }
-        if !matches!(mode, Mode::Daily(_) | Mode::Archive(_)) && self.save.current.is_some() {
+        let other = match &mode {
+            Mode::Daily(_) | Mode::Archive(_) => false,
+            Mode::Endless(_) => self.save.endless.is_some(),
+            _ => self.save.current.is_some(),
+        };
+        if other {
             self.wanted = Some((mode, inside_out));
             let t = |k: &str| kit.texts.get(k);
             let texts = [t("ask.leave"), t("ask.leave.body"), t("ask.leave.yes"), t("ask.leave.no")];
@@ -317,6 +323,10 @@ impl World {
                 let guarded = pick::guarded(&self.calendar, self.today);
                 pick::choose(&self.bank, pack, inside_out, &self.save.seen, &guarded, &mut self.luck).into_iter().map(str::to_owned).collect()
             }
+            Mode::Endless(id) => {
+                let guarded = pick::guarded(&self.calendar, self.today);
+                pick::next(&self.bank, id, &[], &self.save.seen, &guarded, &mut self.luck).into_iter().map(str::to_owned).collect()
+            }
         };
         let ids: Vec<&str> = ids.iter().map(String::as_str).filter(|id| self.bank.question(id).is_some()).collect();
         if ids.is_empty() {
@@ -329,10 +339,11 @@ impl World {
     fn begin(&mut self, kit: &mut Kit, m: Match) {
         let s = Session::new(m, &self.bank, &self.save.own, self.save.options.clock);
         self.scene.inside_out = s.play.inside_out;
+        self.scene.endless = s.play.is_endless();
         self.scene.depth = s.play.points() as f32;
         self.scene.face = Face::Calm;
         self.scene.props = match &s.play.mode {
-            Mode::Pack(id) => self.bank.pack(id).map_or(vec![], |p| p.info.decor.props.iter().map(|n| format!("{id}/{n}")).collect()),
+            Mode::Pack(id) | Mode::Endless(id) => self.bank.pack(id).map_or(vec![], |p| p.info.decor.props.iter().map(|n| format!("{id}/{n}")).collect()),
             _ => vec![],
         };
         self.session = Some(s);
@@ -366,6 +377,7 @@ impl World {
             Mode::Daily(d) | Mode::Archive(d) => {
                 self.save.daily.insert(d.to_string(), s.play.clone());
             }
+            Mode::Endless(_) => self.save.endless = Some(s.play.clone()),
             _ => self.save.current = Some(s.play.clone()),
         }
         self.write();
@@ -428,6 +440,14 @@ impl World {
 
     pub fn next(&mut self, kit: &mut Kit) {
         let Some(s) = &mut self.session else { return };
+        if let (Mode::Endless(id), true) = (&s.play.mode, s.play.lamps() > 0) {
+            let guarded = pick::guarded(&self.calendar, self.today);
+            let played: Vec<String> = s.play.rounds.iter().map(|r| r.question.clone()).collect();
+            let found = pick::next(&self.bank, id, &played, &self.save.seen, &guarded, &mut self.luck);
+            if let Some(q) = found.map(str::to_owned) {
+                s.add(&self.bank, &q);
+            }
+        }
         s.next(&self.bank, &self.save.own);
         if s.phase != Phase::Over {
             self.opened();
@@ -442,6 +462,7 @@ impl World {
             Mode::Daily(d) | Mode::Archive(d) => {
                 self.save.daily.insert(d.to_string(), m.clone());
             }
+            Mode::Endless(_) => self.save.endless = None,
             _ => self.save.current = None,
         }
         self.write();
@@ -450,18 +471,20 @@ impl World {
         }
         self.sounds.push(Fx::End);
         let band = match m.points() {
+            n if m.is_endless() => ["low", "mid", "high", "top"][[300, 900, 2000].iter().filter(|least| n >= **least).count()],
             700.. => "top",
             450..700 => "high",
             200..450 => "mid",
             _ => "low",
         };
-        self.say(&format!("end.{}{band}", if m.inside_out { "rev." } else { "" }));
+        self.say(&format!("end.{}{band}", if m.is_endless() { "inf." } else if m.inside_out { "rev." } else { "" }));
         self.show(kit, m, before);
     }
 
     /// Opens the page of a finished match, on its best round.
     fn show(&mut self, kit: &mut Kit, play: Match, record: Option<u32>) {
         self.scene.inside_out = play.inside_out;
+        self.scene.endless = play.is_endless();
         self.scene.depth = play.points() as f32;
         self.scene.face = if play.points() >= 200 { Face::Joy } else { Face::Calm };
         self.scene.lamp = 1.0;
@@ -507,7 +530,7 @@ impl World {
         };
         if let Some(yes) = kit.answer("leave") {
             if let Some((mode, inside_out)) = self.wanted.take().filter(|_| yes) {
-                self.save.current = None;
+                if matches!(mode, Mode::Endless(_)) { self.save.endless = None } else { self.save.current = None }
                 self.new_match(kit, mode, inside_out);
             }
         }

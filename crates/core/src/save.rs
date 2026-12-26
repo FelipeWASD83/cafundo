@@ -16,6 +16,8 @@ pub enum Mode {
     Archive(Day),
     Free,
     Pack(String),
+    /// A hole with no bottom, with the questions of one pack: it only ends when the lamps go out.
+    Endless(String),
 }
 
 impl Mode {
@@ -26,6 +28,7 @@ impl Mode {
             Mode::Archive(_) => "arquivo".into(),
             Mode::Free => "livre".into(),
             Mode::Pack(id) => format!("pacote:{id}"),
+            Mode::Endless(id) => format!("infinito:{id}"),
         };
         if inside_out { format!("{name}:avesso") } else { name }
     }
@@ -85,8 +88,27 @@ impl Match {
         self.rounds.iter().map(Round::points).sum()
     }
 
+    pub fn is_endless(&self) -> bool {
+        matches!(self.mode, Mode::Endless(_))
+    }
+
     pub fn done(&self) -> bool {
-        self.rounds.iter().all(|r| r.done)
+        self.rounds.iter().all(|r| r.done) && (!self.is_endless() || self.lamps() == 0)
+    }
+
+    /// Lamps still burning in the hole with no bottom: a round with no answer puts one out, a relic lights one again.
+    pub fn lamps(&self) -> u32 {
+        self.lamps_after(self.rounds.len())
+    }
+
+    /// The same, counting only the first rounds.
+    pub fn lamps_after(&self, rounds: usize) -> u32 {
+        self.rounds.iter().take(rounds).filter(|r| r.done).fold(LAMPS, |left, r| match &r.given {
+            _ if left == 0 => 0,
+            None => left - 1,
+            Some(g) if g.points >= 100 => (left + 1).min(LAMPS),
+            Some(_) => left,
+        })
     }
 }
 
@@ -157,12 +179,15 @@ pub struct Save {
     pub own: Vec<Own>,
     /// Match outside the daily game left in the middle.
     pub current: Option<Match>,
+    /// The same for the hole with no bottom. Apart, so that one never costs the other.
+    pub endless: Option<Match>,
     pub last_day: Option<Day>,
     /// Lines of Bolota already said, so that they take long to come back.
     pub said: Vec<String>,
     pub tips: BTreeSet<String>,
 }
 
+pub const LAMPS: u32 = 3;
 pub const RARE_KEPT: usize = 40;
 
 impl Save {

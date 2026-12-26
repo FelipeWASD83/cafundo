@@ -57,7 +57,7 @@ fn some_rares() -> Game {
 }
 
 fn walk(hand: Hand) -> Report {
-    let makes: [fn() -> Game; 8] = [some_rares, demo::fresh, || playing(false), asking, || answered(false), result, paused, || demo::result(Mode::Daily(demo::today()), false)];
+    let makes: [fn() -> Game; 10] = [|| demo::endless("jogos", 8), || demo::endless_result("gerais"), some_rares, demo::fresh, || playing(false), asking, || answered(false), result, paused, || demo::result(Mode::Daily(demo::today()), false)];
     let mut all = Report::default();
     for mut one in std::thread::scope(|s| makes.map(|make| s.spawn(move || crawl_with(&make, WIDE, hand))).map(|t| t.join().unwrap())) {
         all.problems.append(&mut one.problems);
@@ -95,7 +95,7 @@ fn every_text_fits() {
     let mut bad = BTreeSet::new();
     for size in [WIDE, [1920.0, 1080.0]] {
         for scale in [0.8, 1.0, 1.25, 1.5, 2.0] {
-            let screens = ["menu", "play", "avesso", "asking", "answered", "answered avesso", "result", "result avesso", "pause", "pack", "packs", "reverse", "archive", "finds 0", "finds 1", "options 0", "options 1", "options 2", "options 3", "contest", "tier"];
+            let screens = ["menu", "play", "avesso", "asking", "answered", "answered avesso", "result", "result avesso", "pause", "pack", "packs", "reverse", "endless", "infinite", "infinite answered", "infinite result", "archive", "finds 0", "finds 1", "options 0", "options 1", "options 2", "options 3", "contest", "tier"];
             for screen in screens {
                 let mut g = match screen {
                     "play" => playing(false),
@@ -106,6 +106,13 @@ fn every_text_fits() {
                     "result" | "contest" | "tier" => result(),
                     "result avesso" => demo::result(Mode::Free, true),
                     "pause" => playing(false),
+                    "infinite" => demo::endless("biblia", 24),
+                    "infinite answered" => {
+                        let mut g = demo::endless("biblia", 9);
+                        g.world.react(cafundo_core::session::Event::TimeOut);
+                        g
+                    }
+                    "infinite result" => demo::endless_result("biblia"),
                     _ => demo::veteran(),
                 };
                 let (name, tab) = screen.split_once(' ').map_or((screen, 0), |(a, b)| (a, b.parse().unwrap_or(0)));
@@ -114,7 +121,7 @@ fn every_text_fits() {
                 if name == "tier" {
                     g.world.dispute = Some((6, 0));
                 }
-                if matches!(name, "pause" | "pack" | "packs" | "reverse" | "archive" | "finds" | "options" | "contest" | "tier") {
+                if matches!(name, "pause" | "pack" | "packs" | "reverse" | "endless" | "archive" | "finds" | "options" | "contest" | "tier") {
                     g.kit.open(name);
                 }
                 let mut d = Driver::new(g, size);

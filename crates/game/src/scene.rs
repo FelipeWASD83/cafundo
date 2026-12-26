@@ -10,6 +10,8 @@ pub const ROWS: usize = 360;
 /// Rows of ground for one point.
 pub const STEP: f32 = LAYER as f32 / 100.0;
 const BOTTOM: f32 = 7.0 * LAYER as f32;
+/// Rows around the place where the ground starts again.
+const SEAM: i32 = 44;
 /// Where Bolota digs, in the wide picture.
 const TRACK: i32 = 300;
 /// Row of the screen where the middle of Bolota stays during a match.
@@ -71,6 +73,8 @@ pub struct Scene {
     /// Points where Bolota is.
     pub depth: f32,
     pub inside_out: bool,
+    /// The hole with no bottom: past the last ground the first ones come back, in colours of another place.
+    pub endless: bool,
     /// Share of the lamp still there: it is the clock.
     pub lamp: f32,
     pub face: Face,
@@ -124,6 +128,7 @@ impl Scene {
             w: 860,
             depth: 0.0,
             inside_out: false,
+            endless: false,
             lamp: 1.0,
             face: Face::Calm,
             calm: false,
@@ -149,6 +154,9 @@ impl Scene {
 
     /// Row of the world where Bolota is.
     fn row(&self) -> f32 {
+        if self.endless {
+            return self.depth * STEP;
+        }
         let y = self.depth.clamp(0.0, 700.0) * STEP;
         if self.inside_out { BOTTOM - y } else { y }
     }
@@ -289,6 +297,10 @@ impl Scene {
         let left = TRACK - self.column() as i32;
         for y in 0..ROWS {
             let d = y as i32 + top;
+            if self.endless && d >= BOTTOM as i32 - SEAM {
+                self.beyond(art, out, &mut glow, y, d, left);
+                continue;
+            }
             let (source, light, row) = if d < 0 { (&art.sky, false, (ROWS as i32 + d).max(0)) } else { (&art.world, true, d.min(art.rows as i32 - 1)) };
             let row = row as usize * WIDE;
             for x in 0..w {
@@ -301,9 +313,10 @@ impl Scene {
         self.shaft(out, top);
         for (n, name) in self.props.iter().enumerate() {
             // Buried a little off the way, one at each fifth of the hole.
-            for turn in 0..4 {
+            let lap = if self.endless { (top.max(0) / (BOTTOM as i32)) * BOTTOM as i32 } else { 0 };
+            for turn in 0..if self.endless { 8 } else { 4 } {
                 let (Some(s), k) = (art.sprites.get(name), n + turn * self.props.len()) else { continue };
-                let y = 70 + k as i32 * (BOTTOM as i32 - 160) / (self.props.len() as i32 * 4) - top;
+                let y = 70 + lap + k as i32 * (BOTTOM as i32 - 160) / (self.props.len() as i32 * 4) - top;
                 let x = self.column() as i32 + if k % 2 == 0 { 96 + (k as i32 * 53) % 90 } else { -110 - (k as i32 * 37) % 50 };
                 stamp(out, &mut glow, s, x, y, false);
             }
@@ -324,6 +337,35 @@ impl Scene {
             for p in out.pixels_mut() {
                 *p = blend(*p, Color32::from_rgb(22, 9, 32), self.dim);
             }
+        }
+    }
+
+    /// One row of the ground after the last one drawn. The way starts again after the yard, which there is only one of.
+    fn beyond(&self, art: &Art, out: &mut ColorImage, glow: &mut [u8], y: usize, d: i32, left: i32) {
+        const YARD_END: i32 = LAYER as i32;
+        // The very last rows are the grass of the other side.
+        const GRASS: i32 = 30;
+        let round = BOTTOM as i32 - YARD_END;
+        let far = d - YARD_END;
+        let w = self.w;
+        for x in 0..w {
+            let column = (x as i32 + left).rem_euclid(WIDE as i32);
+            // A broken border between the last ground and the first one that comes back.
+            let edge = ((column as f32 * 0.049).sin() * 5.0 + (column as f32 * 0.123).sin() * 4.0) as i32 + rough(column / 5);
+            let near = (far + SEAM).rem_euclid(round) - SEAM;
+            let above = near < edge;
+            let lap = (far + SEAM).div_euclid(round) - i32::from(above);
+            // What is left of the last ground goes on as in a mirror, for the few rows where it passes its own end.
+            let row = if !above { YARD_END + near.max(0) } else { BOTTOM as i32 - GRASS - (near + GRASS).abs() };
+            let i = row as usize * WIDE + column as usize;
+            let p = if (edge..edge + 2).contains(&near) { Color32::from_rgb(30, 12, 24) } else { art.world[i] };
+            out.pixels_mut()[y * w + x] = match lap.rem_euclid(4) {
+                0 => p,
+                1 => blend(p, Color32::from_rgb(p.b(), p.r(), p.g()), 0.8),
+                2 => blend(p, Color32::from_rgb(p.g(), p.b(), p.r()), 0.8),
+                _ => blend(p, Color32::from_rgb(p.b(), p.g(), p.r()), 0.9),
+            };
+            glow[y * w + x] = art.glow[i];
         }
     }
 

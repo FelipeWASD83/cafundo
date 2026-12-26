@@ -1,6 +1,6 @@
 //! End of a match: the score, the seven rounds and, for the chosen one, the answers that were worth the most.
 
-use cafundo_core::bank::{Answer, Question, Tier};
+use cafundo_core::bank::{GENERAL, Answer, Question, Tier};
 use cafundo_core::save::{Mode, Round};
 use cafundo_core::score;
 use cafundo_core::session::share;
@@ -32,6 +32,8 @@ fn mode_name(p: &Page, w: &World, mode: &Mode, inside_out: bool) -> String {
         Mode::Archive(d) => format!("{} {}", p.t("book.arquivo"), d.short()),
         Mode::Free => p.t("book.livre"),
         Mode::Pack(id) => w.bank.pack(id).map_or(id.clone(), |k| k.info.name.clone()),
+        Mode::Endless(id) if id == GENERAL => format!("{}: {}", p.t("endless"), p.t("general")),
+        Mode::Endless(id) => format!("{}: {}", p.t("endless"), w.bank.pack(id).map_or(id, |k| &k.info.name)),
     };
     if inside_out { format!("{name}, {}", p.t("book.avesso")) } else { name }
 }
@@ -64,7 +66,14 @@ pub fn draw(p: &mut Page, w: &mut World) {
         Some(_) if new => p.t("result.new"),
         Some(b) => p.kit.texts.fill("result.best", &[&b.to_string()]),
     };
-    let (of, say) = (p.t("points.of"), w.say.text.clone());
+    let endless = play.is_endless();
+    let count = play.rounds.len();
+    let of = match count {
+        _ if !endless => p.t("points.of"),
+        1 => p.t("result.one"),
+        n => p.kit.texts.fill("result.questions", &[&n.to_string()]),
+    };
+    let say = w.say.text.clone();
     p.draw("score", false, |pen| {
         if big_letters {
             let plate = Rect::from_min_max(pos2(left, all.top() + 10.0), pos2(right, all.top() + 66.0));
@@ -80,7 +89,7 @@ pub fn draw(p: &mut Page, w: &mut World) {
         skin::slab(pen, plate, c.fill, INK, c.lit);
         let q = pen.painter;
         pen.text(pos2(x, plate.top() + 14.0), Align2::CENTER_TOP, cut(pen, &title, &skin::small(q), wide - 20.0), skin::small(q), c.soft);
-        pen.text(pos2(x, plate.top() + 118.0), Align2::CENTER_CENTER, play.points(), skin::huge(q, 150.0), c.text);
+        pen.text(pos2(x, plate.top() + 118.0), Align2::CENTER_CENTER, play.points(), skin::huge(q, if play.points() >= 10000 { 96.0 } else if play.points() >= 1000 { 118.0 } else { 150.0 }), c.text);
         pen.text(pos2(x, plate.top() + 196.0), Align2::CENTER_CENTER, &of, skin::small(q), c.soft);
         pen.text(pos2(x, plate.bottom() - 46.0), Align2::CENTER_CENTER, cut(pen, &line, &skin::small(q), wide - 20.0), skin::small(q), if new { if inside_out { skin::WINE } else { SUN } } else { c.text });
         if !say.is_empty() {
@@ -98,7 +107,31 @@ pub fn draw(p: &mut Page, w: &mut World) {
     let high = (bottom - top - gap * 6.0) / 7.0;
     let mut chosen = row;
     let nothing = p.t("no.answer");
-    for (n, r) in play.rounds.iter().enumerate() {
+    if endless {
+        // As many rounds as it lasted, the best ones first.
+        let mut order: Vec<usize> = (0..count).collect();
+        order.sort_by_key(|n| std::cmp::Reverse(play.rounds[*n].points()));
+        let window = Rect::from_min_max(pos2(left - 14.0, top - 8.0), pos2(middle - 20.0, bottom + 8.0));
+        p.at(window, |p| {
+            p.list("rounds", window.height(), |p| {
+                p.ui.spacing_mut().item_spacing.y = gap;
+                p.space(if gap > 8.0 { 0.0 } else { 2.0 });
+                let wide = p.ui.available_width() - 34.0;
+                for n in order {
+                    let id = format!("round{n}");
+                    let r = &play.rounds[n];
+                    let hit = p.row(|p| {
+                        p.space(14.0);
+                        p.item(&id, vec2(wide, high), |pen, rect, st| round_row(pen, w, r, &nothing, inside_out, n == row, rect, st))
+                    });
+                    if hit || p.kit.focus() == Some(id.as_str()) {
+                        chosen = n;
+                    }
+                }
+            });
+        });
+    }
+    for (n, r) in play.rounds.iter().enumerate().take(if endless { 0 } else { count }) {
         let at = Rect::from_min_size(pos2(left, top + n as f32 * (high + gap)), vec2(middle - left - 26.0, high));
         let id = format!("round{n}");
         let hit = p.at(at, |p| p.item(&id, at.size(), |pen, rect, st| round_row(pen, w, r, &nothing, inside_out, n == row, rect, st)));

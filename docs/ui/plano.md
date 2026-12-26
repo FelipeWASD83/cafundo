@@ -14,6 +14,7 @@ O jogador decide uma coisa só: que resposta escrever, e se arrisca a rara ou ga
 | Você quis dizer | qual das duas | as opções, com o relógio parado |
 | Queda | nada: é a hora do suspense | a própria resposta, e até onde o Bolota cava |
 | Entre perguntas | seguir | faixa, pontos ganhos, total |
+| Infinito | arriscar a rara, que devolve um lampião, ou garantir qualquer uma | quantos lampiões restam e o pavio, cada vez mais curto |
 
 | Item | Fixo, quando muda ou ao pedir | Onde |
 |---|---|---|
@@ -22,6 +23,7 @@ O jogador decide uma coisa só: que resposta escrever, e se arrisca a rara ou ga
 | Tempo | fixo, sem número: o pavio queima e a luz do capacete fecha | embaixo do campo e na cena inteira |
 | Segundos em número | só nos últimos cinco | ponta do pavio |
 | Rodada (1 a 7) | fixo | sete covas no alto; cada uma guarda o objeto que saiu dela |
+| Lampiões e número da pergunta (Infinito) | fixo | no lugar das sete covas |
 | Total | fixo | placa no alto da régua |
 | Profundidade e recorde | fixo | régua do lado, com o recorde marcado |
 | Motivo da recusa | quando muda | embaixo do pavio |
@@ -34,6 +36,8 @@ O jogador decide uma coisa só: que resposta escrever, e se arrisca a rara ou ga
 |---|---|---|
 | Menu (o quintal em corte) | início | Esc pergunta se quer sair |
 | Ao contrário (de onde vêm as perguntas) | menu | Esc |
+| Infinito: três regras em ícone e frase curta, e de onde vêm as perguntas | menu | Esc |
+| Mais pacotes: os que não cabem no menu | menu | Esc |
 | Pacote: quanto já viu, recorde, cavar normal ou ao contrário | menu | Esc |
 | Dias perdidos (calendário) | menu | Esc |
 | Achados (números e respostas raras) | menu | Esc |

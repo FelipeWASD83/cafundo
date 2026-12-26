@@ -115,8 +115,12 @@ pub fn pack(p: &mut Page, w: &mut World) {
     }
 }
 
+fn mode_of(id: &str) -> Mode {
+    if id == GENERAL { Mode::Free } else { Mode::Pack(id.to_owned()) }
+}
+
 /// A plate for each pack, in as many columns as fit. Gives back the chosen one.
-fn plates(p: &mut Page, w: &World, r: Rect, ids: &[String], inside_out: bool) -> Option<String> {
+fn plates(p: &mut Page, w: &World, r: Rect, ids: &[String], book: impl Fn(&str) -> String) -> Option<String> {
     let gap = 24.0;
     let columns = ((r.width() / 480.0) as usize).clamp(1, if ids.len() == 4 { 2 } else { 3 });
     let high = if w.save.options.scale > 1.3 { 128.0 } else { 200.0 };
@@ -131,8 +135,12 @@ fn plates(p: &mut Page, w: &World, r: Rect, ids: &[String], inside_out: bool) ->
                     p.space(14.0);
                     for (n, id) in group.iter().enumerate() {
                         let Some(k) = w.bank.pack(id) else { continue };
-                        let book = w.save.books.get(&if id == GENERAL { Mode::Free } else { Mode::Pack(id.clone()) }.book(inside_out)).copied().unwrap_or_default();
-                        let note = if book.matches > 0 { format!("{} {}", p.t("pack.best").to_lowercase(), book.best) } else { p.t("pack.none.short") };
+                        let book = book(id);
+                        let kept = w.save.endless.as_ref().filter(|m| m.mode.book(false) == book);
+                        let book = w.save.books.get(&book).copied().unwrap_or_default();
+                        let note = if let Some(m) = kept {
+                            p.kit.texts.fill("endless.kept", &[&m.points().to_string()])
+                        } else if book.matches > 0 { format!("{} {}", p.t("pack.best").to_lowercase(), book.best) } else { p.t("pack.none.short") };
                         let icon = icon_of(w, id);
                         let name = if id == GENERAL { p.t("general") } else { k.info.name.clone() };
                         if p.item(&format!("plate{}", line * columns + n), vec2(wide, high), |pen, rect, st| {
@@ -163,7 +171,7 @@ pub fn packs(p: &mut Page, w: &mut World) {
     let title = p.t("pack.all");
     let r = header(p, &title, 1700.0);
     let ids: Vec<String> = w.bank.packs.iter().map(|k| k.info.id.clone()).filter(|i| i != GENERAL).collect();
-    if let Some(id) = plates(p, w, r, &ids, false) {
+    if let Some(id) = plates(p, w, r, &ids, |id| mode_of(id).book(false)) {
         w.pack = id;
         p.kit.open("pack");
     }
@@ -185,8 +193,43 @@ pub fn reverse(p: &mut Page, w: &mut World) {
         y = pen.text(pos2(r.left(), plate.bottom() + 28.0), Align2::LEFT_TOP, &pick, skin::body(pen.painter), PAPER).bottom() + 10.0;
     });
     let ids: Vec<String> = w.bank.packs.iter().filter(|k| k.questions.iter().filter(|q| q.reverse).count() >= 7).map(|k| k.info.id.clone()).collect();
-    if let Some(id) = plates(p, w, Rect::from_min_max(pos2(r.left(), y), r.max), &ids, true) {
-        w.play(p.kit, if id == GENERAL { Mode::Free } else { Mode::Pack(id) }, true);
+    if let Some(id) = plates(p, w, Rect::from_min_max(pos2(r.left(), y), r.max), &ids, |id| mode_of(id).book(true)) {
+        w.play(p.kit, mode_of(&id), true);
+    }
+}
+
+pub fn endless(p: &mut Page, w: &mut World) {
+    let title = p.t("endless");
+    let r = header(p, &title, 1700.0);
+    let rules = [("lamp_off", p.t("endless.rule.miss")), ("tier_100", p.t("endless.rule.relic")), ("fuse", p.t("endless.rule.fuse"))];
+    let small = w.save.options.scale > 1.3;
+    let mut y = r.top();
+    p.draw("rules", false, |pen| {
+        let f = skin::small(pen.painter);
+        // Three rules side by side, each one with its drawing; one over the other when the letters are big.
+        let gap = 24.0;
+        let each = if small { r.width() } else { (r.width() - gap * 2.0) / 3.0 };
+        let side = if small { 72.0 } else { 104.0 };
+        let high = rules.iter().map(|(_, t)| pen.painter.layout(t.clone(), f.clone(), PAPER, each - side - 24.0).size().y).fold(if small { 34.0 } else { 56.0 }, f32::max) + if small { 6.0 } else { 28.0 };
+        for (n, (icon, text)) in rules.iter().enumerate() {
+            let at = if small { pos2(r.left(), y + n as f32 * (high + 4.0)) } else { pos2(r.left() + n as f32 * (each + gap), y) };
+            let rect = Rect::from_min_size(at, vec2(each, high));
+            pen.plate(rect, 0.0, Color32::from_rgb(36, 16, 51), egui::Stroke::NONE);
+            art(pen, w, icon, pos2(rect.left() + side / 2.0, rect.center().y), if small { 1.0 } else { 1.5 });
+            let tall = pen.painter.layout(text.clone(), f.clone(), PAPER, each - side - 24.0).size().y;
+            pen.wrapped(Rect::from_min_size(pos2(rect.left() + side, rect.center().y - tall / 2.0), vec2(each - side - 24.0, tall)), text, f.clone(), PAPER);
+        }
+        y += if small { (high + 4.0) * 3.0 } else { high };
+    });
+    if !small {
+        let pick = p.t("reverse.pick");
+        p.draw("pick", false, |pen| {
+            y = pen.text(pos2(r.left(), y + 28.0), Align2::LEFT_TOP, &pick, skin::body(pen.painter), PAPER).bottom();
+        });
+    }
+    let ids: Vec<String> = w.bank.packs.iter().map(|k| k.info.id.clone()).collect();
+    if let Some(id) = plates(p, w, Rect::from_min_max(pos2(r.left(), y + 10.0), r.max), &ids, |id| Mode::Endless(id.to_owned()).book(false)) {
+        w.play(p.kit, Mode::Endless(id), false);
     }
 }
 
@@ -328,6 +371,13 @@ fn books(p: &mut Page, w: &World, r: Rect) {
         rows.push((format!("pacote:{}", k.info.id), k.info.name.clone()));
         rows.push((format!("pacote:{}:avesso", k.info.id), format!("{}, {turned}", k.info.name)));
     }
+    let endless = p.t("endless");
+    for k in &w.bank.packs {
+        let name = if k.info.id == GENERAL { p.t("general") } else { k.info.name.clone() };
+        rows.push((Mode::Endless(k.info.id.clone()).book(false), format!("{endless}: {name}")));
+    }
+    // What was never played would only push down what was.
+    rows.retain(|(book, _)| !book.contains(':') || w.save.books.contains_key(book));
     let window = Rect::from_min_max(pos2(r.left(), line.bottom() + 8.0), pos2(r.left() + wide, r.bottom()));
     p.at(window, |p| {
         p.list("books", window.height(), |p| {

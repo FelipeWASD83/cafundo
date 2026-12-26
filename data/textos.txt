@@ -20,6 +20,9 @@ quit	Sair
 pack.new	novo
 pack.seen	{0} de {1}
 pack.more	Mais pacotes
+pack.more.short	Pacotes
+pack.more.new	{0} novos
+pack.more.one	1 novo
 pack.dig	Cavar
 pack.reverse	Ao contrário
 pack.progress	Você já viu {0} das {1} perguntas
@@ -35,6 +38,17 @@ back	Voltar
 reverse.title	Ao contrário
 reverse.body	Você começa do outro lado do mundo e cava de volta para o quintal. A resposta mais lembrada de todas vale 100, e a rara vale quase nada.
 reverse.pick	Perguntas de onde?
+endless	Infinito
+endless.tip	Um buraco sem fundo, que só acaba quando a luz acaba
+endless.rule.miss	Você tem três lampiões. Pergunta sem resposta apaga um
+endless.rule.relic	Resposta de 100 pontos acende um de volta
+endless.rule.fuse	O pavio encurta a cada pergunta, até 10 segundos
+endless.kept	Continuar dos {0}
+question.number	Pergunta {0}
+lamps.left	Um lampião apagou. Restam {0}
+lamps.one	Um lampião apagou. Só resta um
+lamps.none	A luz acabou
+lamps.more	Um lampião acendeu de novo!
 general	Gerais
 flag	AO CONTRÁRIO: vale a mais óbvia
 start.hint	começar já
@@ -50,6 +64,7 @@ timeout.body	Rodada sem resposta
 next	Próxima
 finish	Ver o resultado
 points.of	de 700
+points.free	pontos
 place	A sua é a {0}ª mais lembrada, de {1}
 place.first	Ninguém lembra de outra antes dessa
 place.word	Vale, mas é tão rara que nem entrou na conta
@@ -58,6 +73,8 @@ place.none	Você ficou sem resposta
 result.best	Seu recorde é {0}
 result.new	Recorde novo!
 result.first	Primeira partida neste modo
+result.one	em 1 pergunta
+result.questions	em {0} perguntas
 result.again	Outra partida
 result.copy	Copiar resultado
 result.contest	Contestar
@@ -122,7 +139,7 @@ clock	Relógio fora do diário
 clock.0	25 segundos
 clock.1	50 segundos
 clock.2	Sem relógio
-clock.tip	O diário sempre tem 25 segundos
+clock.tip	O diário sempre tem 25 segundos. No infinito, sem relógio vale o dobro do tempo
 calm	Menos movimento
 calm.tip	Sem tremor, sem faíscas e com a descida curta
 master	Volume geral

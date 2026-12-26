@@ -93,7 +93,10 @@ fn top(p: &mut Page, w: &mut World, r: &Room) {
     let flag = p.t("flag");
     let rounds = s.play.rounds.clone();
     let shown = if matches!(s.phase, Phase::Reveal) && w.landed.is_none() { at } else { rounds.len() };
-    p.draw("rounds", false, |pen| {
+    let endless = s.play.is_endless();
+    if endless {
+        lamps(p, w, r, s.play.lamps_after(shown), at + 1);
+    } else {    p.draw("rounds", false, |pen| {
         let gap = 58.0;
         let bar = Rect::from_center_size(pos2(r.column.center().x, r.all.top() + 48.0), vec2(gap * 7.0 + 16.0, 60.0));
         let c = ink(inside_out);
@@ -108,6 +111,7 @@ fn top(p: &mut Page, w: &mut World, r: &Room) {
             menu::mark(pen, w, if n >= shown { &hidden } else { round }, inside_out, at_);
         }
     });
+    }
     if inside_out {
         p.draw("flag", false, |pen| {
             let f = if r.big_letters { skin::small(pen.painter) } else { skin::body(pen.painter) };
@@ -144,20 +148,43 @@ fn top(p: &mut Page, w: &mut World, r: &Room) {
     }
 }
 
+/// What keeps a hole with no bottom going, and how many questions it has had.
+fn lamps(p: &mut Page, w: &World, r: &Room, lit: u32, question: usize) {
+    let label = p.kit.texts.fill("question.number", &[&question.to_string()]);
+    p.draw("lamps", false, |pen| {
+        let f = skin::small(pen.painter);
+        let long = pen.painter.layout_no_wrap(label.clone(), f.clone(), PAPER).size().x;
+        let gap = 48.0;
+        let most = cafundo_core::save::LAMPS;
+        let bar = Rect::from_center_size(pos2(r.column.center().x, r.all.top() + 48.0), vec2(gap * most as f32 + long + 48.0, 64.0));
+        skin::slab(pen, bar, PLUM, INK, skin::PLUM_LIT);
+        for n in 0..most {
+            let at = pos2(bar.left() + 12.0 + gap * (n as f32 + 0.5), bar.center().y);
+            art(pen, w, if n < lit { "lamp_on" } else { "lamp_off" }, at, 1.2);
+        }
+        pen.text(pos2(bar.right() - 20.0, bar.center().y), Align2::RIGHT_CENTER, &label, f, PAPER);
+    });
+}
+
 /// How deep the match is, with the record of this mode marked on the way.
 fn ruler(p: &mut Page, w: &World, r: &Room) {
     let Some(s) = &w.session else { return };
     let inside_out = s.play.inside_out;
     let best = w.save.books.get(&s.play.mode.book(inside_out)).map(|b| b.best);
-    let (of, record) = (p.t("points.of"), p.t("ruler.best"));
+    let endless = s.play.is_endless();
+    let (of, record) = (p.t(if endless { "points.free" } else { "points.of" }), p.t("ruler.best"));
     let depth = w.scene.depth.round();
+    // With no bottom the ruler always goes a little past the record and past Bolota.
+    let whole = if endless { ((best.unwrap_or(0) as f32 + 100.0).max(depth + 200.0) / 100.0).ceil().max(7.0) * 100.0 } else { 700.0 };
+    let every = [100.0, 500.0, 1000.0, 5000.0].into_iter().find(|e| whole / e <= 12.0).unwrap_or(20000.0);
     p.draw("points", false, |pen| {
         let x = (r.column.right() + 90.0).min(r.all.right() - if r.big_letters { 70.0 } else { 134.0 });
         let (top, bottom) = (r.all.top() + 170.0, r.all.bottom() - 60.0);
         let c = ink(inside_out);
         let plate = Rect::from_center_size(pos2(x, r.all.top() + 80.0), vec2(if r.big_letters { 104.0 } else { 118.0 }, 122.0));
         skin::slab(pen, plate, c.fill, INK, c.lit);
-        pen.text(plate.center() - vec2(0.0, 18.0), Align2::CENTER_CENTER, format!("{depth:.0}"), skin::big(pen.painter), c.text);
+        let number = if depth >= 1000.0 { skin::head(pen.painter) } else { skin::big(pen.painter) };
+        pen.text(plate.center() - vec2(0.0, 18.0), Align2::CENTER_CENTER, format!("{depth:.0}"), number, c.text);
         pen.text(plate.center() + vec2(0.0, 36.0), Align2::CENTER_CENTER, &of, skin::small(pen.painter), c.soft);
         let d = skin::dot(pen.painter);
         let track = Rect::from_min_max(pos2(x - d * 3.0, top), pos2(x + d * 3.0, bottom));
@@ -165,14 +192,14 @@ fn ruler(p: &mut Page, w: &World, r: &Room) {
         pen.painter.rect_filled(track, 0.0, Color32::from_rgb(98, 62, 84));
         // Deeper is down; on the way home the track fills upwards.
         let y = |v: f32| {
-            let k = (v / 700.0).clamp(0.0, 1.0);
+            let k = (v / whole).clamp(0.0, 1.0);
             if inside_out { bottom - (bottom - top) * k } else { top + (bottom - top) * k }
         };
         let here = y(depth);
         let filled = if inside_out { Rect::from_min_max(pos2(track.left(), here), track.max) } else { Rect::from_min_max(track.min, pos2(track.right(), here)) };
         pen.painter.rect_filled(filled, 0.0, if inside_out { SUN } else { skin::CORAL_LIT });
-        for n in 1..7 {
-            pen.painter.rect_filled(Rect::from_center_size(pos2(x, y(n as f32 * 100.0)), vec2(d * 8.0, d)), 0.0, INK);
+        for n in 1..(whole / every).ceil() as i32 {
+            pen.painter.rect_filled(Rect::from_center_size(pos2(x, y(n as f32 * every)), vec2(d * 8.0, d)), 0.0, INK);
         }
         if let Some(b) = best.filter(|b| *b > 0) {
             let at = pos2(x + d * 6.0, y(b as f32));
@@ -200,6 +227,7 @@ fn ask(p: &mut Page, w: &mut World, r: &Room, phase: &Phase) {
     let inside_out = s.play.inside_out;
     let (text, what) = (q.text.clone(), q.what.clone());
     let (left, fraction, endless) = (s.left, s.fraction(), !s.total.is_finite());
+    let fuse = s.fuse();
     let ready = if let Phase::Preview(t) = phase { Some(1.0 - t / cafundo_core::session::PREVIEW) } else { None };
     let typing = *phase == Phase::Typing;
     let hurry = typing && !endless && left <= 5.0;
@@ -281,7 +309,7 @@ fn ask(p: &mut Page, w: &mut World, r: &Room, phase: &Phase) {
         let long = if gamepad || r.big_letters { wide } else { wide - 90.0 };
         let track = Rect::from_min_size(pos2(r.column.left(), y), vec2(long, d * 5.0));
         pen.painter.rect_filled(track.expand(d), 0.0, INK);
-        let k = ready.map_or(fraction, |v| v);
+        let k = ready.map_or(fraction, |v| v) * fuse;
         let end = track.left() + track.width() * k;
         let rope = if hurry { skin::CORAL_LIT } else { Color32::from_rgb(222, 178, 112) };
         let mut x = track.left();
@@ -502,7 +530,7 @@ fn reveal(p: &mut Page, w: &mut World, r: &Room) {
     let Some(s) = &w.session else { return };
     let round = s.play.rounds[s.at].clone();
     let inside_out = s.play.inside_out;
-    let last = s.at + 1 == s.play.rounds.len();
+    let last = s.play.done();
     let c = ink(inside_out);
     let question = s.question(&w.bank);
     let what = round.given.as_ref().and_then(|g| question.and_then(|q| q.answers.iter().find(|a| a.name == g.name)).map(|a| a.what.clone())).unwrap_or_default();
@@ -520,6 +548,18 @@ fn reveal(p: &mut Page, w: &mut World, r: &Room) {
             (title, Some(step), line)
         }
         None => (p.t("timeout"), None, p.t("timeout.body")),
+    };
+    // In the hole with no bottom what matters is the light that is left.
+    let line = if s.play.is_endless() {
+        match (s.play.lamps_after(s.at), s.play.lamps()) {
+            (_, 0) => p.t("lamps.none"),
+            (a, 1) if a > 1 => p.t("lamps.one"),
+            (a, b) if b < a => p.kit.texts.fill("lamps.left", &[&b.to_string()]),
+            (a, b) if b > a => p.t("lamps.more"),
+            _ => line,
+        }
+    } else {
+        line
     };
     let wide = r.column.width();
     let button = if r.big_letters { 84.0 } else { 100.0 };

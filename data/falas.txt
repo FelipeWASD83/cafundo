@@ -85,3 +85,11 @@ end.rev.low	Ainda estou longe do quintal.
 end.rev.mid	Dá pra sentir o cheiro do café.
 end.rev.high	Cheguei perto: já escuto a galinha.
 end.rev.top	Em casa! Pode pôr a água pra ferver.
+end.inf.low	Sem luz eu cavo só com o nariz.
+end.inf.low	Esse foi só o alicerce.
+end.inf.mid	Já não sei para que lado fica o quintal.
+end.inf.mid	Passei do Japão e nem dei tchau.
+end.inf.high	Aqui embaixo as pedras têm outra cor.
+end.inf.high	Buraco desse tamanho já paga imposto.
+end.inf.top	Acho que cavei para dentro de outro buraco.
+end.inf.top	Se eu gritar, quem responde é amanhã.

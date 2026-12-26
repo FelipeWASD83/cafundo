@@ -14,6 +14,7 @@ use crate::scene::{Hole, ROWS};
 struct Plan {
     daily: Hole,
     modes: [Hole; 4],
+    /// The packs in sight, and the finds at the end of the row.
     packs: Vec<Hole>,
     title: (f32, f32, f32),
 }
@@ -51,7 +52,7 @@ fn plan(w: f32, packs: usize, scale: f32) -> Plan {
 }
 
 /// How many packs fit in the row; the others wait behind "Mais pacotes".
-pub const ROW: usize = 5;
+pub const ROW: usize = 4;
 
 pub fn draw(p: &mut Page, w: &mut World) {
     let all = p.ui.max_rect();
@@ -65,7 +66,7 @@ pub fn draw(p: &mut Page, w: &mut World) {
         .map(|k| (k.info.id.clone(), k.info.name.clone(), k.questions.iter().filter(|q| w.save.seen.contains(&q.id)).count(), k.questions.len()))
         .collect();
     let shown = if ids.len() > ROW { ROW } else { ids.len() };
-    let plan = plan(all.width() / a, shown, scale);
+    let plan = plan(all.width() / a, shown + 1, scale);
     let unit = |h: &Hole| Rect::from_min_size(all.min + vec2(h.x, h.y) * a, vec2(h.w, h.h) * a);
     w.scene.holes = [plan.daily].into_iter().chain(plan.modes).chain(plan.packs.iter().copied()).collect();
     w.scene.hot = None;
@@ -91,13 +92,14 @@ pub fn draw(p: &mut Page, w: &mut World) {
     }
     daily(p, w, unit(&plan.daily), a, small_letters);
 
-    let modes = [("free", "m_free"), ("archive", "m_archive"), ("reverse", "m_reverse"), ("finds", "m_finds")];
+    let modes = [("free", "m_free"), ("archive", "m_archive"), ("endless", "m_endless"), ("reverse", "m_reverse")];
     for (n, (id, icon)) in modes.into_iter().enumerate() {
         let (label, tip) = (p.t(id), p.t(&format!("{id}.tip")));
         let missed = if id == "archive" { (w.calendar.start.0..w.today.0).filter(|d| w.is_missed(cafundo_core::day::Day(*d))).count() } else { 0 };
         let note = match id {
             "archive" if missed > 0 => format!("{missed}"),
             "free" if w.save.current.as_ref().is_some_and(|m| m.mode == Mode::Free && !m.inside_out) => p.t("daily.resume"),
+            "endless" if w.save.endless.is_some() => p.t("daily.resume"),
             _ => String::new(),
         };
         if chamber(p, w, id, icon, unit(&plan.modes[n]), &label, &note, &tip, n + 1) {
@@ -107,10 +109,20 @@ pub fn draw(p: &mut Page, w: &mut World) {
             }
         }
     }
-    for (n, h) in plan.packs.iter().enumerate() {
+    let (label, tip) = (p.t("finds"), p.t("finds.tip"));
+    if chamber(p, w, "finds", "m_finds", unit(&plan.packs[shown]), &label, "", &tip, shown + 5) {
+        p.kit.open("finds");
+    }
+    for (n, h) in plan.packs.iter().enumerate().take(shown) {
         if ids.len() > ROW && n == ROW - 1 {
-            let label = p.t("pack.more");
-            if chamber(p, w, "packs", "pack_outro", unit(h), &label, "", "", n + 5) {
+            let label = p.t(if small_letters { "pack.more" } else { "pack.more.short" });
+            let new = ids[n..].iter().filter(|(_, _, seen, _)| *seen == 0).count();
+            let note = match new {
+                0 => String::new(),
+                1 => p.t("pack.more.one"),
+                _ => p.kit.texts.fill("pack.more.new", &[&new.to_string()]),
+            };
+            if chamber(p, w, "packs", "pack_outro", unit(h), &label, &note, "", n + 5) {
                 p.kit.open("packs");
             }
             break;

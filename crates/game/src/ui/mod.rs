@@ -39,6 +39,7 @@ pub fn draw(p: &mut Page, w: &mut World) {
         "pack" => lists::pack(p, w),
         "packs" => lists::packs(p, w),
         "reverse" => lists::reverse(p, w),
+        "endless" => lists::endless(p, w),
         "archive" => lists::archive(p, w),
         "finds" => lists::finds(p, w),
         "options" => lists::options(p, w),

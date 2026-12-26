@@ -24,6 +24,14 @@ fn make(moment: &str) -> Game {
         }
         // The same screen in the busiest layer and far below, where the scene is dark.
         "digitando_cheio" => return demo::halfway(2),
+        // The hole with no bottom: at its start, where the ground comes back, and in each of the other colours.
+        "infinito_1" => return demo::endless("gerais", 3),
+        "infinito_volta" => return at_depth(demo::endless("futebol", 8), 698.0),
+        "infinito_2" => return at_depth(demo::endless("futebol", 12), 1010.0),
+        "infinito_3" => return at_depth(demo::endless("jogos", 20), 1720.0),
+        "infinito_4" => return at_depth(demo::endless("biblia", 25), 2240.0),
+        "infinito_apagou" => return demo::endless("anime", 9),
+        "infinito_fim" => return demo::endless_result("jogos"),
         "digitando_fundo" => return demo::halfway(6),
         "avesso" | "avesso_100" | "avesso_3" => w.play(&mut g.kit, Mode::Free, true),
         m if m.starts_with("pacote_") => {
@@ -32,6 +40,13 @@ fn make(moment: &str) -> Game {
         }
         m if m.starts_with("jogo_") => w.play(&mut g.kit, Mode::Pack(m["jogo_".len()..].to_owned()), false),
         "pacotes" => g.kit.open("packs"),
+        "infinito" | "infinito_guardado" => {
+            if moment == "infinito_guardado" {
+                g = demo::endless("jogos", 8);
+                g.world.go_home(&mut g.kit);
+            }
+            g.kit.open("endless");
+        }
         "contrario" => g.kit.open("reverse"),
         "arquivo" => g.kit.open("archive"),
         "achados" | "raras" => {
@@ -46,6 +61,11 @@ fn make(moment: &str) -> Game {
         "pecas" => g.kit.go("sheet"),
         _ => {}
     }
+    g
+}
+
+fn at_depth(mut g: Game, depth: f32) -> Game {
+    g.world.scene.depth = depth;
     g
 }
 
@@ -91,7 +111,7 @@ fn stage(host: &mut Host, moment: &str) {
             long(host);
             host.game.kit.open("pause");
         }
-        "sem_resposta" => {
+        "sem_resposta" | "infinito_apagou" => {
             long(host);
             host.run(27.0);
         }

@@ -37,14 +37,24 @@ pub fn finished(g: &Game, mode: Mode, inside_out: bool, seed: u64) -> Match {
         Mode::Daily(d) | Mode::Archive(d) => w.calendar.questions(*d).unwrap_or_default().to_vec(),
         Mode::Pack(id) => pick::choose(&w.bank, id, inside_out, &[], &Default::default(), &mut luck).into_iter().map(str::to_owned).collect(),
         Mode::Free => pick::choose(&w.bank, "gerais", inside_out, &[], &Default::default(), &mut luck).into_iter().map(str::to_owned).collect(),
+        Mode::Endless(id) => {
+            let mut out: Vec<String> = vec![];
+            while out.len() < 30 {
+                let Some(q) = pick::next(&w.bank, id, &out, &[], &Default::default(), &mut luck) else { break };
+                out.push(q.to_owned());
+            }
+            out
+        }
     };
     let ids: Vec<&str> = ids.iter().map(String::as_str).filter(|i| w.bank.question(i).is_some()).collect();
     let mut m = session::new_match(&w.bank, mode, inside_out, &ids);
     let steps = [Tier::Middle, Tier::Bottom, Tier::Trap, Tier::Deep, Tier::Lid, Tier::Top];
+    let endless = m.is_endless();
+    let last = m.rounds.len();
     for (n, r) in m.rounds.iter_mut().enumerate() {
         r.done = true;
         let Some(q) = w.bank.question(&r.question) else { continue };
-        if n + 1 == score::ROUNDS {
+        if if endless { n % 9 == 7 || n + 2 >= last } else { n + 1 == score::ROUNDS } {
             r.refused.push(Refused { text: "resposta teimosa".into(), why: "“resposta teimosa” não está na lista".into(), accepted: None });
             continue;
         }
@@ -87,6 +97,39 @@ pub fn veteran() -> Game {
             }
             g.world.save.finish(&m, today);
         }
+    }
+    for id in ["gerais", "jogos"] {
+        let m = finished(&g, Mode::Endless(id.into()), false, 4);
+        g.world.save.finish(&m, today);
+    }
+    g
+}
+
+/// The hole with no bottom after some questions, `lamps` still lit.
+pub fn endless(id: &str, answered: usize) -> Game {
+    let mut g = veteran();
+    let mut m = finished(&g, Mode::Endless(id.into()), false, 3);
+    m.rounds.truncate(answered + 1);
+    if let Some(r) = m.rounds.last_mut() {
+        (r.given, r.done) = (None, false);
+        r.refused.clear();
+    }
+    g.world.save.endless = Some(m);
+    g.world.play(&mut g.kit, Mode::Endless(id.into()), false);
+    g
+}
+
+/// Its end, on the page of the result.
+pub fn endless_result(id: &str) -> Game {
+    let mut g = endless(id, 26);
+    while g.world.session.is_some() {
+        if let Some(s) = &mut g.world.session {
+            s.phase = session::Phase::Reveal;
+            let r = &mut s.play.rounds[s.at];
+            r.done = true;
+            r.refused.push(Refused { text: "resposta teimosa".into(), why: "“resposta teimosa” não está na lista".into(), accepted: None });
+        }
+        g.world.next(&mut g.kit);
     }
     g
 }

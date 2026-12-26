@@ -2,7 +2,7 @@ use std::collections::HashSet;
 
 use cafundo_core::bank::{Bank, Pack, PackInfo, Question, Tier};
 use cafundo_core::day::{Calendar, Day};
-use cafundo_core::pick::{Luck, choose, guarded};
+use cafundo_core::pick::{self, Luck, choose, guarded};
 use cafundo_core::rule::Lexicon;
 use cafundo_core::save::{Clock, Mode, Save, Shelf};
 use cafundo_core::session::{Event, Phase, Session, new_match, share};
@@ -138,6 +138,52 @@ fn the_free_game_varies_and_guards_the_daily_one() {
             seen.push(id.to_owned());
         }
     }
+}
+
+/// Three lamps, a shorter fuse at each question, and no end while there is light.
+#[test]
+fn a_hole_with_no_bottom() {
+    let b = bank(12);
+    let mode = Mode::Endless("gerais".into());
+    let mut luck = Luck(3);
+    let pick = |played: &[String], luck: &mut Luck| pick::next(&b, "gerais", played, &[], &Default::default(), luck).unwrap().to_owned();
+    let first = pick(&[], &mut luck);
+    let mut s = Session::new(new_match(&b, mode.clone(), false, &[&first]), &b, &[], Clock::Off);
+    assert_eq!(s.total, 50.0, "with no clock it would never end: it gives twice the time");
+    s = Session::new(s.play, &b, &[], Clock::Normal);
+    // Nothing, a relic, and then nothing until the end.
+    let mut times = vec![];
+    for n in 0.. {
+        assert!(n < 40);
+        times.push(s.total);
+        s.start_now();
+        if n == 1 {
+            assert!(matches!(s.submit("grumixama", &b), Event::Accepted { points: 100, .. }));
+        } else {
+            assert_eq!(s.tick(60.0, "", &b), Event::TimeOut);
+        }
+        assert_eq!(s.play.lamps(), [2, 3, 2, 1, 0][n]);
+        if s.play.lamps() > 0 {
+            assert!(!s.play.done());
+            let played: Vec<String> = s.play.rounds.iter().map(|r| r.question.clone()).collect();
+            let id = pick(&played, &mut luck);
+            assert!(!played.contains(&id), "nothing comes back so soon");
+            s.add(&b, &id);
+        }
+        s.next(&b, &[]);
+        if s.phase == cafundo_core::session::Phase::Over {
+            break;
+        }
+    }
+    assert_eq!(times, [25.0, 24.5, 24.0, 23.5, 23.0]);
+    assert!(s.play.done());
+    assert_eq!(s.play.points(), 100);
+    // A match saved by an older version has no hole with no bottom, and an older version skips the one of now.
+    let mut save = Save::default();
+    save.finish(&s.play, Day(1));
+    assert_eq!(save.books["infinito:gerais"].best, 100);
+    let old: Save = serde_json::from_str("{}").unwrap();
+    assert!(old.endless.is_none());
 }
 
 #[test]

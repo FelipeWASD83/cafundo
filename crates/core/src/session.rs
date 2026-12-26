@@ -7,6 +7,8 @@ use crate::score;
 
 pub const PREVIEW: f32 = 3.0;
 pub const TIME: f32 = 25.0;
+/// In the hole with no bottom each question gives half a second less than the one before, down to this.
+pub const LEAST_TIME: f32 = 10.0;
 
 #[derive(Clone, Debug, PartialEq)]
 pub enum Phase {
@@ -37,29 +39,36 @@ pub struct Session {
     /// Seconds left; infinite with the clock off.
     pub left: f32,
     pub total: f32,
+    clock: Clock,
     judge: Option<Judge>,
     asked: String,
 }
 
+fn new_round(bank: &Bank, id: &str) -> Round {
+    Round { question: id.to_owned(), text: bank.question(id).map_or(String::new(), |q| q.text.clone()), ..Default::default() }
+}
+
 pub fn new_match(bank: &Bank, mode: Mode, inside_out: bool, questions: &[&str]) -> Match {
-    let rounds = questions
-        .iter()
-        .map(|id| Round { question: (*id).to_owned(), text: bank.question(id).map_or(String::new(), |q| q.text.clone()), ..Default::default() })
-        .collect();
+    let rounds = questions.iter().map(|id| new_round(bank, id)).collect();
     Match { mode, inside_out, rounds, out_of_time: false }
+}
+
+/// Seconds for a question. The hole with no bottom always has a clock, because time is what puts the lamps out.
+fn time(play: &Match, at: usize, clock: Clock) -> f32 {
+    let base = if play.is_endless() { (TIME - at as f32 * 0.5).max(LEAST_TIME) } else { TIME };
+    match clock {
+        _ if matches!(play.mode, Mode::Daily(_)) => TIME,
+        Clock::Normal => base,
+        Clock::Off if !play.is_endless() => f32::INFINITY,
+        Clock::Long | Clock::Off => base * 2.0,
+    }
 }
 
 impl Session {
     /// Starts a match or goes on with one left in the middle: a question already seen comes back with the time it had.
     pub fn new(play: Match, bank: &Bank, own: &[Own], clock: Clock) -> Session {
-        let clock = if matches!(play.mode, Mode::Daily(_)) { Clock::Normal } else { clock };
-        let total = match clock {
-            Clock::Normal => TIME,
-            Clock::Long => TIME * 2.0,
-            Clock::Off => f32::INFINITY,
-        };
         let at = play.rounds.iter().position(|r| !r.done).unwrap_or(play.rounds.len());
-        let mut s = Session { play, at, phase: Phase::Over, left: total, total, judge: None, asked: String::new() };
+        let mut s = Session { play, at, phase: Phase::Over, left: TIME, total: TIME, clock, judge: None, asked: String::new() };
         s.open(bank, own);
         s
     }
@@ -69,6 +78,7 @@ impl Session {
             self.phase = Phase::Over;
             return;
         };
+        self.total = time(&self.play, self.at, self.clock);
         self.judge = bank.question(&r.question).map(|q| Judge::new(q, own));
         // Closing the game does not buy time to think.
         self.left = r.left.map_or(self.total, |l| l.min(self.total));
@@ -203,11 +213,20 @@ impl Session {
         self.phase = Phase::Reveal;
     }
 
+    /// Length of the fuse of this question next to a whole one.
+    pub fn fuse(&self) -> f32 {
+        if self.play.is_endless() { self.total / (TIME * if self.clock == Clock::Normal { 1.0 } else { 2.0 }) } else { 1.0 }
+    }
+
+    /// One more question for the hole with no bottom, before `next`.
+    pub fn add(&mut self, bank: &Bank, question: &str) {
+        self.play.rounds.push(new_round(bank, question));
+    }
+
     /// After the reveal: next question or the end.
     pub fn next(&mut self, bank: &Bank, own: &[Own]) {
         if self.phase == Phase::Reveal {
             self.at += 1;
-            self.left = self.total;
             self.open(bank, own);
         }
     }
@@ -220,6 +239,10 @@ impl Session {
 
 /// Short text for the clipboard: mode, points and one mark per question, with no answer in it.
 pub fn share(m: &Match, title: &str, streak: u32) -> String {
+    if m.is_endless() {
+        let count = |least: u32| m.rounds.iter().filter(|r| r.points() == least).count();
+        return format!("Cafundó · {title}\n{} pontos em {} perguntas\n💎 {}  🟩 {}  🟨 {}", m.points(), m.rounds.len(), count(100), count(85), count(60));
+    }
     let marks: String = m
         .rounds
         .iter()

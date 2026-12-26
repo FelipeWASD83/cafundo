@@ -41,6 +41,22 @@ pub fn guarded(calendar: &Calendar, today: Day) -> HashSet<&str> {
     (0..GUARDED_DAYS).filter_map(|n| calendar.questions(Day(today.0 + n))).flatten().map(String::as_str).collect()
 }
 
+/// The next question of a hole with no bottom: easy ones to begin with, no theme again so soon, the ones seen longest ago first.
+/// Nothing comes back in the same match before the pack is over.
+pub fn next<'a>(bank: &'a Bank, pack: &str, played: &[String], seen: &[String], guarded: &HashSet<&str>, luck: &mut Luck) -> Option<&'a str> {
+    let pack = bank.pack(pack)?;
+    let general = pack.info.id == GENERAL;
+    let mut pool: Vec<&Question> = pack.questions.iter().filter(|q| !general || !guarded.contains(q.id.as_str())).collect();
+    luck.shuffle(&mut pool);
+    let last = |list: &[String], q: &Question| list.iter().rposition(|s| *s == q.id).map_or(0, |at| at + 1);
+    pool.sort_by_key(|q| (last(played, q), last(seen, q)));
+    let recent: Vec<&str> = played.iter().rev().take(3).filter_map(|id| bank.question(id)).map(|q| q.theme.as_str()).collect();
+    let easy = played.len() < 3;
+    let fits = |q: &&&Question, strict: bool| (!strict || !easy || q.level == 1) && !recent.contains(&q.theme.as_str()) && !played.contains(&q.id);
+    let found = pool.iter().find(|q| fits(q, true)).or_else(|| pool.iter().find(|q| fits(q, false)));
+    found.or(pool.first()).map(|q| q.id.as_str())
+}
+
 /// Seven questions of a pack: never seen ones first, then the ones seen longest ago, with mixed themes and levels.
 /// `seen` goes from the oldest to the newest.
 pub fn choose<'a>(bank: &'a Bank, pack: &str, inside_out: bool, seen: &[String], guarded: &HashSet<&str>, luck: &mut Luck) -> Vec<&'a str> {

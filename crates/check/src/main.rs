@@ -4,10 +4,11 @@
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::{Path, PathBuf};
 
-use cafundo_core::bank::{Bank, GENERAL, Question, Tier};
+use cafundo_core::bank::{Bank, GENERAL, Pack, Question, Tier};
 use cafundo_core::day::{Calendar, Day};
 use cafundo_core::judge::{Hit, Judge, Verdict, World};
 use cafundo_core::pick::{GUARDED_DAYS, Luck};
+use cafundo_core::save::LAMPS;
 use cafundo_core::score::{self, ROUNDS};
 use cafundo_core::text::{exact_key, key, plain, slips};
 
@@ -456,12 +457,12 @@ enum Skill {
 fn players(bank: &Bank, folder: &Path, which: &[String]) -> bool {
     let mut luck = Luck(99);
     let mut ok = true;
-    println!("{:12} {:8} {:>16} {:>16}", "", "", "normal", "inside out");
+    println!("{:12} {:8} {:>16} {:>16}   {}", "", "", "normal", "inside out", "endless: questions, points (middle, best tenth)");
     for pack in &bank.packs {
         if !which.is_empty() && !which.contains(&pack.info.id) {
             continue;
         }
-        let mut said: HashMap<&str, (Vec<Vec<String>>, Vec<String>)> = HashMap::new();
+        let mut said: Said = HashMap::new();
         for q in &pack.questions {
             let Ok(text) = std::fs::read_to_string(folder.join(format!("{}.json", q.id))) else { continue };
             let Ok(v) = serde_json::from_str::<serde_json::Value>(&text) else { continue };
@@ -496,11 +497,46 @@ fn players(bank: &Bank, folder: &Path, which: &[String]) -> bool {
                     ok = false;
                 }
             }
-            println!("{:12} {:8} {:>16} {:>16}", pack.info.id, format!("{skill:?}"), cells[0], cells[1]);
+            cells.push(endless(bank, pack, &said, &judges, skill, &mut luck));
+            println!("{:12} {:8} {:>16} {:>16}   {}", pack.info.id, format!("{skill:?}"), cells[0], cells[1], cells[2]);
         }
     }
     println!("players: {} (mean, 5% to 95%, share of 700)", if ok { "ok" } else { "the common one is out of the middle" });
     ok
+}
+
+/// Lists said fast and the rare ones, for each question.
+type Said<'a> = HashMap<&'a str, (Vec<Vec<String>>, Vec<String>)>;
+
+/// The hole with no bottom. Besides a refused answer, there is the hurry: a guess of 6% of rounds with nothing written with the
+/// whole fuse, and 1% more for each half second lost. It is only there to see that a match lasts neither two minutes nor two hours.
+fn endless(bank: &Bank, pack: &Pack, said: &Said, judges: &HashMap<&str, Judge>, skill: Skill, luck: &mut Luck) -> String {
+    let pool: Vec<&Question> = pack.questions.iter().filter(|q| said.get(q.id.as_str()).is_some_and(|s| !s.0.is_empty() && !s.1.is_empty())).collect();
+    if pool.is_empty() {
+        return "few".into();
+    }
+    let mut runs: Vec<(u32, u32)> = (0..500)
+        .map(|_| {
+            let (mut lamps, mut count, mut points) = (LAMPS, 0u32, 0u32);
+            while lamps > 0 && count < 2000 {
+                let q = pool[luck.below(pool.len())];
+                let (fast, smart) = &said[q.id.as_str()];
+                let hurry = 0.06 + 0.01 * (count.min(30) as f32);
+                let got = if luck.unit() < hurry { 0 } else { round(bank, q, &judges[q.id.as_str()], fast, smart, skill, false, luck) };
+                count += 1;
+                points += got;
+                lamps = if got == 0 { lamps - 1 } else if got == 100 { (lamps + 1).min(LAMPS) } else { lamps };
+            }
+            (count, points)
+        })
+        .collect();
+    runs.sort_unstable();
+    let points = |share: usize| {
+        let mut all: Vec<u32> = runs.iter().map(|r| r.1).collect();
+        all.sort_unstable();
+        all[all.len() * share / 100]
+    };
+    format!("{} {} {}", runs[runs.len() / 2].0, points(50), points(90))
 }
 
 #[allow(clippy::too_many_arguments)]
