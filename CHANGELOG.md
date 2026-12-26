@@ -1,5 +1,17 @@
 # Mudanças
 
+## 1.1.0 (26/12/2026)
+
+**Novo**
+
+- Modo Infinito: um buraco sem fundo, com três lampiões. Pergunta sem resposta apaga um, relíquia acende um de volta, e o pavio encurta a cada pergunta, de 25 até 10 segundos. Vale para as perguntas gerais e para cada pacote, com recorde próprio, e a partida fica guardada se você sair.
+- Quatro pacotes: Filmes e séries, Música, Desenhos, História e mitos. Cada um tem perguntas, desenhos, recorde e progresso próprios, no normal, no Ao contrário e no Infinito.
+- Depois do outro lado do mundo o chão continua, com outras cores a cada volta.
+
+**Mudou**
+
+- O menu ganhou a câmara do Infinito, e os pacotes que não cabem nele ficam em "Mais pacotes".
+
 ## 1.0.0 (26/12/2026)
 
 Primeira versão completa.

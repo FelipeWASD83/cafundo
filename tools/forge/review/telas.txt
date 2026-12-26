@@ -1,0 +1,23 @@
+# Hand review of the pack of films and series.
+tela-hanks: 60=Ali;; nope=Um Sonho de Liberdade>é com Tim Robbins e Morgan Freeman
+tela-atrizes: 60=A Escolha de Sofia,Julie & Julia
+tela-bond: 30=Goldfinger,M,Q
+tela-natal: 30=Duro de Matar
+tela-serie-br: 30=Carga Pesada,Cidade dos Homens,Cidade Invisível
+tela-jurassic: 30=Indominus Rex
+tela-anos90-serie: 60=Frasier;; 30=Twin Peaks
+tela-videogame: drop=Detona Ralph;; nope=Detona Ralph>o jogo do filme foi inventado para ele
+tela-friends: 10=Rachel,Phoebe
+tela-magia: nope=Harry Potter>é personagem humano;; nope=Hermione>é personagem humano;; nope=Voldemort>é personagem humano;; nope=Rony>é personagem humano;; nope=Dumbledore>é personagem humano;; nope=Snape>é personagem humano
+tela-dc: name=The Flash: série>The Flash;; name=Batman de 2022>The Batman;; form=The Batman>Batman de 2022,Batman 2022
+tela-videogame: drop=The Witcher;; nope=The Witcher>a série vem dos livros;; nope=League of Legends>é o jogo, a série é Arcane
+tela-ganhou: nope=Mel Gibson>ganhou como diretor, não como ator;; nope=Kevin Costner>ganhou como diretor, não como ator
+tela-romance: form=O Fabuloso Destino de Amélie Poulain>Amélie,Amelie
+tela-esporte: form=Carruagens de Fogo>Carros de Fogo
+tela-veiculo: form=Toyota Supra do Brian>Supra do Brian;; form=Kombi da Pequena Miss Sunshine>Kombi
+tela-objeto: form=Excalibur>Espada Excalibur
+tela-natal: add=Noel|85||Filme de 2004 com Susan Sarandon e Penélope Cruz
+tela-aventura: nope=DeLorean>é o carro, não um personagem;; nope=Pérola Negra>é o navio, não um personagem;; nope=Johnny Depp>é o ator, a pergunta pede personagem;; nope=Harrison Ford>é o ator, a pergunta pede personagem;; nope=Michael J. Fox>é o ator, a pergunta pede personagem
+tela-spielberg: form=A.I.: Inteligência Artificial>A I,A.I.
+tela-hanks: nope=Um Maluco no Pedaço>é série, não filme
+tela-marvel: tie=2;; reverse

@@ -1,0 +1,57 @@
+tela-marvel|universo|Diga um filme da Marvel|Filme com personagem da Marvel, de qualquer estúdio.|f
+tela-dc|universo|Diga um filme ou série da DC|Filme, animação ou série com personagem da DC.|f
+tela-starwars|universo|Diga um personagem, planeta ou nave de Star Wars|De qualquer filme, série ou animação.|f
+tela-magia|universo|Diga um feitiço, lugar, objeto ou criatura de Harry Potter|Dos livros, dos filmes ou de Animais Fantásticos. Personagem humano não vale.|f
+tela-terramedia|universo|Diga um personagem, povo ou lugar de O Senhor dos Anéis ou O Hobbit|Dos livros, dos filmes ou da série.|f
+tela-friends|universo|Diga um personagem de Friends, The Big Bang Theory ou How I Met Your Mother|Principal, parente ou participação. Bicho vale.|f
+tela-got|universo|Diga um personagem, casa ou lugar de Game of Thrones|Vale também A Casa do Dragão. Dragão vale.|f
+tela-stranger|universo|Diga um personagem de Stranger Things ou de Wandinha|Gente, monstro ou parente.|f
+tela-breaking|universo|Diga um personagem de Breaking Bad, Better Call Saul ou Prison Break|De qualquer temporada.|f
+tela-walking|universo|Diga um personagem de The Walking Dead, The Last of Us ou Lost|De qualquer temporada.|f
+tela-papel|universo|Diga um personagem de La Casa de Papel, Round 6 ou Elite|Nome, apelido ou número.|f
+tela-jovem|universo|Diga um personagem de Crepúsculo, Jogos Vorazes ou Divergente|Dos livros ou dos filmes.|f
+tela-velozes|universo|Diga um personagem, ator ou carro de Velozes e Furiosos|De qualquer filme da série.|f
+tela-jurassic|universo|Diga um personagem, ator ou dinossauro de Jurassic Park|Vale também Jurassic World.|f
+tela-aventura|universo|Diga um personagem de Piratas do Caribe, Indiana Jones ou De Volta para o Futuro|De qualquer filme das três séries.|f
+tela-bond|universo|Diga um filme, ator ou personagem de 007|De qualquer época.|f
+tela-astros|gente|Diga um filme com Leonardo DiCaprio, Brad Pitt ou Tom Cruise|Basta um deles no elenco.|f
+tela-comediantes|gente|Diga um filme com Adam Sandler, Jim Carrey ou Eddie Murphy|Basta um deles no elenco. Dublagem vale.|f
+tela-brucutu|gente|Diga um filme com Stallone, Schwarzenegger, Van Damme ou Bruce Willis|Basta um deles no elenco.|f
+tela-hanks|gente|Diga um filme com Tom Hanks, Will Smith ou Denzel Washington|Basta um deles no elenco. Dublagem vale.|f
+tela-atrizes|gente|Diga um filme com Julia Roberts, Sandra Bullock ou Meryl Streep|Basta uma delas no elenco.|f
+tela-spielberg|gente|Diga um filme de Steven Spielberg, James Cameron ou Christopher Nolan|Dirigido por um dos três.|f
+tela-tarantino|gente|Diga um filme de Tarantino, Scorsese ou Kubrick|Dirigido por um dos três.|f
+tela-ganhou|gente|Diga um ator ou atriz que ganhou o Oscar|Prêmio de atuação, principal ou coadjuvante.|f
+tela-ator-heroi|gente|Diga um ator ou atriz que fez super-herói ou vilão de quadrinhos no cinema|Em filme com gente de verdade.|f
+tela-oscar|filme|Diga um filme que ganhou o Oscar de Melhor Filme|De qualquer ano.|f
+tela-80|filme|Diga um filme dos anos 80|Lançado de 1980 a 1989.|f
+tela-90|filme|Diga um filme dos anos 90|Lançado de 1990 a 1999.|f
+tela-2000|filme|Diga um filme lançado entre 2000 e 2009|Conta o ano do lançamento no país de origem.|f
+tela-novo|filme|Diga um filme lançado de 2015 para cá|Conta o ano do lançamento no país de origem.|f
+tela-comedia|filme|Diga um filme de comédia|De qualquer país.|f
+tela-romance|filme|Diga um filme de romance|Drama ou comédia romântica.|f
+tela-guerra|filme|Diga um filme de guerra, de faroeste ou de época|De qualquer país.|f
+tela-ficcao|filme|Diga um filme de ficção científica|Espaço, robô, futuro, alienígena ou experiência.|f
+tela-monstro|filme|Diga um filme ou série de vampiro, zumbi ou monstro|Um deles tem que ser parte importante da história.|f
+tela-crime|filme|Diga um filme ou série de crime, máfia, assalto ou prisão|De qualquer país.|f
+tela-musical|filme|Diga um filme musical, de dança ou sobre música|Biografia de músico vale.|f
+tela-esporte|filme|Diga um filme sobre esporte, luta ou corrida|Ficção ou biografia.|f
+tela-natal|filme|Diga um filme de Natal|História que se passa no Natal ou fala dele.|f
+tela-bicho|filme|Diga um filme com gente de verdade em que um bicho é personagem importante|Bicho real, mecânico ou de computador.|f
+tela-tempo|filme|Diga um filme ou série com viagem no tempo, sonho ou realidade paralela|Um deles tem que ser parte da história.|f
+tela-livro|filme|Diga um filme que saiu de um livro|Romance, conto, biografia ou quadrinho.|f
+tela-videogame|filme|Diga um filme ou série que saiu de um videogame|Com gente de verdade ou animação.|f
+tela-serie-br|serie|Diga uma série brasileira|De TV aberta, canal pago ou streaming.|
+tela-plantao|serie|Diga uma série de médico, advogado, polícia ou detetive|De qualquer país.|f
+tela-teen|serie|Diga uma série de adolescente ou de escola|De qualquer país.|f
+tela-netflix|serie|Diga uma série original da Netflix|Vale minissérie, documentário e reality.|f
+tela-hbo|serie|Diga uma série da HBO, do Prime Video, do Disney+ ou da Apple TV|Produção original de um deles.|f
+tela-anos90-serie|serie|Diga uma série de TV estrangeira de antes de 2005|Que estreou até 2004, sem ser desenho.|f
+tela-assassino|coisa|Diga um assassino, monstro ou boneco de filme de terror|O nome dele ou como é chamado.|f
+tela-objeto|coisa|Diga uma arma, objeto ou roupa famosa de filme|Objeto que todo mundo liga a um filme ou série.|f
+tela-veiculo|coisa|Diga um carro, nave, navio ou avião famoso de filme ou série|O nome dele, o modelo ou de quem é.|f
+tela-lugar|coisa|Diga um lugar inventado de filme ou série|Cidade, planeta, reino, escola, bar ou hotel que não existe.|f
+tela-profissao|coisa|Diga uma profissão de quem trabalha em filme ou série|Na frente ou atrás da câmera.|genero
+tela-genero|coisa|Diga um gênero ou tipo de filme|Gênero, subgênero ou formato.|
+tela-cinema|coisa|Diga uma coisa que se encontra num cinema|Objeto, lugar, comida ou pessoa de quem vai ver um filme.|
+tela-estudio|coisa|Diga um estúdio de cinema, canal de séries ou serviço de streaming|Do Brasil ou de fora.|f

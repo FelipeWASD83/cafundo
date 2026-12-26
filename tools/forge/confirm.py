@@ -18,7 +18,7 @@ from text import key, plain
 
 PAUSE = 5       # seconds between requests: the search has a tight limit and asks to be respected
 OUT = WORK / "work" / "confirm.json"
-ANCHOR = {"anime": "anime", "jogos": "jogo eletrônico", "futebol": "futebol", "biblia": "Bíblia", "gerais": ""}
+ANCHOR = {"anime": "anime", "jogos": "jogo eletrônico", "futebol": "futebol", "biblia": "Bíblia", "telas": "filme", "musica": "música", "desenhos": "desenho animado", "historia": "história", "gerais": ""}
 
 
 def search(lang, name, more):

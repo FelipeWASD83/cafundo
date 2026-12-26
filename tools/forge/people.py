@@ -89,6 +89,54 @@ Joaquim, 55, presbiteriano, gosta de história do Antigo Testamento
 Aparecida, 58, reza o terço e vê filme bíblico na TV
 Lucas, 28, voltou para a igreja faz um ano, lê a NTLH
 Natália, 32, viu as novelas bíblicas da Record""",
+    "telas": """Sérgio, 47, da época da locadora, vê Tela Quente e Sessão da Tarde
+Bianca, 21, maratona série na Netflix e segue página de filme
+Vinícius, 29, viu todos da Marvel e de Star Wars no cinema
+Dona Regina, 63, gosta de romance e de filme antigo na TV
+Gabriel, 14, vê só o que está em alta, terror e super-herói
+Cláudia, 38, gosta de comédia romântica e de série de médico
+Murilo, 34, cinéfilo, vê Tarantino, Kubrick e filme do Oscar
+Jéssica, 25, fã de Harry Potter, Crepúsculo e Stranger Things
+Nelson, 55, gosta de faroeste, de ação e de 007
+Tatiana, 31, viu Friends dez vezes e gosta de Grey's Anatomy
+Leonardo, 19, discute Breaking Bad e Game of Thrones na internet
+Rosana, 44, vê filme dublado com os filhos no sábado""",
+    "musica": """Márcia, 45, ouve sertanejo e Roberto Carlos no carro
+Kaique, 17, funk, trap e TikTok
+Eliane, 58, MPB, bossa nova e vinil
+Rogério, 40, roqueiro, metal e Legião Urbana
+Isabela, 22, pop estrangeiro, k-pop e Anitta
+Seu Dorival, 68, samba de raiz e seresta
+Jefferson, 33, pagode dos anos 90 e churrasco
+Luciana, 36, evangélica, canta no louvor da igreja
+Zé Carlos, 50, forró, baião e São João
+Aline, 27, axé, Carnaval e festa
+Fábio, 31, toca violão, gosta de rock alternativo e indie
+Marta, 53, ouvia rádio FM nos anos 80 e novela da Globo""",
+    "desenhos": """Thiago, 33, cresceu com TV Globinho e Cartoon Network
+Lorena, 20, viu Hora de Aventura, Gravity Falls e filme da Pixar
+Marcos, 46, via He-Man, Thundercats e Caverna do Dragão no Xou da Xuxa
+Pietro, 9, vê desenho no YouTube e na Netflix
+Juliana, 37, mãe de duas crianças pequenas, sabe Peppa e Bluey de cor
+Renato, 28, vê Os Simpsons, South Park e Rick and Morty
+Dona Vera, 60, via Tom e Jerry e Pica-Pau com os filhos
+Camila, 25, da época de iCarly, Hannah Montana e Padrinhos Mágicos
+Otávio, 16, vê meme de desenho e Bob Esponja
+Simone, 41, gostava de Pica-Pau, Smurfs e boneca
+Rafaela, 30, fã de princesa da Disney e de Shrek
+Caíque, 23, viu Ben 10, Jovens Titãs e Avatar""",
+    "historia": """Professor Hélio, 52, dá aula de história em escola pública
+Letícia, 18, estuda para o Enem
+Artur, 26, joga Age of Empires e God of War e gosta de mitologia
+Dona Célia, 65, vê documentário e novela de época
+Bernardo, 13, leu Percy Jackson e gosta de Egito
+Ricardo, 43, fã de Segunda Guerra, vê History Channel
+Mônica, 35, advogada, acompanha política
+Edson, 58, mecânico, viveu a ditadura e os planos econômicos
+Clara, 22, universitária de letras, gosta de mitologia
+Josué, 47, pastor, conhece o mundo antigo pela Bíblia
+Patrícia, 30, viu novela e série de rainha e de viking
+Murilo, 16, aprende história por vídeo na internet""",
 }
 
 

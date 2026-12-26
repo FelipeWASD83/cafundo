@@ -24,7 +24,8 @@ Resposta recusada não encerra a rodada: dá para tentar outra enquanto houver p
 - **Diário:** as mesmas sete perguntas para aquela data, uma tentativa, vira à meia-noite.
 - **Livre:** partidas à vontade, sem repetir pergunta recente nem gastar as próximas do diário.
 - **Arquivo:** os dias perdidos, sem contar para a sequência.
-- **Pacotes:** futebol, anime, jogos e Bíblia, cada um com recorde e progresso próprios.
+- **Infinito:** três lampiões e nenhum fim marcado. Pergunta sem resposta apaga um, resposta de 100 pontos acende um de volta, e o pavio encurta a cada pergunta. Acabou a luz, acabou o buraco.
+- **Pacotes:** futebol, anime, jogos, Bíblia, filmes e séries, música, desenhos, e história e mitos, cada um com recorde e progresso próprios.
 - **Ao contrário:** ganha quem der a resposta mais óbvia. O mundo vira do avesso e a placa muda de cor, para não haver engano.
 
 Os Achados guardam a sequência, os recordes, as médias e as respostas mais raras. Recusou uma resposta certa? No fim da partida dá para contestar, escolher a faixa, e ela passa a valer dali em diante.

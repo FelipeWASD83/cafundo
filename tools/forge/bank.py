@@ -2,7 +2,7 @@
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PACKS = ("futebol", "anime", "jogos", "biblia")
+PACKS = ("futebol", "anime", "jogos", "biblia", "telas", "musica", "desenhos", "historia")
 
 
 class Question:

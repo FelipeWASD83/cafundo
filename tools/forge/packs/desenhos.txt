@@ -1,0 +1,57 @@
+toon-cartoon|canal|Diga um desenho do Cartoon Network|Que passou no canal, de qualquer época.|f
+toon-nick|canal|Diga um desenho ou série da Nickelodeon|Do canal, com ou sem gente de verdade.|f
+toon-disney|canal|Diga um desenho ou série do Disney Channel, da Jetix ou da Fox Kids|Que passou em um deles.|f
+toon-aberta|canal|Diga um desenho que passou na TV Globinho, no Bom Dia & Cia ou no Xou da Xuxa|De qualquer país. Anime vale.|f
+toon-80|epoca|Diga um desenho dos anos 80 ou de antes|Que estreou até 1989.|f
+toon-90|epoca|Diga um desenho dos anos 90|Que estreou de 1990 a 1999.|f
+toon-2010|epoca|Diga um desenho que estreou de 2010 para cá|De TV, streaming ou internet.|f
+toon-adulto|tipo|Diga um desenho feito para adulto|De qualquer país.|f
+toon-pequeno|tipo|Diga um desenho para criança bem pequena|De TV ou da internet.|f
+toon-heroi|tipo|Diga um desenho de super-herói|Série ou filme de animação.|f
+toon-menina|tipo|Diga um desenho em que a personagem principal é menina ou mulher|Série ou filme de animação de qualquer país.|f
+toon-animal|tipo|Diga um desenho em que o personagem principal é bicho|Série ou filme de animação de qualquer país.|f
+toon-br|tipo|Diga um desenho ou filme de animação brasileiro|De TV, cinema ou internet.|
+toon-aventura|tipo|Diga um desenho de aventura, mistério ou fantasia|Série de animação de qualquer país.|f
+toon-boneco|tipo|Diga um programa com bonecos, fantoches ou massinha|Do Brasil ou de fora.|f
+toon-simpsons|turma|Diga um personagem de Os Simpsons|Família, vizinho, colega ou bicho.|f
+toon-griffin|turma|Diga um personagem de Uma Família da Pesada, Futurama ou American Dad|De qualquer um dos três.|f
+toon-southpark|turma|Diga um personagem de South Park ou Rick and Morty|De qualquer temporada.|f
+toon-bob|turma|Diga um personagem ou lugar de Bob Esponja|De qualquer temporada ou filme.|f
+toon-padrinhos|turma|Diga um personagem de Os Padrinhos Mágicos, Jimmy Neutron ou Danny Phantom|De qualquer um dos três.|f
+toon-ben|turma|Diga um personagem ou alienígena de Ben 10|De qualquer série.|f
+toon-titas|turma|Diga um personagem de Jovens Titãs ou Liga da Justiça|Herói, vilão ou ajudante da animação.|f
+toon-dexter|turma|Diga um personagem de As Meninas Superpoderosas, Dexter ou Johnny Bravo|De qualquer um dos três.|f
+toon-coragem|turma|Diga um personagem de Coragem, Du, Dudu e Edu, KND ou As Terríveis Aventuras de Billy e Mandy|De qualquer um dos quatro.|f
+toon-hora|turma|Diga um personagem de Hora de Aventura, Apenas um Show ou Gumball|De qualquer um dos três.|f
+toon-gravity|turma|Diga um personagem de Gravity Falls, Steven Universo ou Phineas e Ferb|De qualquer um dos três.|f
+toon-avatar|turma|Diga um personagem de Avatar: A Lenda de Aang|Vale também A Lenda de Korra. Bicho vale.|f
+toon-looney|turma|Diga um personagem dos Looney Tunes|Da turma do Pernalonga.|f
+toon-popeye|turma|Diga um personagem de Tom e Jerry, Popeye ou Pica-Pau|De qualquer um dos três.|f
+toon-scooby|turma|Diga um personagem de Scooby-Doo, Os Flintstones ou Os Jetsons|De qualquer um dos três.|f
+toon-mickey|turma|Diga um personagem da turma do Mickey ou de Patópolis|Dos desenhos ou dos gibis.|f
+toon-heman|turma|Diga um personagem de He-Man, Thundercats ou Caverna do Dragão|Vale também She-Ra.|f
+toon-tartaruga|turma|Diga um personagem das Tartarugas Ninja, dos Transformers ou dos Smurfs|De qualquer um dos três.|f
+toon-peppa|turma|Diga um personagem de Peppa Pig, Patrulha Canina, Bluey ou Galinha Pintadinha|De qualquer um dos quatro.|f
+toon-shrek|cinema|Diga um personagem de Shrek|De qualquer filme, com o Gato de Botas.|f
+toon-gelo|cinema|Diga um personagem de A Era do Gelo, Madagascar ou Rio|De qualquer filme das três séries.|f
+toon-dragao|cinema|Diga um personagem de Kung Fu Panda, Como Treinar o Seu Dragão ou Meu Malvado Favorito|De qualquer filme das três séries.|f
+toon-toy|cinema|Diga um personagem de Toy Story, Monstros S.A. ou Carros|De qualquer filme das três séries.|f
+toon-nemo|cinema|Diga um personagem de Procurando Nemo, Os Incríveis, Up ou Divertida Mente|De qualquer filme delas.|f
+toon-leao|cinema|Diga um personagem de O Rei Leão, Aladdin ou A Pequena Sereia|Dos filmes ou das séries.|f
+toon-frozen|cinema|Diga um personagem de Frozen, Moana, Enrolados ou Encanto|Dos filmes ou dos curtas.|f
+toon-princesa|cinema|Diga uma princesa, rainha ou heroína de desenho|De filme ou de série.|f
+toon-ajudante|cinema|Diga um ajudante, mascote ou bichinho de estimação de desenho|De filme ou de série.|f
+toon-vilao|gente|Diga um vilão de desenho animado|De série ou de filme.|f
+toon-pai|gente|Diga um pai, mãe, avô ou avó de desenho|O nome ou como é chamado.|f
+toon-crianca|gente|Diga uma criança de desenho animado|O nome do personagem.|f
+toon-rato|gente|Diga um gato, rato ou coelho de desenho|O nome do personagem.|f
+toon-monstro|gente|Diga um monstro, robô ou alienígena de desenho|O nome do personagem ou da espécie.|f
+toon-lugar|coisa|Diga uma cidade, casa ou lugar de desenho|Lugar inventado, com nome.|f
+toon-objeto|coisa|Diga um objeto, carro ou poder famoso de desenho|Coisa que todo mundo liga a um desenho.|f
+toon-bordao|coisa|Diga um bordão ou frase de desenho|Como se diz na dublagem brasileira.|
+toon-teen|infancia|Diga uma série com gente de verdade feita para criança ou adolescente|Do Brasil ou de fora.|f
+toon-icarly|infancia|Diga um personagem de iCarly, Drake & Josh, Hannah Montana ou Os Feiticeiros de Waverly Place|De qualquer uma das quatro.|f
+toon-boneca|infancia|Diga uma linha de bonecos, carrinhos ou brinquedos de marca|Marca ou linha conhecida no Brasil.|f
+toon-colecao|infancia|Diga uma coisa que criança colecionava ou levava para a escola|De qualquer década.|
+toon-lanche|infancia|Diga um doce, salgadinho ou bebida com gosto de infância|Com marca ou sem.|
+toon-parque|infancia|Diga um filme de animação lançado antes de 2000|De qualquer país.|f

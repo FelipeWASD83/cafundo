@@ -1,0 +1,20 @@
+# Hand review of the pack of history and myths.
+era-imperador: drop=Júlio César,Odoacro;; nope=Júlio César>foi ditador de Roma, nunca imperador
+era-ditador: drop=Orbán
+era-franca: drop=18 Brumário;; form=18 de Brumário>18 Brumário,Golpe do 18 de Brumário
+era-seculo21: form=Ataques de 11 de setembro>Onze de Setembro,11 de setembro
+era-ruina: nope=Taj Mahal>é do século 17, depois de 1500
+era-inglesa: form=Rainha Ana>Ana da Inglaterra,Ana da Grã-Bretanha
+era-imperio: add=Reino da Macedônia|60|Macedônia Antiga,Império Macedônio,Macedônia,Império de Alexandre|De Filipe II e Alexandre, o Grande;; add=Império Hitita|60|Reino Hitita,Hititas,Hatti|Da Anatólia, rival do Egito antigo
+era-revolta: form=Revolta de Filipe dos Santos>Revolta de Vila Rica,Vila Rica,Sedição de Vila Rica;; add=Cangaço|60|Guerra do Cangaço|Bandos armados do sertão, até 1940
+era-independencia: form=Freire de Andrade>Francisco de Paula Freire,Francisco de Paula Freire de Andrade
+era-seculo20: form=Crise de 1929>Quebra da bolsa de 29,Quebra da Bolsa de Nova York,Crash de 1929,Queda da bolsa de 1929,Quebra da bolsa
+era-seculo21: form=Rompimento da barragem de Mariana>Rompimento de Mariana,Tragédia de Mariana,Desastre de Mariana;; form=Rompimento da barragem de Brumadinho>Rompimento de Brumadinho,Tragédia de Brumadinho,Desastre de Brumadinho
+era-desastre: add=Incêndio do Gran Circus|85|Gran Circus de Niterói,Gran Circus,Incêndio do Gran Circo Norte-Americano,Incêndio do circo de Niterói|Em Niterói, em 1961, com cerca de 500 mortos
+era-oficio: add=Cortador de gelo|60|Vendedor de gelo,Entregador de gelo|Tirava blocos de gelo de lagos ou os entregava nas casas;; add=Arrumador de pinos|85|Armador de pinos,Pinsetter|Levantava os pinos do boliche à mão
+era-mulher: noform=Wangari Maathai>Maathai
+era-mulher: form=Mata Hari>Mata Hai
+era-corte: noreverse
+era-ditador: noreverse
+era-egito-deus: noreverse
+era-heroi: noreverse

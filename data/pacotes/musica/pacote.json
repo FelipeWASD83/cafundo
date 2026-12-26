@@ -1,0 +1,14 @@
+{
+ "id": "musica",
+ "name": "Música",
+ "line": "Do vinil da sala à música que não sai da cabeça.",
+ "order": 6,
+ "decor": {
+  "accent": "#46d6c4",
+  "props": [
+   "record",
+   "guitar",
+   "mic"
+  ]
+ }
+}

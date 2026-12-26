@@ -1,0 +1,14 @@
+{
+ "id": "desenhos",
+ "name": "Desenhos",
+ "line": "Do sábado de manhã na TV ao streaming de hoje.",
+ "order": 7,
+ "decor": {
+  "accent": "#8fe0f0",
+  "props": [
+   "vhs",
+   "bear",
+   "robot"
+  ]
+ }
+}

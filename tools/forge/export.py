@@ -24,6 +24,7 @@ SOURCES = {
     "vero": ("VERO, dicionário ortográfico do LibreOffice", "https://pt-br.libreoffice.org/projetos/vero", "2026-12-25", "LGPLv3 ou MPL"),
     "tipnr": ("STEPBible TIPNR, com nomes de NTLH, NAA, ARA, ARC e NVI", "https://github.com/STEPBible/STEPBible-Data", "2026-12-25", "CC BY 4.0"),
     "enwiki": ("Títulos da Wikipédia em inglês (nomes estrangeiros)", "https://dumps.wikimedia.org/enwiki/latest/", "2026-12-26", "CC BY-SA 4.0"),
+    "wikipages": ("Páginas da Wikipédia em português e em inglês, lidas uma a uma", "https://pt.wikipedia.org/", "2026-12-26", "CC BY-SA 4.0"),
     "models": ("Lista feita com modelos de linguagem e revisada", "", "2026-12-25", "própria"),
 }
 LEAD = {"rio": ["rio"], "suco": ["suco de"], "praia": ["praia de", "praia do", "praia da"], "estadio": ["estádio"], "cha": ["chá de"],
@@ -149,6 +150,11 @@ FIRST = (1, 4, 7, 8, "A", "B", "C", "D", "E")
 # Characters are called by the first name or by the last one; not by what is only a title or a colour.
 PEOPLE = re.compile(r"personagem|garota|menina|vil[ãa]|her[óo][ií]|protagonista|ninja|pirata|chefe|lutador|mulher|menino|mestre|cavaleiro|sensei|professor", re.I)
 BALL = re.compile(r"jogador|t[ée]cnico|goleiro|zagueiro|lateral|atacante|meia|volante|brasileiro que jogou|estrangeiro que|Bola de Ouro|ídolo|juiz|convocado|craque|jogadora|Copa pelo", re.I)
+# In the packs written by hand, only when the question asks for nobody but people.
+HUMAN = re.compile(r"personagem|pessoa|ator ou atriz|general|ditador|presidente|político|grego famoso|romano famoso|mulher famosa|líder|Prêmio Nobel|pirata|cangaceiro|guitarrista|rapper|cantora? |vilão|criança|pai, mãe|assassino", re.I)
+THINGS = re.compile(r"lugar|coisa|lei\b|acontecimento|país|objeto|grupo|banda|planeta|casa\b|criatura|filme, |carro|música|instrumento|um filme|um desenho (?:para|em)|uma série")
+HAND = ("telas", "musica", "desenhos", "historia")
+BARE = set("dom dona sao santa papa rei tia tio vovo vovó vo papai mamae seu mc dj ze joao jose maria ".split())
 TITLED = set("river plate santos junior filho neto silva souza ".split()) | set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
 
@@ -323,11 +329,11 @@ def build(q):
     if q.id.startswith(("expressao", "giria", "regional")):
         for i in items:
             i["forms"] += said_otherwise(i["name"])
-    if PEOPLE.search(q.text) and q.pack in ("anime", "jogos") or q.pack == "futebol" and BALL.search(q.text):
+    if PEOPLE.search(q.text) and q.pack in ("anime", "jogos") or q.pack == "futebol" and BALL.search(q.text) or q.pack in HAND and HUMAN.search(q.text) and not THINGS.search(q.text):
         for i in items:
             parts = [w for w in i["name"].split() if w[:1].isupper()]
             if 2 <= len(parts) <= 3:
-                i["forms"] += [w for w in (parts[0], parts[-1]) if len(w) > 3 and plain(w) not in TITLED]
+                i["forms"] += [w for w in (parts[0], parts[-1]) if len(w) > 3 and plain(w) not in TITLED and not (q.pack in HAND and plain(w) in BARE)]
     names = {key(i["name"]) for i in items}
     holders = defaultdict(list)
     for i in items:
@@ -375,7 +381,7 @@ def build(q):
         answers.append([shown(i["name"]), i["points"], "; ".join(forms), what, origin])
     used = {o for i in items for o in i["from"]}
     kinds = [k for k, on in (("wikipedia", any(i.get("page") for i in items) or any(o[:2] in ("W:", "C:") for o in used)), ("wiktionary", any(o.startswith("D:") for o in used)),
-                             ("ibge", q.city is not None), ("vero", q.exact), ("tipnr", "tipnr" in used), ("enwiki", any(a[4].startswith("Wikipédia em inglês") for a in answers)), ("models", q.city is None)) if on]
+                             ("ibge", q.city is not None), ("vero", q.exact), ("tipnr", "tipnr" in used), ("enwiki", q.pack not in HAND and any(a[4].startswith("Wikipédia em inglês") for a in answers)), ("wikipages", q.pack in HAND and any(i.get("refs") for i in items)), ("models", q.city is None)) if on]
     for name, why in judge["bad"].items():
         if why and key(name) not in names and not any(key(name) == key(f) for i in items for f in i["forms"]) and len(name) < 50:
             nope.setdefault(name, why.strip().rstrip(".")[:90])
@@ -402,7 +408,7 @@ def build(q):
         fast = [f for f in (read("crowd", q.id) or {"fast": []})["fast"] if f]
         if q.pack != "gerais" and items:
             names = {key(n) for i in items[:tie] for n in [i["name"], *i["forms"]]}
-            reverse = reverse and sum(key(f[0]) in names for f in fast) < 0.95 * len(fast)
+            reverse = reverse and sum(key(f[0]) in names for f in fast) < (0.8 if q.pack in HAND else 0.95) * len(fast)
     out = {"id": q.id, "theme": q.theme, "text": q.text, "what": q.what, "level": level or easy(q), "reverse": reverse, "tied": tie}
     if q.exact:
         out["exact"] = True

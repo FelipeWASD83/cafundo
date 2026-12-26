@@ -1,0 +1,14 @@
+{
+ "id": "historia",
+ "name": "História e mitos",
+ "line": "Dos deuses do Olimpo ao plano econômico que o seu pai xinga até hoje.",
+ "order": 8,
+ "decor": {
+  "accent": "#d8b888",
+  "props": [
+   "helmet",
+   "crown",
+   "column"
+  ]
+ }
+}

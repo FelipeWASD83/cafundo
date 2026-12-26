@@ -1,0 +1,40 @@
+# Hand review of the pack of music.
+som-morreu: drop=Milionário,Vinny,Sylvinha Araújo
+som-raul: nope=Chove Chuva>é de Jorge Ben Jor
+som-mpb: nope=Águas de Março>é de Tom Jobim;; nope=Trem das Onze>é de Adoniran Barbosa
+som-rap: nope=Rap da Felicidade>é funk;; nope=Sobrevivendo no Inferno>é o disco, não uma música
+som-axe: 30=Chame Gente
+som-romantica: add=Faltando um Pedaço|60||Djavan, de 1981
+som-igreja: add=Quão Grande É o Meu Deus|60|Quão Grande é Meu Deus|Versão de How Great Is Our God, cantada por Soraya Moraes
+som-novela: form=Tieta>Tema de Tieta
+som-festa: drop=Happy Christmas (War Is Over);; form=Happy Xmas (War Is Over)>So This Is Christmas,Happy Christmas War Is Over,Happy Christmas
+som-corda: form=Bandolim>Mandolim,Mandolina
+som-sertaneja: form=Dormi na Praça>Seu Guarda Eu Não Sou Vagabundo
+som-igreja: form=Porque Ele Vive>Deus Enviou
+som-funk: form=Rap das Armas>Morro do Dendê
+som-coracao: drop=Exagerado,Saudosismo,Meteoro,Faltando um Pedaço;; nope=Exagerado>o título não tem nenhuma das palavras;; add=Que Se Chama Amor|60||Sucesso do Só pra Contrariar, de 1993;; add=Paixão de Peão|85||Moda sertaneja de Chitãozinho e Xororó
+som-mpb: add=Meu Bem, Meu Mal|85|Meu Bem Meu Mal|De Caetano Veloso, gravada também por Gal Costa
+som-samba: add=Samba da Bênção|60|Samba da Benção|De Vinicius de Moraes e Baden Powell
+som-forro: add=Tem Cabaré Essa Noite|60||Piseiro de Nivaldo Marques com Nattan;; add=Xaxado|85||De Luiz Gonzaga, no ritmo dos cangaceiros
+som-axe: add=A Galera|85||De Ivete Sangalo
+som-funk: add=Tô Tranquilão|60||De MC Sapão;; nope=Bonde do Tigrão>é o grupo, não uma música
+som-romantica: form=Eu Te Devoro>Te Devoro;; add=Perfeita Simetria|85||Dos Engenheiros do Hawaii;; add=Sonho de Amor|85||Sucesso de Patrícia Marx;; add=Os Outros|85||Do Kid Abelha;; add=Cuida Bem Dela|60||De Henrique e Juliano;; add=Mulher (Sexo Frágil)|85|Mulher,Sexo Frágil|De Erasmo Carlos, de 1981
+som-igreja: add=A Ele a Glória|60||Louvor de Gabriela Rocha;; add=Galhos Secos|60||Da banda Êxodus
+som-novela: add=Chuva de Prata|85||De Gal Costa com o Roupa Nova;; add=Sozinho|60||Com Caetano Veloso, em Suave Veneno, de 1999
+som-engracada: form=Segura o Tchan>Tchan,É o Tchan;; add=Seu Cuca É Eu|85|Seu Cuca|Do grupo Pirraça, dos anos 90
+som-fauna: add=Pavão Mysteriozo|60|Pavão Misterioso|De Ednardo, tema da novela Saramandaia;; add=Cavalo de Fogo|85||Abertura do desenho, cantada em português;; add=Coconut|85||De Harry Nilsson, de 1971
+som-gospel: add=Comunidade Shalom|85|Comunidade Católica Shalom,Missionário Shalom|Comunidade católica com ministério de música
+som-morreu: nope=Mamonas Assassinas>é a banda, diga um dos integrantes
+som-festival: form=Barretos>Festival de Barretos,Festa do Peão de Barretos
+som-samba: drop=Ela Vai Voltar
+som-axe: drop=Kuduro
+som-engracada: drop=Kuduro
+som-cinema: drop=Imortal
+som-novela: drop=Unchained Melody,Porto Solidão
+som-marca: noform=Bang & Olufsen>B&O
+som-roberto: tie=2;; reverse
+som-funk: tie=2;; reverse
+som-samba: tie=2;; reverse
+som-metal: tie=2;; reverse
+som-beatles: tie=3;; reverse
+som-pagode: tie=2;; reverse

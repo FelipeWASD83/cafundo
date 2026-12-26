@@ -61,11 +61,15 @@ powershell -ExecutionPolicy Bypass -File tools\install.ps1
 
 `build.ps1` compila o programa que se entrega: sem depender do Visual C++ e sem caminho deste PC dentro dele. `package.py` monta `target/pacote` (com `zip`, também o arquivo da release). `install.ps1` copia para `%LOCALAPPDATA%\Programs\Cafundo` e cria o atalho; agente roda pelo terminal do sistema, porque o AppData que ele vê pode ser virtual.
 
+**Modo Infinito:** `Mode::Endless` em `save.rs`, regras em `session.rs` (lampiões, pavio) e `pick::next` (qual pergunta vem); fica guardado à parte da partida comum. O chão depois dos 700 é o mesmo desenho com outras cores (`scene.rs`, `beyond`).
+
 **Publicar** (decisão do dono): `tools\publicar-versao.ps1`, com o commit da versão já no GitHub. Compila, monta o `.zip`, confere e cria a release, de onde o jogo se atualiza (`crates/game/src/update.rs`).
 
 ## Refazer ou completar as listas
 
 Tudo em `tools/forge`, nesta ordem: `run.py` (junta fontes, simula brasileiros e dá a posição), `export.py brief <id>` (ler) e `review/*.txt` (corrigir), `blind.py` (respostas dadas às cegas), `audit.py same` e `settle` (depois de rodada funda), `tell.py` (a linha que explica e a segunda opinião dos 100), `confirm.py` (fonte dos 100), `export.py` sem nada (escreve `data/`), `sources.py` (escreve `FONTES.md`). Sem gastar com API, por agentes da própria sessão: `refused.py ARQ --turn X` (mede e mostra o que um testador às cegas escreveu e o jogo recusou), `sheet.py write/read` (as linhas que explicam e a segunda opinião dos 100) e `ways.py` (outros jeitos de escrever, em `review/formas.txt`). Rodar `export.py` com ids na escrita apaga os outros: para gravar, sempre sem id.
+
+**Pacote novo sem gastar com API** (foi assim com telas, música, desenhos e história): agentes da sessão escrevem em `.forge/agent/new` duas listas independentes (`a-PACOTE-NN.txt` e `b-PACOTE-NN.txt`) e as respostas de gente simulada (`c-PACOTE-NN.txt`), com as instruções que estão lá; `pages.py` baixa as páginas da Wikipédia sobre cada obra ou artista; `hand.py` junta tudo e grava o que o `export.py` lê, e `hand.py doubt` separa o que só uma mão escreveu e não tem fonte, para outro agente julgar. `rare-PACOTE.txt` guarda a resposta rara de doze fãs (instruções em `RARA.md`): é com ela que o conferidor compara o pacote novo com os antigos. O que falta na lista vem de outro agente (`FALTA.md`), passa por um juiz e entra por `ways.py`. Depois é o caminho de sempre: revisão, `sheet.py`, `ways.py` e `refused.py`.
 
 `review/zz-juizo.txt` é a última palavra: a segunda leitura das linhas que contradiziam a própria resposta (errada saiu, linha ruim foi reescrita).
 

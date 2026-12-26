@@ -29,7 +29,9 @@ Uma linha por item, na mesma ordem, sem comentário: número|quantos|orgulho
 
 WHO = {"gerais": "brasileiros comuns, de todas as idades e regiões", "futebol": "brasileiros que gostam de futebol, sem serem especialistas",
        "anime": "brasileiros que gostam de anime, sem serem especialistas", "jogos": "brasileiros que gostam de videogame, sem serem especialistas",
-       "biblia": "brasileiros que leem a Bíblia ou vão à igreja, sem serem estudiosos"}
+       "biblia": "brasileiros que leem a Bíblia ou vão à igreja, sem serem estudiosos",
+       "telas": "brasileiros que gostam de filme e série, sem serem especialistas", "musica": "brasileiros que gostam de música, sem serem especialistas",
+       "desenhos": "brasileiros que cresceram vendo desenho, sem serem especialistas", "historia": "brasileiros que gostam de história e mitologia, sem serem especialistas"}
 
 
 def valid(q):

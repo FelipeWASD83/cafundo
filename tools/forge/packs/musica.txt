@@ -1,0 +1,57 @@
+som-beatles|sucesso|Diga uma música dos Beatles|Gravada pela banda.|f
+som-queen|sucesso|Diga uma música do Queen, do ABBA ou dos Bee Gees|Gravada por um dos três.|f
+som-jackson|sucesso|Diga uma música de Michael Jackson, Madonna ou Whitney Houston|Gravada por um dos três.|f
+som-rock-fora|sucesso|Diga uma música de rock estrangeira|De qualquer época.|f
+som-rock-br|sucesso|Diga uma música de rock brasileiro|De qualquer época.|
+som-legiao|sucesso|Diga uma música da Legião Urbana, do Cazuza ou dos Paralamas do Sucesso|Com o Barão Vermelho vale.|
+som-raul|sucesso|Diga uma música de Raul Seixas, Rita Lee ou Tim Maia|Com Os Mutantes vale.|
+som-roberto|sucesso|Diga uma música de Roberto Carlos, Erasmo Carlos ou da Jovem Guarda|Gravada por alguém da turma.|
+som-mpb|sucesso|Diga uma música de Caetano Veloso, Gilberto Gil, Chico Buarque ou Djavan|Composta ou gravada por um deles.|
+som-bossa|sucesso|Diga uma música de bossa nova ou de Tom Jobim, Vinicius ou Elis Regina|Composta ou gravada por alguém do estilo.|
+som-samba|sucesso|Diga uma música de samba ou de pagode|De qualquer época.|
+som-sertaneja|sucesso|Diga uma música sertaneja|Moda de viola, romântica ou universitária.|
+som-marilia|sucesso|Diga uma música de Marília Mendonça, Jorge e Mateus, Gusttavo Lima ou Henrique e Juliano|Gravada por um deles.|
+som-forro|sucesso|Diga uma música de forró, baião ou piseiro|De Luiz Gonzaga até hoje.|
+som-axe|sucesso|Diga uma música de axé ou de Carnaval da Bahia|De qualquer época.|
+som-funk|sucesso|Diga uma música de funk brasileiro|De qualquer época.|
+som-anitta|sucesso|Diga uma música de Anitta, Ivete Sangalo, Ludmilla ou Luísa Sonza|Gravada por uma delas.|
+som-rap|sucesso|Diga uma música de rap ou trap brasileiro|De qualquer época.|
+som-pop|sucesso|Diga uma música pop estrangeira de 2000 para cá|De qualquer país.|f
+som-80|sucesso|Diga uma música estrangeira dos anos 80 ou 90|Lançada de 1980 a 1999.|f
+som-latina|sucesso|Diga uma música cantada em espanhol|De qualquer época.|f
+som-romantica|ocasiao|Diga uma música romântica brasileira|Daquelas de dedicar para alguém.|
+som-igreja|ocasiao|Diga um hino, louvor ou música de igreja|Católica ou evangélica.|
+som-festa|ocasiao|Diga uma música de Natal, de aniversário ou de festa junina|Cantada no Brasil.|
+som-cinema|ocasiao|Diga uma música que ficou famosa por causa de um filme|Trilha, tema ou canção de animação.|f
+som-novela|ocasiao|Diga uma música que tocou em novela|Abertura ou tema de personagem.|
+som-engracada|ocasiao|Diga uma música brasileira engraçada ou de duplo sentido|De qualquer estilo.|
+som-mulher|ocasiao|Diga uma música que tem nome de gente no título|Brasileira ou estrangeira.|f
+som-lugar|ocasiao|Diga uma música que tem nome de lugar no título|Cidade, estado, país, rua, praia ou bairro.|f
+som-coracao|ocasiao|Diga uma música brasileira que tem "amor", "coração", "saudade" ou "paixão" no título|Vale também "amar" e "apaixonado".|
+som-fauna|ocasiao|Diga uma música que tem bicho, planta ou comida no título|Brasileira ou estrangeira.|f
+som-metal|artista|Diga uma banda de metal ou de hard rock|De qualquer país.|f
+som-alternativo|artista|Diga uma banda de grunge, punk, emo ou rock alternativo|De qualquer país.|f
+som-boyband|artista|Diga uma boy band, girl band ou grupo de k-pop|De qualquer época.|f
+som-rapper|artista|Diga um rapper estrangeiro|Homem, mulher ou grupo.|f
+som-diva|artista|Diga uma cantora pop estrangeira|De qualquer época.|f
+som-dj|artista|Diga um DJ ou artista de música eletrônica|Brasileiro ou estrangeiro.|f
+som-jazz|artista|Diga um artista de jazz, blues ou soul|Cantor, músico ou grupo.|f
+som-reggae|artista|Diga um artista ou uma música de reggae|Brasileiro ou estrangeiro.|f
+som-latino|artista|Diga um artista que canta em espanhol|Cantor, cantora ou grupo.|f
+som-rock-antigo|artista|Diga uma banda ou cantor brasileiro que fez sucesso nos anos 80|De qualquer estilo.|
+som-pagode|artista|Diga um grupo ou cantor de pagode|De qualquer época.|
+som-forrozeiro|artista|Diga uma banda ou cantor de forró|Do baião ao piseiro.|
+som-gospel|artista|Diga um cantor, cantora ou grupo de música religiosa|Católico ou evangélico, do Brasil ou de fora.|
+som-guitarra|artista|Diga um guitarrista, baixista ou baterista famoso|Brasileiro ou estrangeiro.|f
+som-morreu|artista|Diga um cantor ou músico brasileiro que já morreu|De qualquer época.|
+som-disco|disco|Diga um disco estrangeiro famoso|Álbum de estúdio, ao vivo ou trilha.|f
+som-disco-br|disco|Diga um disco brasileiro famoso|Álbum de estúdio, ao vivo ou acústico.|
+som-classica|disco|Diga uma obra de música clássica, uma ópera ou um balé|O nome ou o apelido da obra.|f
+som-festival|disco|Diga um festival de música, prêmio ou programa musical|Do Brasil ou de fora.|f
+som-corda|som|Diga um instrumento de corda|De arco, de dedilhar ou de percutir.|
+som-sopro|som|Diga um instrumento de sopro|De qualquer cultura.|
+som-marca|som|Diga uma marca de instrumento, amplificador, fone ou caixa de som|De qualquer país.|f
+som-show|som|Diga uma coisa que tem em show ou em estúdio de música|Objeto, equipamento ou pessoa.|
+som-ouvir|som|Diga um aparelho, aplicativo ou objeto de ouvir música|Antigo ou atual.|
+som-estilo|som|Diga um estilo de rock ou de música eletrônica|Subgênero com nome próprio.|f
+som-oficio|som|Diga um trabalho de quem vive de música|No palco, no estúdio ou fora deles.|genero

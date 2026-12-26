@@ -1,0 +1,14 @@
+{
+ "id": "telas",
+ "name": "Filmes e séries",
+ "line": "Da fita da locadora ao episódio que você jurou que era o último.",
+ "order": 5,
+ "decor": {
+  "accent": "#ffb23f",
+  "props": [
+   "camera",
+   "popcorn",
+   "ticket"
+  ]
+ }
+}

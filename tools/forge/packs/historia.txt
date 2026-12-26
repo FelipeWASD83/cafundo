@@ -1,0 +1,58 @@
+era-heroi|mito|Diga um herói, rei ou mortal da mitologia grega|Quem não era deus. Semideus vale.|
+era-monstro|mito|Diga um monstro, criatura ou titã da mitologia grega|De qualquer mito.|
+era-lugar-mito|mito|Diga um lugar ou objeto da mitologia grega|Com nome próprio ou conhecido.|
+era-nordico|mito|Diga um deus, criatura ou lugar da mitologia nórdica|Objeto com nome também vale.|
+era-egito-deus|mito|Diga um deus ou deusa do Egito antigo|Com qualquer grafia conhecida.|
+era-romano-deus|mito|Diga um deus ou deusa de Roma antiga|Pelo nome romano.|
+era-oriente|mito|Diga um deus ou ser da mitologia da Índia, do Japão ou da China|Divindade, demônio ou herói.|
+era-artur|mito|Diga um personagem, lugar ou objeto da lenda do Rei Artur ou de Robin Hood|De qualquer versão.|
+era-farao|antiga|Diga uma pessoa do Egito antigo|Faraó, rainha, sacerdote ou nobre.|
+era-egito|antiga|Diga uma coisa que lembra o Egito antigo|Objeto, construção, costume, bicho ou lugar.|
+era-grego|antiga|Diga um grego famoso da Antiguidade|Gente que existiu, ou que se acredita ter existido.|
+era-imperador|antiga|Diga um imperador romano|Do Ocidente, do Oriente ou de antes da divisão.|
+era-romano|antiga|Diga um romano famoso que não foi imperador|General, político, escritor, rebelde ou mulher da época.|
+era-roma|antiga|Diga uma coisa da Roma antiga|Construção, objeto, cargo, costume ou lugar.|
+era-america|antiga|Diga uma coisa dos incas, maias ou astecas|Cidade, deus, governante, comida, construção ou costume.|
+era-cidade|antiga|Diga uma cidade da Antiguidade|Que ainda existe ou que virou ruína.|
+era-ruina|antiga|Diga uma construção antiga famosa|Feita antes do ano 1500, em qualquer lugar.|
+era-batalha|guerra|Diga uma batalha ou um cerco|De qualquer época ou lugar.|
+era-general|guerra|Diga um general, almirante ou conquistador|De qualquer época ou lugar.|
+era-segunda-gente|guerra|Diga uma pessoa ligada à Segunda Guerra Mundial|Líder, militar, vítima, espião ou cientista.|
+era-segunda|guerra|Diga um lugar, operação, arma ou sigla da Segunda Guerra Mundial|Batalha, cidade, avião, tanque ou plano.|
+era-primeira|guerra|Diga uma pessoa, país ou coisa da Primeira Guerra Mundial|Tudo o que se liga a ela.|
+era-fria|guerra|Diga uma pessoa, lugar ou acontecimento da Guerra Fria|Sigla e projeto também valem.|
+era-arma|guerra|Diga uma arma, armadura ou máquina de guerra antiga|De antes de 1800.|
+era-guerreiro|guerra|Diga um tipo de guerreiro ou tropa|De qualquer época ou povo.|
+era-ditador|poder|Diga um ditador|De qualquer país.|
+era-eua|poder|Diga um presidente dos Estados Unidos|De qualquer época.|
+era-inglesa|poder|Diga uma pessoa da realeza britânica|Rei, rainha, príncipe, princesa ou consorte, de qualquer século.|
+era-papa|poder|Diga um papa|O nome já basta, com ou sem número.|
+era-mulher|poder|Diga uma mulher famosa da história|De qualquer época, que não seja só artista de hoje.|
+era-lider|poder|Diga um líder de independência ou de luta por direitos|De qualquer país.|
+era-imperio|poder|Diga um império, reino ou país que não existe mais|De qualquer época.|
+era-dinastia|poder|Diga uma dinastia ou família poderosa da história|Reis, nobres, banqueiros ou mafiosos.|
+era-titulo|poder|Diga um título de nobreza, de rei ou de governante|De qualquer época ou país.|genero
+era-franca|poder|Diga uma pessoa, lugar ou coisa da Revolução Francesa ou de Napoleão|Tudo o que se liga à época.|
+era-revolta|brasil|Diga uma revolta, guerra ou conflito do Brasil|Da Colônia até hoje.|
+era-colonia|brasil|Diga uma coisa do Brasil Colônia|Produto, lugar, cargo, costume, objeto ou acontecimento.|
+era-corte|brasil|Diga uma pessoa do Brasil Império|Família imperial, político, militar, escritor ou artista.|
+era-independencia|brasil|Diga uma pessoa ligada à Inconfidência Mineira ou à Independência do Brasil|De qualquer lado.|
+era-escravidao|brasil|Diga uma pessoa, lei ou coisa ligada à luta contra a escravidão no Brasil|Abolicionista, quilombo, lei ou revolta.|
+era-ditadura|brasil|Diga uma pessoa, lei ou acontecimento da ditadura militar no Brasil|De 1964 a 1985, de qualquer lado.|
+era-politico|brasil|Diga um político brasileiro que nunca foi presidente|De qualquer época.|
+era-sertao|brasil|Diga um cangaceiro, bandeirante ou líder popular do Brasil|Religioso, rebelde ou aventureiro.|
+era-moeda|brasil|Diga uma moeda, um plano econômico ou um ministro da Fazenda do Brasil|De qualquer época.|
+era-vargas|brasil|Diga uma pessoa, lei ou acontecimento da Era Vargas|De 1930 a 1954.|
+era-seculo20|mundo|Diga um acontecimento do século 20|De 1901 a 2000, em qualquer lugar.|
+era-seculo21|mundo|Diga um acontecimento do século 21|De 2001 para cá, em qualquer lugar.|
+era-periodo|mundo|Diga um período, era ou movimento da história|Com nome próprio.|
+era-documento|mundo|Diga um tratado, lei ou documento famoso|De qualquer país.|
+era-desastre|mundo|Diga um desastre, epidemia ou tragédia da história|De qualquer época ou lugar.|
+era-navio|mundo|Diga um navio, avião, foguete ou nave que entrou para a história|O nome dele.|
+era-assassinado|mundo|Diga uma pessoa famosa que foi assassinada ou executada|De qualquer época.|
+era-nobel|mundo|Diga alguém que ganhou o Prêmio Nobel|De qualquer área. Organização vale.|
+era-pirata|mundo|Diga um pirata, bandido ou fora da lei famoso|Que existiu de verdade, de qualquer país.|
+era-castelo|costume|Diga uma coisa que tem num castelo|Parte, objeto ou pessoa.|
+era-oficio|costume|Diga uma profissão que não existe mais ou quase não se vê|De qualquer época.|genero
+era-roupa|costume|Diga uma roupa ou acessório de antigamente|Que quase ninguém usa mais no dia a dia.|
+era-antigo|costume|Diga um objeto antigo que tinha na casa da avó|Que quase não se fabrica mais.|
