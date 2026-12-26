@@ -5,16 +5,16 @@ Cada pergunta guarda, no próprio arquivo de dados, as fontes da lista dela, com
 | Grupo | Perguntas | Respostas |
 |---|---|---|
 | Gerais | 432 | 113.990 |
-| Futebol | 56 | 12.722 |
+| Futebol | 56 | 15.569 |
 | Anime | 55 | 14.263 |
-| Jogos | 55 | 18.874 |
-| Bíblia | 52 | 9.518 |
+| Jogos | 55 | 18.872 |
+| Bíblia | 52 | 9.508 |
 
 | Fonte | Perguntas que usam | Colhida em | Licença |
 |---|---|---|---|
 | Lista feita com modelos de linguagem e revisada | 628 | 25/12/2026 | própria |
 | [Wikipédia em português (artigos e listas)](https://dumps.wikimedia.org/ptwiki/20261201/) | 600 | 01/12/2026 | CC BY-SA 4.0 |
-| [Títulos da Wikipédia em inglês (nomes estrangeiros)](https://dumps.wikimedia.org/enwiki/latest/) | 526 | 26/12/2026 | CC BY-SA 4.0 |
+| [Títulos da Wikipédia em inglês (nomes estrangeiros)](https://dumps.wikimedia.org/enwiki/latest/) | 527 | 26/12/2026 | CC BY-SA 4.0 |
 | [Wikcionário em português](https://dumps.wikimedia.org/ptwiktionary/20261201/) | 45 | 01/12/2026 | CC BY-SA 4.0 |
 | [STEPBible TIPNR, com nomes de NTLH, NAA, ARA, ARC e NVI](https://github.com/STEPBible/STEPBible-Data) | 39 | 25/12/2026 | CC BY 4.0 |
 | [VERO, dicionário ortográfico do LibreOffice](https://pt-br.libreoffice.org/projetos/vero) | 28 | 25/12/2026 | LGPLv3 ou MPL |

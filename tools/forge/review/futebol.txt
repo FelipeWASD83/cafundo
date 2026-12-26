@@ -149,3 +149,16 @@ fut-escandalo: add=Dodô|60||;; add=Kleber Gladiador|30|Kleber|;; add=Souza|60|S
 fut-marca: add=Rafamania|85||
 fut-mascote: drop=Papagaio
 fut-marca: drop=Continental
+fut-europeu: add=Gudjohnsen|85||
+fut-br-europa: add=Evair|60||;; add=Lincoln|60||
+fut-goleiro-mundo: form=Carlos Navarro Montoya>Navarro Montoya
+fut-apelido-jog: add=Keno|60||
+fut-dim: add=Pavão|85||
+fut-clube-sp: form=Botafogo-SP>Botafogo de Ribeirão,Botafogo de Ribeirão Preto
+fut-mascote: add=Pato Donald|85||
+fut-estadio-mundo: form=Estádio Diego Armando Maradona>Maradona,Diego Armando Maradona
+fut-campeonato: form=Copa Conmebol>Conmebol;; form=Torneio Roberto Gomes Pedrosa>Roberto Gomes Pedrosa;; form=Copa São Paulo>Copa São Paulo de Juniores,Copinha
+fut-giria: add=Perneta|60||
+fut-drible: add=Foquinha|60|Drible da foca|
+fut-regra: add=Meio-campo|30||;; add=Carrinho por trás|60||
+fut-gringo-br: name=Mazurkiewicz>Ladislao Mazurkiewicz;; form=Ladislao Mazurkiewicz>Mazurkiewicz

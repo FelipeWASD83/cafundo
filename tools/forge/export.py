@@ -111,7 +111,7 @@ def reviews():
         for line in p.read_text(encoding="utf-8").splitlines():
             if line.strip() and not line.startswith("#"):
                 qid, _, rest = line.partition(":")
-                if p.stem in ("cego", "formas"):
+                if p.stem in ("cego", "formas", "fundo-futebol"):
                     rest = re.sub(r"(add=[^|;]+\|)(\d)", r"\1+\2", rest)
                 out[qid.strip()] += [c.strip() for c in rest.split(";;") if c.strip()]
     return out
