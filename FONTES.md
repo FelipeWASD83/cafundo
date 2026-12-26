@@ -4,10 +4,10 @@ Cada pergunta guarda, no próprio arquivo de dados, as fontes da lista dela, com
 
 | Grupo | Perguntas | Respostas |
 |---|---|---|
-| Gerais | 432 | 113.990 |
-| Futebol | 56 | 15.569 |
-| Anime | 55 | 14.263 |
-| Jogos | 55 | 18.872 |
+| Gerais | 432 | 113.828 |
+| Futebol | 56 | 15.559 |
+| Anime | 55 | 14.230 |
+| Jogos | 55 | 18.867 |
 | Bíblia | 52 | 9.508 |
 
 | Fonte | Perguntas que usam | Colhida em | Licença |

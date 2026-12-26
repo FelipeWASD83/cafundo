@@ -105,7 +105,7 @@ def best_ones(q, items, level_of):
 
 def reviews():
     """`id: command; command`. Commands: top=A,B,C (order of the first ones), tie=2, trap=A or trap=-, 10=A,B 30= 60= 85= 100=, drop=A,B,
-    add=A|points|other forms|what it is (+points: only if it was not there), name=Old>New, form=A>x,y, noform=A>x,y, nope=A>why, noreverse, lead=x,y, level=2, out."""
+    add=A|points|other forms|what it is (+points: only if it was not there), name=Old>New, form=A>x,y, noform=A>x,y, nope=A>why, what=A>line that explains (empty: none), noreverse, lead=x,y, level=2, out."""
     out = defaultdict(list)
     for p in sorted(REVIEW.glob("*.txt")):
         for line in p.read_text(encoding="utf-8").splitlines():
@@ -145,14 +145,14 @@ def steps(items):
 
 POINTS = [10, 30, 60, 85, 100]
 # Turns of blind.py made by different models, each one telling the most obvious answer.
-FIRST = (1, 4, 7, 8, "A", "B", "C")
+FIRST = (1, 4, 7, 8, "A", "B", "C", "D", "E")
 # Characters are called by the first name or by the last one; not by what is only a title or a colour.
 PEOPLE = re.compile(r"personagem|garota|menina|vil[ãa]|her[óo][ií]|protagonista|ninja|pirata|chefe|lutador|mulher|menino|mestre|cavaleiro|sensei|professor", re.I)
 BALL = re.compile(r"jogador|t[ée]cnico|goleiro|zagueiro|lateral|atacante|meia|volante|brasileiro que jogou|estrangeiro que|Bola de Ouro|ídolo|juiz|convocado|craque|jogadora|Copa pelo", re.I)
 TITLED = set("river plate santos junior filho neto silva souza ".split()) | set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
 
-SAME_VERB = [{"por", "botar", "colocar", "meter"}, {"ficar", "estar", "ta", "to", "tar", "andar"}, {"pegar", "agarrar"}, {"falar", "dizer"}, {"jogar", "atirar"}, {"nao ter", "sem"}]
+SAME_VERB = [("por", "botar", "colocar", "meter"), ("ficar", "estar", "ta", "to", "tar", "andar"), ("pegar", "agarrar"), ("falar", "dizer"), ("jogar", "atirar"), ("nao ter", "sem")]
 
 
 # A club is called by its short name on screen; the whole one is still accepted.
@@ -242,6 +242,13 @@ def build(q):
             it["what"] = cells[3] or it["what"]
             if cells[1]:
                 extra.append((it["name"], int(cells[1].lstrip("+"))))
+        elif name == "what":
+            who, _, told = arg.partition(">")
+            it = find(items, who)
+            if it:
+                it["what"], it["mute"] = told, not told
+            else:
+                notes.append(f"what: {who}")
         elif name == "nope":
             who, why = arg.split(">")
             nope[who] = why
@@ -362,7 +369,7 @@ def build(q):
             if origin == "":
                 i["points"] = 85
             origin = "?" if origin is None else origin
-        what = i["what"].strip().rstrip(".") or TELL.get(q.id, {}).get(i["name"], ["", ""])[1]
+        what = i["what"].strip().rstrip(".") or ("" if i.get("mute") else TELL.get(q.id, {}).get(i["name"], ["", ""])[1])
         if i["points"] == 10 and q.pack == "gerais":
             what = ""
         answers.append([shown(i["name"]), i["points"], "; ".join(forms), what, origin])

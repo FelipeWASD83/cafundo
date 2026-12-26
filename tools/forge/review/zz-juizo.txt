@@ -1,0 +1,1221 @@
+# Segunda leitura das linhas que contradiziam a própria resposta.
+cor: what=Porcelana>Branco suave, levemente creme, como o da louça de porcelana
+arte-obra: what=O Sonho>Pintura de Pablo Picasso, de 1932, com uma mulher adormecida na poltrona
+arte-obra: what=Os Amantes>Pintura de René Magritte, de 1928, com um casal de rostos cobertos por panos
+arte-obra: what=O Jardim>Pintura de Joan Miró, cheia de formas e bichos coloridos
+arte-obra: what=A Música>Pintura de Henri Matisse, de 1910, com cinco figuras vermelhas
+arte-tecnica: what=Ikebana>Arte japonesa de montar arranjos de flores
+arte-material: drop=Bomba de flit;; nope=Bomba de flit>bomba usada para pulverizar líquidos, não para desenhar ou pintar
+museu: what=Biblioteca Pública Pelotense>Biblioteca histórica de Pelotas, com museu e atividades culturais
+museu: drop=Museu de Arte de Cuiabá
+museu: what=Fundação Joaquim Nabuco>Instituição cultural do Recife que mantém o Museu do Homem do Nordeste
+museu: what=Centre culturel international de Cerisy>Centro cultural na Normandia, na França, famoso por seus colóquios
+museu: what=Museu Frei Damião>Museu em Guarabira, na Paraíba, dedicado ao frade capuchinho
+bicho: drop=Roedor;; nope=Roedor>nome de um grupo de mamíferos, não de um animal específico
+bicho: what=Zebu>Boi de corcova, originário da Índia, muito criado no Brasil
+bicho: drop=Mamífero;; nope=Mamífero>categoria que inclui muitos animais, não nome de um animal específico
+bicho: drop=Primates;; nope=Primates>ordem de primatas, não nome de um animal específico
+bicho: what=Preguiça-real>Preguiça de dois dedos nas patas da frente, que vive na Amazônia
+inseto: what=Mosca-de-pedra>Inseto do grupo dos plecópteros, que vive perto de rios limpos
+inseto: what=Gafanhoto-soldado>Gafanhoto escuro de marcas coloridas, do gênero Chromacris
+cobra: drop=Serpente venenosa
+cachorro: what=Cão de gado transmontano>Cão português de grande porte, guardião de rebanhos em Trás-os-Montes
+cachorro: what=Chongqing chinês>Cão raro da China, de pelo curto, pele enrugada e cauda fina
+cavalo: what=Pampa>Cavalo brasileiro de pelagem manchada, com associação própria de criadores
+cavalo: drop=Azul
+cavalo: drop=Boi Tropical
+bicho-mar: what=Esponja-de-banho>Esponja marinha de esqueleto macio, colhida para virar esponja natural
+bicho-mar: what=Lagostim>Crustáceo de garras finas, parente da lagosta, com espécies marinhas
+bicho-mar: drop=Hidra-do-mar;; nope=Hidra-do-mar>animal de água doce, não marinho
+bicho-mar: drop=Boto-do-Ártico
+bicho-mar: drop=Cormorão-de-pescoço-vermelho
+bicho-mar: what=Pardela-de-bico-preto>Ave marinha de alto-mar, do grupo das pardelas
+bicho-pantanal: drop=Boto-cor-de-rosa;; nope=Boto-cor-de-rosa>golfinho de água doce da Amazônia, não do Pantanal
+bicho-pantanal: drop=Peixe
+bicho-pantanal: what=Jabuti>Réptil terrestre de casco alto, o jabuti-piranga vive no Pantanal
+bicho-pantanal: what=Maracanã>Ararinha verde, a maracanã-de-colar é comum no Pantanal
+bicho-pantanal: drop=Preguiça-real
+bicho-pantanal: what=Arapaçu-do-cerrado>Ave que sobe pelos troncos atrás de insetos, presente também no Pantanal
+bicho-pantanal: what=Soldadinho>Ave preta de topete vermelho, das matas de beira de rio do Brasil central
+bicho-pantanal: drop=Graxaim-do-campo;; nope=Graxaim-do-campo>canídeo de campos do sul do Brasil, não do Pantanal
+bicho-pantanal: what=Raposa-do-campo>Pequeno canídeo do Cerrado que também vive em campos secos do Pantanal
+bicho-pantanal: what=Sapo-de-chifre>Sapo de boca enorme e pontas sobre os olhos, do Chaco e do Pantanal
+bicho-pantanal: drop=Rato-do-banhado
+bicho-pantanal: what=Veado-catingueiro>Pequeno cervo pardo, comum nas matas e campos do Pantanal
+bicho-pantanal: what=Periquito-de-cabeça-preta>Periquito verde de máscara preta, também chamado príncipe-negro
+bicho-pantanal: what=Jaritataca>Mamífero preto de listras brancas que espirra um líquido fedido
+bicho-pantanal: what=Rã-cachorro>Rãzinha cujo canto lembra um latido
+bicho-pantanal: what=Furão-pequeno>Carnívoro esguio de cara preta e dorso grisalho, parente da lontra
+bicho-pantanal: what=Tatu-mirim>Tatu de pequeno porte, também chamado tatuí
+bicho-pantanal: drop=Veado-mão-curta
+bicho-pantanal: what=Furão-grande>Carnívoro esguio, parente da lontra, maior que o furão-pequeno
+bicho-pantanal: what=Cágado-de-barbicha>Cágado de rio com duas barbichas no queixo
+bicho-pantanal: what=Piranambu>Peixe de couro com longos bigodes, também chamado barbado
+bicho-pantanal: what=Cuíca-verdadeira>Marsupial com uma mancha clara sobre cada olho, parente do gambá
+bicho-pantanal: what=Cuíca-cauda-de-rato>Marsupial de cauda longa e pelada, parente do gambá
+bicho-pantanal: drop=Cuíca-de-três-listras
+bicho-pantanal: what=Catita-cinza>Pequeno marsupial cinzento que caça insetos à noite
+bicho-amazonia: what=Papagaio-de-cabeça-azul>Ave verde de cabeça azul, também chamada maitaca-de-cabeça-azul
+bicho-amazonia: what=Garça-real>Garça clara de cara azul e topo da cabeça preto, da beira dos rios
+bicho-amazonia: what=Arraia-de-fogo>Arraia de água doce com manchas alaranjadas e ferrão na cauda
+bicho-amazonia: what=Tatu-de-quinze-quilos>Tatu grande da Amazônia, o Dasypus kappleri
+bicho-amazonia: drop=Caranguejo-amarelo
+bicho-amazonia: what=Caranguejo-do-mangue>Vive nos manguezais da costa amazônica, do Amapá ao Maranhão
+bicho-amazonia: what=Rendeira>Avezinha preta e branca que estala as asas ao dançar para a fêmea
+bicho-amazonia: what=Rã-pimenta>Rã grande cuja pele solta uma secreção ardida
+bicho-amazonia: what=Caranguejo-uçá>Caranguejo dos manguezais, muito catado na costa do Pará
+bicho-africa: what=Lêmure>Primata de olhos grandes e cauda longa, que só existe em Madagascar
+bicho-africa: what=Bonobo>Parente do chimpanzé, vive nas florestas do Congo
+bicho-africa: what=Chacal-dourado>Canídeo menor que o lobo, do norte da África e da Ásia
+bicho-africa: what=Fossa>Carnívoro de Madagascar que caça lêmures nas árvores
+bicho-africa: what=Aie-aie>Primata noturno de Madagascar, com um dedo longo para achar larvas
+bicho-africa: what=Antílope-real>O menor antílope do mundo, das florestas da África Ocidental
+bicho-africa: what=Macaco-azul>Macaco de pelo cinza-azulado das florestas da África
+bicho-africa: what=Mangabei-de-colar>Macaco da África Ocidental, de gorro avermelhado e colar branco
+bicho-africa: what=Lêmure-sifaca>Lêmure de Madagascar que anda no chão aos pulos de lado
+bicho-africa: what=Lêmure-indri>Um dos maiores lêmures, de Madagascar, famoso pelo canto alto
+bicho-fazenda: what=Javali>Porco selvagem também criado em cativeiro pela carne
+bicho-fazenda: what=Cervo>Criado em fazendas pela carne e pela galhada
+bicho-fazenda: what=Jacaré>Criado em cativeiro pelo couro e pela carne
+bicho-fazenda: what=Jabuti>Réptil de casco criado solto em quintais e sítios
+bicho-fazenda: what=Queixada>Porco-do-mato criado em cativeiro autorizado pela carne
+bicho-fazenda: what=Jacaré-do-pantanal>Criado em fazendas autorizadas pelo couro e pela carne
+bicho-noite: what=Traça>Inseto que foge da luz e sai à noite para roer papel e tecido
+bicho-noite: what=Morcego-de-cauda-curta>Morcego das Américas que sai à noite para comer frutos
+bicho-noite: what=Náutilo>Molusco de concha espiral que sobe à noite do fundo para se alimentar
+bicho-noite: what=Grilo-doméstico>Grilo que sai à noite, quando o macho canta esfregando as asas
+bicho-noite: what=Lagosta-vermelha>Lagosta que passa o dia na toca e sai à noite para comer
+bicho-extinto: what=Leão-do-atlas>Leão do norte da África, desaparecido da natureza no século 20
+bicho-extinto: what=Paquiruco>Mamífero pré-histórico sul-americano parecido com um coelho
+dinossauro: what=Troodon>Pequeno dinossauro carnívoro do Cretáceo, famoso pelo cérebro grande
+dinossauro: what=Titanosaurus>Dinossauro pescoçudo do Cretáceo, achado na Índia
+bicho-venenoso: drop=Peixe-venenoso
+bicho-venenoso: what=Dragão-de-komodo>Lagarto gigante com glândulas de veneno na mandíbula
+bicho-venenoso: drop=Cobra-coral-falsa;; nope=Cobra-coral-falsa>imita corais, mas não é peçonhenta
+bicho-venenoso: drop=Peixe-peçonhento
+bicho-venenoso: what=Salamandra-de-costelas-salientes>Fura a própria pele com as costelas e solta toxina para se defender
+bicho-venenoso: what=Aranha-de-prata>Aranha de abdome prateado, com veneno fraco para o ser humano
+bicho-venenoso: drop=Escorpião-vinagre;; nope=Escorpião-vinagre>produz secreção irritante, mas não é venenoso nem peçonhento
+bicho-ovo: what=Piolho-de-cobra>Bicho de muitas pernas, que se enrola e põe ovos na terra
+bicho-a: what=Aranha-armadeira>Aranha peçonhenta que ergue as patas da frente para se defender
+bicho-c: drop=Chironius flavolineatus;; nope=Chironius flavolineatus>nome científico de uma cobra sul-americana, não é nome comum em português
+bicho-p: drop=Physeter catodon;; nope=Physeter catodon>nome científico do cachalote, não é nome comum em português
+bicho-p: what=Placozoário>Animal marinho minúsculo e achatado, um dos mais simples que existem
+bicho-p: what=Priapulídeo>Verme marinho de corpo cilíndrico que vive no fundo do mar
+bicho-p: what=Panapaná>Nome de origem tupi para borboleta ou para um bando delas
+bicho-p: what=Périquito>Ave pequena, quase sempre verde, da família dos papagaios
+bicho-t: drop=Tucano-de-bico-branco
+bicho-t: what=Tainhota>Tainha jovem, nome usado no litoral do Sul
+bicho-t: drop=Tigreão
+bicho-t: drop=Trichechidae;; nope=Trichechidae>família científica de mamíferos aquáticos, não nome comum de animal
+bicho-t: what=Tatu-de-quinze-quilos>Tatu grande da Amazônia, o Dasypus kappleri
+bicho-t: what=Tapera>Andorinha parda dos campos, também chamada taperá
+bicho-t: drop=Tachyglossidae;; nope=Tachyglossidae>família científica de mamíferos, não nome comum de animal
+bicho-t: drop=Thrichomys apereoides;; nope=Thrichomys apereoides>roedor típico do Cerrado
+bicho-t: drop=Thalpomys lasiotis;; nope=Thalpomys lasiotis>nome científico de um roedor do Cerrado
+bicho-t: drop=Thalpomys cerradensis;; nope=Thalpomys cerradensis>nome científico de um roedor do Cerrado
+bicho-o: what=Cuscuz-malhado>Marsupial de pelo manchado da Nova Guiné e do norte da Austrália
+bicho-o: drop=Ouriço-do-mar;; nope=Ouriço-do-mar>animal marinho, mas o nome termina em “mar”, não em “o”
+bicho-o: drop=Ameivula nativo;; nope=Ameivula nativo>lagarto brasileiro descrito no Cerrado
+som-bicho: what=Chocalhar>O som da cascavel ao agitar o guizo da cauda
+som-bicho: what=Gargalhar>O som da hiena, que parece dar risada
+macaco: what=Australopitecíneos>Primatas extintos da África, parentes do ser humano, que andavam em pé
+macaco: drop=Lemuriformes;; nope=Lemuriformes>ordem taxonômica de primatas, não nome comum de um animal
+bicho-m: what=Mosquito-prego>Mosquito do gênero Anopheles, transmissor da malária
+bicho-m: what=Maria-preta>Pássaro brasileiro de plumagem escura
+bicho-m: drop=Mus musculus;; nope=Mus musculus>nome científico de um roedor, não nome comum em português
+bicho-g: what=Galinha-d'água-pequena>Ave aquática africana, parente menor da galinha-d'água
+bicho-g: what=Gralha-violácea>Ave azul-arroxeada de cabeça preta, que vive na Amazônia
+bicho-l: drop=Leposternon infraorbitale;; nope=Leposternon infraorbitale>réptil sem patas que vive enterrado na América do Sul
+bicho-l: drop=Leposternon cerradensis;; nope=Leposternon cerradensis>réptil sem patas encontrado no Cerrado brasileiro
+bicho-l: drop=Lycalopex vetulus;; nope=Lycalopex vetulus>nome científico da raposinha-do-campo, canídeo brasileiro típico do Cerrado
+bicho-australia: what=Gambá-listrado>Mamífero preto e branco da América do Norte, famoso pelo jato fedido
+bicho-australia: what=Babuíno-sagrado>Babuíno de juba prateada, da África e da Arábia, venerado no Egito Antigo
+bicho-australia: drop=Chitinozoa
+praia: drop=Praia de Camamu;; nope=Praia de Camamu>município baiano no litoral, não nome de praia
+praia: what=Tamandaré>Praia de águas calmas no litoral sul de Pernambuco
+bairro: what=Plano Piloto>Área central de Brasília, projetada por Lúcio Costa
+bairro: what=Recife Antigo>Bairro histórico do Recife, onde fica o Marco Zero
+bairro: what=Ferradura>Bairro de Búzios, no Rio, em volta da praia de mesmo nome
+bairro: what=João Fernandes>Bairro de Búzios, no Rio, em volta da praia de mesmo nome
+bairro: what=São José>Bairro histórico do Recife, onde fica o Mercado de São José
+bairro: what=Nazaré>Bairro de Belém onde fica a basílica do Círio
+bairro: what=Serra>Bairro da região centro-sul de Belo Horizonte, ao pé da Serra do Curral
+bairro: what=Farol>Bairro tradicional da parte alta de Maceió
+bairro: what=Cidade Alta>Bairro mais antigo de Natal, onde a cidade nasceu
+bairro: what=São Marcos>Bairro popular de Salvador, vizinho de Pau da Lima
+bairro: what=Santa Rosa>Bairro tradicional de Niterói, no Rio de Janeiro
+bairro: what=Várzea>Bairro do Recife às margens do Capibaribe, perto da universidade federal
+bairro: what=Cajazeiras>Bairro popular de Salvador, um dos maiores da cidade
+tradicao: what=Lavagem da Sapucaí>Cortejo de baianas que abençoa o sambódromo do Rio antes do carnaval
+folclore: what=Gangue do Palhaço>Lenda urbana dos palhaços que sequestravam crianças numa Kombi
+povo-indigena: what=Aruak>Grande grupo de povos de línguas aparentadas, como os Terena e os Baniwa
+povo-indigena: what=Tapuia>Povo de Goiás, na colônia, nome dado aos indígenas que não eram tupis
+brincadeira: drop=Popeye;; nope=Popeye>personagem de desenho animado e nome de marcas, não brincadeira específica
+brincadeira: drop=Artilheiro
+brincadeira: what=Papai e mamãe>Faz de conta em que as crianças imitam a vida de uma família
+tabuleiro: what=Sudoku>Desafio de números em grade, com versões de tabuleiro e peças
+tabuleiro: what=Academia>Jogo de inventar definições falsas para palavras difíceis
+tabuleiro: drop=Jogo de tabuleiro de dedução
+baralho: what=Tarô>Baralho de 78 cartas, usado na Europa em jogos de vazas e também em leituras
+baralho: what=Espadas>Jogo de vazas em que o naipe de espadas é sempre o trunfo
+baralho: what=Manilha>Jogo de vazas tradicional na França e na Espanha, disputado em duplas
+baralho: drop=Víspora;; nope=Víspora>sorteio de números conhecido como bingo, não jogo de cartas
+baralho: drop=Truco de mão de onze;; nope=Truco de mão de onze>modalidade de Truco definida pela regra de mão de onze, não jogo distinto
+baralho: what=Truco de seis>Truco jogado por seis pessoas, em dois trios
+parquinho: what=Pista de patinação>Pista para andar de patins, atração de parques e praças
+parquinho: drop=Brinquedo de parque aquático;; nope=Brinquedo de parque aquático>categoria ampla, não nome de brinquedo específico
+movel: what=Mesa de pebolim>Mesa de futebol com bonecos em varões, comum em salão de jogos
+eletro: what=Carregador portátil>Bateria que se recarrega na tomada e dá carga ao celular na rua
+eletro: what=Lâmpada solar>Guarda a luz do sol numa bateria e acende à noite
+cozinha: what=Pano de prato>Pano de secar louça e segurar panela quente
+ferramenta: what=Chave de pedal>Chave fina e comprida para soltar os pedais da bicicleta
+ferramenta: what=Relógio comparador>Usado na oficina para medir folgas e desvios mínimos em peças
+ferramenta: what=Clinômetro>Usado para medir a inclinação de terrenos, rampas e telhados
+material-obra: what=Trincha>Pincel largo e chato, vendido em loja de construção para pintura
+parte-casa: what=Arco>Abertura curva que liga um ambiente a outro
+parte-casa: what=Ralo>Abertura no piso por onde a água escoa
+parte-casa: what=Divisória>Parede leve que separa dois ambientes
+parte-casa: what=Passarela>Passagem suspensa que liga duas partes da casa
+parte-casa: what=Pilotis>Pilares que erguem a casa e deixam o térreo livre
+quintal: what=Coreto>Pequena construção coberta e aberta dos lados, usada em jardins
+objeto-vidro: what=Garrafa térmica>Leva por dentro uma ampola de vidro espelhado que conserva o calor
+objeto-vidro: what=Cristaleira>Móvel de portas e laterais de vidro para expor taças e louças
+objeto-vidro: what=Fachada de vidro>Frente de prédio coberta por painéis de vidro
+objeto-vidro: what=Cristal de janela>Placa de vidro lisa e transparente encaixada na janela
+corta: what=Alicate descascador de fios>Corta a capa plástica dos fios sem ferir o metal
+corta: what=Raspador de vidro>Lâmina com cabo que tira tinta e adesivo do vidro
+corta: what=Rebarbador>Lâmina que corta as sobras das bordas de peças de metal ou plástico
+instrumento-med: what=Compasso>Toma e transporta medidas em desenhos, mapas e peças
+instrumento-med: what=Eletrocardiógrafo>Mede a atividade elétrica do coração e desenha o gráfico
+ciencia-ramo: what=Comunicação>Estuda como as mensagens e as mídias circulam na sociedade
+ciencia-ramo: what=Agricultura>Reúne o estudo e as técnicas de cultivo da terra
+ciencia-ramo: what=Mitologia>Estudo dos mitos, deuses e heróis de cada povo
+ciencia-ramo: what=Evolução>Ramo da biologia que estuda como as espécies mudam ao longo do tempo
+ciencia-ramo: what=Finanças>Estuda investimentos, crédito e o uso do dinheiro
+laboratorio: what=Caneta para retroprojetor>Caneta que escreve em vidro e plástico, usada para marcar tubos e frascos
+disney: what=O Estranho Mundo de Jack>Animação em stop motion de 1993 sobre o rei da Cidade do Halloween
+disney: what=A Última Cruzada do Fusca>Aventura de 1980 com o fusca Herbie em viagem pela América Latina
+disney: what=Querida  Encolhi a Gente>Terceiro filme da série, de 1997, em que os adultos também encolhem
+disney: what=Caninos Brancos 2: A Lenda do Lobo Branco>Continuação de 1994 da aventura com o cão-lobo do Alasca
+disney: what=Voando para o Amor>
+disney: what=Os Três Mosqueteiros>Aventura com Mickey, Donald e Pateta como mosqueteiros, de 2004
+disney: drop=Voltando a Viver
+disney: what=O Natal dos Muppets>Versão dos Muppets para Um Conto de Natal, de 1992, com Michael Caine
+disney: what=Desafio Radical>
+disney: what=O Milagre de Anne Sullivan>História de Helen Keller e sua professora, refilmada pela Disney em 2000
+disney: what=Malévola: Dona do Mal>Continuação de 2019 da história da vilã, com Angelina Jolie
+disney: what=Ruby Bridges>Filme de 1998 sobre a menina negra que enfrentou a segregação na escola
+disney: what=O Fusca a Toda Velocidade>Aventura do Herbie, o fusca que anda sozinho
+disney: drop=Querida  Encolhi as Crianças 2
+personagem-disney: what=Barbie>Boneca que aparece em Toy Story 3, ao lado do Ken
+personagem-disney: what=Ken>Boneco vaidoso que mora na creche em Toy Story 3
+personagem-disney: what=Gastão Ganso>O primo sortudo do Pato Donald nos quadrinhos
+personagem-disney: what=Pata Lee>Pata adolescente dos quadrinhos Disney feitos no Brasil
+personagem-disney: what=Coronel Cintra>Chefe de polícia que pede ajuda ao Mickey nos quadrinhos
+filme-br: what=Xica da Silva>Filme de Cacá Diegues, de 1976, com Zezé Motta
+filme-br: drop=Os Fuzis da Senhora Carrar;; nope=Os Fuzis da Senhora Carrar>peça de Bertolt Brecht, não um longa-metragem brasileiro
+filme-br: what=O Beijo da Mulher-Aranha>Filme de Hector Babenco, de 1985, rodado em São Paulo, com Sônia Braga
+filme-br: what=A Queda>Filme de Ruy Guerra e Nelson Xavier, de 1978, sobre operários do metrô
+filme: what=A Outra>Drama de 2008 sobre as irmãs Bolena, com Natalie Portman
+filme-animacao: what=Os Pinguins de Madagascar>Longa de 2014 em que Capitão, Kowalski, Rico e Recruta viram espiões
+filme-animacao: what=As Aventuras de Tintim>Animação de Steven Spielberg, de 2011, feita com captura de movimento
+filme-animacao: what=Nimuendajú>Animação brasileira de Tania Anaya sobre o etnólogo Curt Nimuendajú
+filme-animacao: what=Uma Viagem ao Mundo das Fábulas>Animação irlandesa de 2009 sobre o menino Brendan e o Livro de Kells
+filme-animacao: drop=Woody Woodpecker;; nope=Woody Woodpecker>comédia de ação com ator e personagem animado, não longa animado
+filme-animacao: drop=Peter Rabbit;; nope=Peter Rabbit>comédia com atores e personagem animado, não longa animado
+filme-animacao: drop=O Pequeno Stuart Little;; nope=O Pequeno Stuart Little>comédia com atores e personagem digital, não longa animado
+filme-terror: what=A Semente do Figo Sagrado>Suspense de 2024 de Mohammad Rasoulof sobre a família de um juiz no Irã
+filme-terror: what=O Chamado vs. O Grito>Terror japonês de 2016 que põe Sadako contra Kayako
+filme-serie: drop=Querida  Estiquei o Bebê;; nope=Querida, Estiquei o Bebê>título de um filme da série, não a franquia completa
+filme-serie: what=Minha Mãe é uma Peça>Três comédias com Paulo Gustavo no papel de Dona Hermínia
+filme-serie: what=Rec>Quatro filmes espanhóis de terror, iniciados em 2007 com câmera na mão
+filme-serie: what=A Centopeia Humana>Trilogia de terror do holandês Tom Six, iniciada em 2009
+filme-serie: what=A Noite dos Mortos-Vivos>Filme de 1968 que abriu a saga de zumbis de George Romero
+filme-serie: drop=A Batalha de Riddick;; nope=A Batalha de Riddick>título de um filme da saga de Riddick, não a série toda
+diretor: what=Marlon Brando>Ator que também dirigiu o faroeste A Face Oculta, de 1961
+diretor: what=Drew Barrymore>Atriz americana que dirigiu Garota Fantástica, de 2009
+heroi: what=Vegeta>Príncipe dos Saiyajins que passa a defender a Terra em Dragon Ball
+heroi: what=Gohan>Filho de Goku, combate o crime fantasiado de Grande Saiyaman
+heroi: what=Flash Gordon>Herói espacial dos quadrinhos que enfrenta o imperador Ming
+heroi: what=Juiz Dredd>Policial e juiz futurista dos quadrinhos britânicos
+heroi: what=Ozymandias>O homem mais inteligente do mundo em Watchmen, ex-vigilante mascarado
+starwars: what=Barry Allen>O Flash, visto em Liga da Justiça e no filme próprio de 2023
+starwars: what=Jean-Luc Picard>Capitão da Enterprise em quatro filmes de Star Trek
+starwars: what=Data>Androide da Enterprise em quatro filmes de Star Trek
+legume: what=Feijão-vermelho>Feijão de grão avermelhado, usado em saladas, sopas e no chili
+legume: drop=Soja geneticamente modificada;; nope=Soja geneticamente modificada>característica de cultivo, não nome de legume ou verdura
+tempero: what=Suco de limão>Dá acidez a saladas, peixes e carnes
+tempero: what=Cogumelo seco>Dá sabor intenso a caldos, molhos e risotos
+queijo: what=Queijo de la Serena>Queijo espanhol cremoso de leite de ovelha, da Estremadura
+queijo: what=Queijo de massa filada>Feito com massa esticada em água quente, como a mussarela e o provolone
+queijo: what=Queijo prato estepe>Queijo amarelo e macio, da família do prato, vendido em peça grande
+queijo: what=Queijo de massa prensada>Passa pela prensa para perder o soro, como o cheddar
+queijo: what=Queijo montanhês>Queijo curado de massa firme, inspirado nos queijos de montanha
+queijo: what=Queijo de massa cozida>Feito com a coalhada aquecida, como o parmesão e o gruyère
+queijo: what=Queijo de casca lavada>Tem a casca lavada na maturação, como o taleggio e o munster
+queijo: what=Queijo prato cobocó>Variedade do queijo prato definida pelo formato da peça
+doce-br: what=Praliné de amendoim>Amendoim caramelizado, vendido em festas e carrinhos de rua
+doce-br: what=Doce de gergelim>Doce caseiro de gergelim com rapadura, feito no interior do Nordeste
+salgado: drop=Salgadinho de festa
+salgado: what=Pão com mortadela>Lanche clássico de padaria e do Mercado Municipal de São Paulo
+salgado: what=Pão com ovo>Lanche simples de padaria e lanchonete, com ovo frito no pão
+prato-br: what=Queijo coalho assado>Queijo dourado na brasa, tradicional do Nordeste e das praias
+prato-br: what=Mandioca frita>Raiz cozida e frita, servida no país inteiro com carnes e petiscos
+prato-br: what=Caldo de tucupi>Caldo amarelo da mandioca brava, marca da cozinha paraense
+prato-br: what=Torta de peixe>Torta salgada de peixe desfiado, comum no litoral
+prato-br: what=Peixe com pirão>Peixe cozido servido com papa de farinha feita no próprio caldo
+prato-br: what=Peixe à delícia>Peixe com banana, molho branco e queijo, clássico de Fortaleza
+prato-br: drop=Cuscuz de tapioca salgado;; nope=Cuscuz de tapioca salgado>cuscuz de tapioca costuma ser doce, não prato salgado tradicional
+prato-br: drop=Sopa paulista
+massa: what=Espaguete de palmito>Palmito pupunha cortado em fios e servido como macarrão
+massa: what=Massa de pãozinho (gnudi)>Bolinhas toscanas de ricota e espinafre, parentes do nhoque
+molho: what=Escabeche>Molho de vinagre, azeite, cebola e temperos para peixes e carnes
+suco: what=Gengibre>Raiz picante batida em suco, muitas vezes com limão ou abacaxi
+suco: what=Pequi>Fruto amarelo e perfumado do Cerrado, também batido em suco
+bebida-alc: what=Aperitivo>Bebida amarga ou leve tomada antes da refeição, como o vermute
+bebida-alc: what=Vinho de arroz>Fermentado de arroz comum na China, na Coreia e no Japão
+bebida-alc: what=Cerveja forte>Cerveja encorpada de teor alcoólico alto, como as strong ales
+bebida-alc: what=Rioja>Vinho espanhol, quase sempre tinto, da região de La Rioja
+bebida-alc: what=Fermentado de cana>Bebida feita do caldo de cana fermentado, sem destilar
+bebida-alc: what=Sauternes>Vinho branco doce da região de Bordeaux, na França
+cha: what=Maçã>Chá da fruta seca ou da casca, muitas vezes com canela
+cha: what=Casca de café>Infusão adocicada da casca seca do fruto do café
+fruto-mar: drop=Crustáceo;; nope=Crustáceo>grupo de animais, não um animal específico
+fruto-mar: what=Tartaruga-verde>Tartaruga marinha que já foi muito usada em sopas, hoje protegida por lei
+fruto-mar: what=Tartaruga-da-amazônia>Quelônio de rio, prato tradicional no Norte, com criação autorizada
+fruto-mar: what=Tracajá>Quelônio de rio, prato tradicional na Amazônia
+fruto-mar: what=Muçuã>Pequena tartaruga do Pará, famosa na casquinha de muçuã
+fruto-mar: drop=Eumalacostraca;; nope=Eumalacostraca>subclasse científica que reúne diversos crustáceos, não um animal específico
+biscoito: what=Aperitivo>Biscoitinho salgado servido como petisco
+refrigerante: what=Tubaína Mate Couro>
+refrigerante: drop=Maguary;; nope=Maguary>marca brasileira de sucos e polpas, não de refrigerantes
+cerveja: what=Cabocla>Cerveja artesanal brasileira
+cereal: what=Semente de cacau>Amêndoa do cacau, comida torrada e quebrada, os nibs
+cereal: what=Semente de café>Grão torrado, comido também coberto de chocolate
+cereal: what=Feijão-de-porco>Feijão branco e graúdo, comestível depois de bem cozido
+cereal: what=Semente de cupuaçu>Torrada, vira o cupulate, doce parecido com chocolate
+natal-comida: drop=Bolo de cenoura;; nope=Bolo de cenoura>bolo comum, não característico de ceia de Natal
+natal-comida: what=Palmito>Entra em saladas, tortas e no salpicão da ceia
+natal-comida: what=Pistache>Servido com as castanhas e nas sobremesas da ceia
+natal-comida: what=Sonho>Bolinho frito com açúcar e canela, tradição natalina portuguesa
+natal-comida: what=Vagem>Legume usado em saladas e acompanhamentos da ceia
+natal-comida: drop=Limão;; nope=Limão>ingrediente, não prato nem acompanhamento
+natal-comida: drop=Groselha;; nope=Groselha>xarope doce usado em bebidas, não prato de ceia
+natal-comida: drop=Cabeça-de-negro;; nope=Cabeça-de-negro>fruta do cerrado, parente da pinha
+cafe-manha: drop=Groselha;; nope=Groselha>bebida ou xarope de frutas, não alimento sólido
+cafe-manha: what=Tamarindo>Fruta azeda, comida ao natural ou em geleia e doce
+cafe-manha: what=Leite condensado>Creme doce que se põe no pão, na fruta e na tapioca
+rede-restaurante: what=Diletto>Marca brasileira de gelatos, com quiosques e lojas próprias
+marca-arroz: what=Torresmo>Pele de porco frita e crocante, acompanhamento clássico da feijoada
+marca-arroz: what=Salsicha>Embutido que entra na panela em versões caseiras
+marca-arroz: what=Mandioca cozida>Raiz macia servida ao lado da feijoada em muitos bufês
+marca-arroz: what=Azeite>Usado para refogar o alho e a cebola do tempero
+marca-arroz: what=Banana-da-terra frita>Fruta frita em fatias, servida ao lado para dar um toque doce
+marca-arroz: what=Músculo bovino>Carne de boi que cozinha devagar e engrossa o caldo
+marca-arroz: what=Banana à milanesa>Banana empanada e frita, servida ao lado da feijoada
+salada: what=Molho de soja>Tempero salgado usado em saladas de estilo oriental
+salada: drop=BRS Amélia;; nope=BRS Amélia>nome de cultivar de batata-doce, não de ingrediente específico
+comida-c: drop=Cuscuz de tapioca com frango
+comida-c: drop=Cuscuz de tapioca com ovos;; nope=Cuscuz de tapioca com ovos>não é uma preparação conhecida de cuscuz de tapioca
+comida-m: what=Marmita>Refeição pronta e embalada, em geral com arroz, feijão e carne
+comida-arabe: what=Tortilha>Disco fino de milho ou trigo, base dos tacos e burritos mexicanos
+comida-arabe: what=Torta de limão>Sobremesa americana, prima da key lime pie da Flórida
+comida-arabe: what=Torta mexicana>Sanduíche recheado, vendido nas ruas do México
+comida-mg: what=Língua ao molho>Língua de boi cozida em molho, clássico dos botecos mineiros
+marca-snack: drop=Cremogema;; nope=Cremogema>mistura para mingau e sobremesas, não biscoito, salgadinho ou sorvete
+marca-snack: what=Sorvete Chicabon Morango>
+pimenta: drop=Abiu-do-peru
+fruta-br: what=Mandacaru>Cacto do sertão que dá fruto vermelho de polpa branca e doce
+fruta-br: what=Guaraná-da-mata>Guaraná silvestre, de fruto vermelho e semente escura
+orgao: what=Pele>O maior órgão do corpo humano
+orgao: what=Ponto G>Área sensível na parede da frente da vagina
+orgao: what=Sêmen>Fluido produzido pelos testículos, pela próstata e por outras glândulas
+sintoma: what=Pressão baixa>Dá tontura, fraqueza e vista escura
+sintoma: what=Jato de urina fraco>Queixa comum de quem tem a próstata aumentada
+vacina: what=Acupuntura>Especialidade médica reconhecida no Brasil, que trata com agulhas
+vacina: what=Sexólogo>Cuida da saúde e das dificuldades sexuais
+vacina: what=Médico do sono>Cuida de insônia, apneia e outros distúrbios do sono
+vacina: what=Ultrassonografia geral>Área do médico que examina o corpo com ultrassom
+vacina: what=Endoscopista>Médico que examina o corpo por dentro com uma câmera fina
+vacina: what=Endoscopista digestivo>Médico que examina esôfago, estômago e intestino com câmera
+vacina: what=Especialista em transplante de medula óssea>Trata leucemias e outras doenças do sangue com células doadas
+vacina: what=Médico especialista em queimaduras>Cuida de pacientes queimados, dos curativos aos enxertos
+vacina: what=Toxicologista médico>Cuida de intoxicações, envenenamentos e picadas de bichos
+vacina: what=Neuropatologia>Estuda ao microscópio as doenças do cérebro e dos nervos
+vacina: what=Médico do mergulho>Cuida de mergulhadores e dos males da pressão da água
+vacina: what=Médico hiperbárico>Trata feridas e embolias com oxigênio em câmara pressurizada
+vacina: what=Especialista em estimulação cardíaca>Implanta e acompanha marca-passos
+vacina: what=Ecocardiografista>Médico que examina o coração com ultrassom
+vacina: what=Especialista em terapia nutricional pediátrica>Cuida da nutrição de crianças doentes ou internadas
+exame: what=Creatinina>Exame de sangue ou urina que mostra como estão os rins
+exame: what=Hematócrito>Mede a proporção de glóbulos vermelhos no sangue
+exame: what=Cariótipo>Analisa os cromossomos para achar alterações genéticas
+exame: what=Vitamina D>Exame de sangue que mede o nível dessa vitamina
+exame: what=Vitamina B12>Exame de sangue que mede o nível dessa vitamina
+fobia: what=Aporofobia>Aversão ou rejeição a pessoas pobres
+coisa-hospital: what=Hemocentro>Lugar que coleta e guarda sangue para transfusões
+supermercado: what=Sublime>Marca de papel higiênico
+supermercado: what=Bettanin>Marca gaúcha de vassouras, esponjas e panos de limpeza
+cai: what=Presilha de chupeta>Prendedor que segura a chupeta na roupa do bebê
+coleciona: what=Bônus de cigarro>
+acampar: what=Rede de pesca>Usada para pegar peixe quando se acampa perto de rio ou mar
+acampar: what=Extensão elétrica>Leva a energia da tomada do camping até a barraca
+viagem: what=Passagem>Bilhete de avião ou de ônibus, guardado junto dos documentos
+documento: what=Protocolo de solicitação de passaporte>Comprovante do pedido, apresentado na hora de retirar o passaporte
+documento: what=Tratado de Porto Seguro>Tratado de amizade entre Brasil e Portugal, assinado em 2000
+documento: what=Estatuto da Igualdade>Lei brasileira de 2010 contra a discriminação racial
+documento: what=Protocolo de emissão de documento de identidade>Comprovante do pedido, apresentado na hora de retirar a identidade
+documento: what=Requerimento de Emissão de Certidão>Papel em que se pede uma certidão ao cartório ou órgão público
+imposto: what=Taxa de serviço>Os 10% que vêm na conta de bares e restaurantes
+imposto: what=Taxa de Autorização de Residência>Paga pelo estrangeiro que pede para morar no Brasil
+imposto: what=Anuidade de Patente>Paga ao INPI todo ano para manter a patente em vigor
+imposto: what=Taxa de inspeção veicular>Cobrada para vistoriar a segurança e os gases do veículo
+imposto: what=Taxa de emissão de documento>Cobrada por órgãos públicos na segunda via da identidade, por exemplo
+imposto: what=Taxa de conveniência>Cobrada na compra de ingressos pela internet
+partido: what=Assessor de imprensa>Cargo de confiança em ministérios, prefeituras e gabinetes
+partido: what=Porta-voz da Presidência>Fala com a imprensa em nome do presidente
+partido: what=Gestor governamental>Servidor concursado que formula e gerencia políticas públicas
+partido: what=Oficial de registro de títulos e documentos>Titular de cartório, escolhido por concurso público
+partido: what=Policial ferroviário federal>Agente da polícia das ferrovias, prevista na Constituição
+crime: what=Posse de droga para consumo pessoal>Previsto na Lei de Drogas, com advertência e serviço à comunidade
+crime: what=Fuga de pessoa presa ou submetida a medida de segurança>Crime do Código Penal de promover ou facilitar a fuga de um preso
+crime: what=Desmatamento de floresta de preservação permanente>Crime ambiental de destruir mata protegida, como a da beira de rios
+crime: what=Exercício arbitrário ou abuso de poder>Crime do Código Penal de 1940 sobre prisão feita fora da lei
+crime: what=Correspondência comercial>Crime de sócio ou empregado que desvia ou revela cartas da empresa
+crime: what=Apropriação de tesouro>Crime de achar tesouro e ficar com a parte do dono do terreno
+crime: what=Estupro corretivo>Estupro para controlar a conduta sexual da vítima, com pena aumentada
+crime: what=Receptação de animal doméstico>Crime de comprar ou esconder animal de criação furtado
+crime: what=Subtração ou inutilização de livro ou documento>Crime do Código Penal de sumir com livro oficial, processo ou documento
+hobby: what=Praia>Programa de sol, mar e descanso na areia
+hobby: what=Dormir>Passatempo preferido de quem ama a própria cama
+hobby: what=Animes>Assistir a desenhos japoneses, de séries a filmes
+hobby: what=Jogo>Diversão de cartas, tabuleiro, bola ou videogame
+hobby: what=Teatro>Atuar num grupo ou ir ver peças
+hobby: what=Quadrinhos>Ler, colecionar ou desenhar gibis
+hobby: what=Carros antigos>Restaurar, colecionar e exibir carros de outras épocas
+material-escolar: what=Fita isolante>Usada em circuitos e maquetes de feira de ciências
+material-escolar: drop=Lapiseira de carpinteiro;; nope=Lapiseira de carpinteiro>ferramenta de carpintaria, não costuma ser usada em aula
+material-escolar: what=Palito de dente>Usado em maquetes e trabalhos de arte
+materia: drop=Engenharia Mecânica;; nope=Engenharia Mecânica>curso superior, não disciplina
+materia: drop=Farmácia;; nope=Farmácia>curso superior, não disciplina
+materia: what=Engenharia de Software>Disciplina dos cursos de computação sobre como projetar programas
+materia: what=Relações Internacionais>Estuda a política e os acordos entre os países
+materia: drop=Enfermagem;; nope=Enfermagem>curso superior, não disciplina
+materia: drop=Pedagogia;; nope=Pedagogia>curso superior, não disciplina
+materia: drop=Publicidade e Propaganda;; nope=Publicidade e Propaganda>curso superior, não disciplina
+materia: drop=Engenharia Civil;; nope=Engenharia Civil>curso superior, não disciplina
+materia: drop=Engenharia Química;; nope=Engenharia Química>curso superior, não disciplina
+materia: drop=Engenharia de Produção;; nope=Engenharia de Produção>curso superior, não disciplina
+materia: drop=Medicina Veterinária;; nope=Medicina Veterinária>curso superior, não disciplina
+materia: drop=Comunicação Social;; nope=Comunicação Social>curso superior, não disciplina
+materia: drop=Fisioterapia;; nope=Fisioterapia>curso superior, não disciplina
+materia: what=Educação Infantil>Disciplina de Pedagogia sobre o ensino de crianças pequenas
+materia: drop=Turismo;; nope=Turismo>curso superior, não disciplina
+materia: drop=Relações Públicas;; nope=Relações Públicas>curso superior, não disciplina
+materia: what=Numismática>Estudo de moedas e medalhas, disciplina ligada à História
+materia: drop=Fonoaudiologia;; nope=Fonoaudiologia>é uma profissão da área da saúde, não uma disciplina
+materia: drop=Agronomia;; nope=Agronomia>é uma área profissional e curso superior, não uma disciplina
+faculdade: what=Moda>Forma profissionais para criar, produzir e vender roupas
+faculdade: what=Computação>Ensina programação, algoritmos e sistemas
+faculdade: what=Inteligência Artificial>Graduação recente, oferecida em universidades como a federal de Goiás
+geometria: what=Dodecaedro torcido>Sólido de 92 faces, com 12 pentágonos e 80 triângulos
+geometria: drop=Trapezoide pentagonal
+universidade: what=Academia Militar das Agulhas Negras>Forma os oficiais do Exército em curso superior, em Resende, no Rio
+esporte-sembola: drop=Esporte de inverno;; nope=Esporte de inverno>categoria geral, não modalidade específica
+esporte-sembola: what=Off-road>Corrida ou trilha de veículos em lama, pedra e areia
+esporte-sembola: what=Caiaque de pesca>Pesca esportiva feita de caiaque em rios, represas e no mar
+esporte-sembola: drop=Desporto aquático;; nope=Desporto aquático>categoria geral, não modalidade específica
+esporte-sembola: what=Corrida de obstáculos>Prova com lama, muros e cordas no caminho
+esporte-sembola: what=Longboard>Surfe em prancha longa, de manobras clássicas
+f1: drop=Jean Todt;; nope=Jean Todt>ex-dirigente de automobilismo, não piloto de corrida
+equipamento-esp: what=Roda de bicicleta>Item essencial do ciclismo, com modelos próprios para competição
+equipamento-esp: what=Prancha de natação>Flutuador que o nadador segura para treinar as pernas
+equipamento-esp: what=Barra de futebol de botão>O gol do futebol de mesa, com trave e rede
+equipamento-esp: what=Campo de futebol de botão>Mesa ou tabuleiro onde se disputam as partidas de futebol de botão
+equipamento-esp: what=Bola de polo sobre patins>Bola pequena e dura, batida com taco por jogadores de patins
+equipamento-esp: what=Protetor de antebraço de taekwondo>Acolchoado que protege o braço na hora de bloquear chutes
+equipamento-esp: drop=Florete de pau-brasil
+equipamento-esp: what=Corrimão de skate>Barra de metal em que o skatista desliza nas manobras
+aniversario: what=Apito>Lembrancinha barulhenta distribuída às crianças
+aniversario: what=Pipoqueiro>Estoura pipoca na hora para os convidados
+aniversario: what=Carrinho de bate-bate>Atração de bufê infantil com salão de brinquedos
+escola-samba: what=Nação Leão Coroado>Maracatu de baque virado tradicional do carnaval pernambucano
+fantasia: what=Palmeira>Fantasia de tronco marrom no corpo e folhas verdes na cabeça
+clube-mundo: what=Seoul FC>Clube da capital da Coreia do Sul, várias vezes campeão nacional
+jogador-br: what=Vanderlei Luxemburgo>Lateral-esquerdo do Flamengo nos anos 70, depois técnico famoso
+futebol-termo: drop=Futebol;; nope=Futebol>nome do esporte, não um termo específico usado pelo narrador
+futebol-termo: what=Vitória>Resultado que vale três pontos na tabela
+futebol-termo: what=Gol impedido>Gol marcado em posição irregular e anulado pelo juiz
+futebol-termo: what=Cartão azul>Tira o jogador por alguns minutos em torneios de futebol society
+giria: what=Fofoca>Conversa sobre a vida alheia, contada ao pé do ouvido
+giria: drop=Azar;; nope=Azar>palavra comum para falta de sorte, não gíria
+giria: drop=Tchau;; nope=Tchau>cumprimento de despedida comum, não gíria
+giria: what=Ligeiro>Esperto, atento, que não cai em conversa mole
+giria: what=Gato de energia elétrica>Ligação clandestina de luz, puxada direto do poste
+giria-velha: what=Na maior>Com toda a calma, sem esforço nem vergonha
+giria-velha: what=Pelintra>Sujeito malandro e metido a elegante
+giria-velha: what=Boa bisca>Ironia para pessoa de mau caráter, que não presta
+giria-velha: what=Papo-aranha>Conversa fiada para enrolar alguém
+giria-velha: drop=Pataca;; nope=Pataca>antiga moeda portuguesa e brasileira, não uma gíria
+giria-velha: what=Pândego>Sujeito brincalhão e festeiro
+giria-velha: what=Biltre>Patife, canalha, insulto do tempo dos avós
+giria-velha: what=Peralta>Criança travessa, que vive aprontando
+giria-velha: what=Estroina>Pessoa gastadora, que vive na farra
+giria-velha: what=Pachorra>Lentidão e calma exageradas para fazer as coisas
+giria-velha: what=Presunto>Cadáver, na fala da polícia e do noticiário de antigamente
+giria-velha: what=Fubeca>Bolinha de gude, na fala da criançada de antigamente
+giria-velha: what=Conto>Dinheiro, como em dez contos
+giria-velha: what=Reclame>Anúncio de jornal, rádio ou TV, no tempo dos avós
+giria-velha: what=Ora-veja>Ficar no ora-veja é ser esquecido e sair sem nada
+giria-net: what=Permuta>Divulgação em troca de produto, comum entre influenciadores
+giria-dinheiro: what=Bala>Quem tem bala na agulha tem dinheiro para gastar
+giria-dinheiro: what=Erva>Gíria antiga para dinheiro, como em estar cheio da erva
+giria-bebado: what=Tá trincado>Já está bem alterado pela bebida
+giria-bebado: what=Bêbado de não se aguentar>Bebeu tanto que mal fica em pé
+giria-bebado: what=Bêbado até a alma>Exagero para dizer que a pessoa está completamente bêbada
+giria-bebado: what=Bêbado até o talo>Bêbado ao máximo, até o limite
+giria-bebado: what=Goró na cabeça>Goró é bebida alcoólica, e ela já subiu à cabeça
+giria-bebado: drop=Alegre que nem pinto no lixo;; nope=Alegre que nem pinto no lixo>expressão de alegria ou animação, não especificamente de embriaguez
+giria-bebado: what=Birutado de cachaça>Ficou biruta, fora de si, de tanta cachaça
+giria-bebado: what=Mais álcool que sangue nas veias>Exagero bem-humorado para quem bebeu demais
+giria-bebado: what=Bêbado de cair sentado>Perdeu o equilíbrio de tanto beber
+giria-bebado: what=Bêbado de dar dó>Tão bêbado que quem vê sente pena
+giria-bebado: what=Bêbado de dar trabalho>Bebeu tanto que os amigos precisam cuidar dele
+giria-bebado: what=Bêbado até os ossos>Exagero para dizer que a pessoa está completamente bêbada
+giria-bebado: what=Encharcado de álcool>Bebeu tanto que parece ensopado por dentro
+giria-bebado: what=Encharcado de cerveja>Bebeu cerveja até não poder mais
+giria-bebado: what=Ensopado de álcool>Bebeu tanto que parece encharcado por dentro
+giria-bebado: drop=Além da conta
+giria-bebado: what=Cheio dos goles>Tomou muitos goles e já sente o efeito
+giria-bebado: what=Turbinado>Animado e acelerado pela bebida
+giria-bebado: what=Cheio dos paus>
+giria-bebado: what=Com o pé redondo>De pé redondo ninguém para em pé, como quem bebeu demais
+giria-bebado: what=Com a fala enrolada>A língua já não obedece de tanta bebida
+giria-bebado: what=Está vendo tudo dobrado>Bebeu tanto que enxerga dois de cada coisa
+giria-bebado: drop=Na garrafa;; nope=Na garrafa>não é expressão comum para dizer que alguém está bêbado
+giria-bebado: what=Ficou no chão de tanto beber>Bebeu até cair e não conseguir levantar
+giria-bonito: what=Cheiroso>Elogio carinhoso a quem é charmoso e bem cuidado
+giria-bonito: what=Tesão>Gíria atrevida para pessoa muito atraente
+giria-bonito: what=Beleza>Que beleza é elogio a quem encanta pela aparência
+giria-bonito: what=Saboroso>Elogio atrevido a homem muito atraente
+giria-bonito: what=Saborosa>Elogio atrevido a mulher muito atraente
+giria-bonito: what=Atrat ivo>Que atrai o olhar pela beleza
+giria-bonito: what=Sensacional>De beleza que impressiona todo mundo
+giria-bonito: what=Sofisticado>Bonito com elegância e bom gosto
+giria-bonito: what=Primoroso>De beleza perfeita, feita com capricho
+giria-bonito: what=Show>De beleza que dá espetáculo
+giria-bonito: what=Enxuto>Em boa forma e bonito, elogio muito usado nos anos 60 e 70
+giria-bobo: what=Maria-vai-com-as-outras>Pessoa sem opinião própria, que só imita os outros
+giria-bobo: what=Hipócrita>Quem prega uma coisa e faz outra
+giria-bobo: what=Nerd>Provocação a quem só pensa em estudo, jogos e computador
+giria-legal: what=Aprovado>Passou no teste e agradou de verdade
+giria-amigo: what=Xará>Jeito informal de chamar um camarada, além de quem tem o mesmo nome
+regional-sul: what=Fandango>Baile gaúcho com música e danças tradicionais
+regional-sul: what=Estância>Como o gaúcho chama a grande fazenda de gado
+regional-sul: what=Estancieiro>Como o gaúcho chama o dono de uma fazenda de gado
+regional-sul: what=Boleadeira>Bolas presas a tiras de couro, lançadas para laçar as patas do gado
+regional-sul: what=Campereada>Saída a cavalo pelo campo para cuidar do gado
+regional-sul: what=Camperear>Percorrer o campo a cavalo para cuidar do gado
+regional-sul: what=Lida campeira>O trabalho diário do gaúcho com o gado e os cavalos
+regional-sul: what=Petiço>Cavalo pequeno, de pernas curtas
+regional-ne: drop=Num dou conta;; nope=Num dou conta>forma mais associada a Minas Gerais e Goiás, não especificamente ao Nordeste
+regional-ne: what=Trancoso>História de trancoso é conto inventado, passado de boca em boca
+presidente-eua: what=Catarina de Médici>Rainha da França que governou como regente em nome do filho
+presidente-eua: what=António José Seguro>Presidente de Portugal, eleito em 2026
+presidente-eua: what=Delcy Rodríguez>Presidente interina da Venezuela desde janeiro de 2026
+historia-br: what=Maria do Carmo Gerônimo>Mineira nascida escravizada, tida como a mais velha do mundo, morta em 2000
+rei: what=Rani de Jhansi>Rainha indiana que liderou tropas contra os britânicos em 1857
+rei: what=Frederico I da Prússia>Primeiro rei da Prússia, coroado em 1701
+povo-antigo: what=Qijia>Cultura do noroeste da China no início da Idade do Bronze
+navegador: what=Nils Otto Gustaf Nordenskjöld>Sueco que chefiou a expedição à Antártida de 1901 a 1904
+invencao: what=Jaime Lerner>Arquiteto e urbanista que criou o ônibus expresso de Curitiba
+invencao: what=Lélia Gonzalez>Antropóloga brasileira, pioneira nos estudos sobre racismo e gênero
+invencao: what=Maria da Conceição Tavares>Economista que marcou os estudos sobre o desenvolvimento do Brasil
+invencao: what=Claudia Sheinbaum>Física e cientista do clima, eleita presidente do México em 2024
+invencao: what=John Stuart Mill>Economista e filósofo britânico, estudioso da lógica e do método científico
+invencao: what=Nise Yamaguchi>Médica brasileira, oncologista e imunologista
+invencao: what=John Boyd Dunlop>Escocês que criou o pneu com câmara de ar em 1888
+filosofo: what=Ho Chi Minh>Líder do Vietnã cujas ideias viraram doutrina oficial do país
+mito-criatura: what=Apkallu>Sábios da Mesopotâmia, meio homem e meio peixe
+mito-criatura: drop=Curupira-de-pés-redondos
+personagem-jogo: what=Rincewind>Mago medroso que se controla no jogo Discworld, de 1995
+console: drop=Videogame portátil
+console: what=PC gamer>Computador com placa de vídeo forte, montado para jogar
+console: what=Notebook gamer>Computador portátil com placa de vídeo forte, feito para jogar
+palavra-tupi: what=Moqueca>Do tupi, nome ligado ao peixe assado em embrulho de folhas
+palavra-tupi: what=Pirão>Do tupi, papa grossa de farinha de mandioca
+palavra-tupi: what=Mandacaru>Do tupi, nome do cacto alto e espinhoso do sertão
+palavra-tupi: what=Moranga>Do tupi, com o sentido de bonita, é um tipo de abóbora
+palavra-tupi: what=Furacão>Do taino, língua indígena do Caribe, trazida pelo espanhol
+palavra-africa: what=Xingar>Do quimbundo, com o sentido de insultar
+palavra-africa: what=Caçamba>De origem banta, balde ou recipiente de carga
+palavra-africa: what=Cachimbo>Do quimbundo, instrumento de fumar
+palavra-africa: what=Carimbo>Do quimbundo, com o sentido de marca
+palavra-africa: what=Maracatu>Cortejo pernambucano de raiz africana, na dança e no nome
+palavra-africa: what=Camundongo>Do quimbundo, nome do rato pequeno
+ditado: what=Cria cuervos  e eles te arrancarão os olhos.>Quem ajuda um ingrato acaba traído por ele
+ditado: what=Quem muito quer nada tem>A ganância faz perder até o que já se tinha
+ditado: what=A caneta é mais poderosa que a espada>As ideias escritas vencem mais do que a força
+ditado: what=Não cutuque onça com vara curta>Não provoque quem pode te machucar
+ditado: drop=O povo unido jamais será vencido;; nope=O povo unido jamais será vencido>palavra de ordem política, não ditado popular
+ditado: what=Quem empresta não presta>Aviso rimado de que emprestar costuma dar prejuízo
+ditado: what=A propaganda é a alma do negócio>Sem divulgar, ninguém vende
+saudacao: what=Falou>Gíria informal para se despedir
+saudacao: what=Deus te abençoe>Bênção dita na despedida, comum entre pais, avós e padrinhos
+lingua-morta: drop=A vaca foi pro brejo;; nope=A vaca foi pro brejo>expressão idiomática, não trava-língua, parlenda ou cantiga
+escritor-br: what=Mestre Pastinha>Mestre da capoeira angola, autor do livro Capoeira Angola
+livro-br: what=A Casa das Sete Mulheres>Romance de Leticia Wierzchowski sobre a Revolução Farroupilha
+livro-br: what=Lula  o Filho do Brasil>Biografia escrita por Denise Paraná, que deu origem ao filme
+livro-br: what=A Falecida>Peça de Nelson Rodrigues sobre uma mulher que sonha com um enterro de luxo
+livro-br: drop=A Noiva
+personagem-livro: drop=Capitão Nascimento;; nope=Capitão Nascimento>personagem do filme brasileiro Tropa de Elite, não de livro
+personagem-livro: what=Dora>Menina que entra para o bando em Capitães da Areia, de Jorge Amado
+personagem-livro: what=Sofia>Mulher de Palha e paixão de Rubião em Quincas Borba, de Machado de Assis
+personagem-livro: what=Inocência>Moça do sertão que dá nome ao romance do Visconde de Taunay
+personagem-livro: what=Olga>Afilhada do major em Triste Fim de Policarpo Quaresma, de Lima Barreto
+personagem-livro: what=Julia>Amante de Winston Smith em 1984, de George Orwell
+personagem-livro: what=Rosa>Rosa Palmeirão, a valentona de Mar Morto, de Jorge Amado
+personagem-livro: what=Professor>Menino que lê e desenha no bando de Capitães da Areia, de Jorge Amado
+conto-fada: drop=O cavalo de Troia;; nope=O cavalo de Troia>episódio da mitologia grega, não uma história infantil tradicional
+conto-fada: what=A Ilha do Tesouro>Clássico juvenil de piratas escrito por Robert Louis Stevenson
+conto-fada: what=O Rouxinol e a Rosa>Conto de fadas de Oscar Wilde sobre um pássaro que se sacrifica por amor
+conto-fada: what=O Macaco e o Gato>Fábula de La Fontaine em que o gato tira as castanhas do fogo para o macaco
+conto-fada: what=A Princesa de Fogo>Conto da princesa que ganha uma pedra de presente de um pretendente
+conto-fada: what=O rapto do garoto de ouro>Aventura policial juvenil de Marcos Rey, da Série Vaga-Lume
+conto-fada: what=A operação do Tio Onofre>História policial para crianças escrita por Tatiana Belinky
+conto-fada: what=O gato que pulava em sapato>Livro infantil de Fernanda Lopes de Almeida
+personagem-conto: what=Stromboli>Dono do teatro de marionetes que prende Pinóquio na versão da Disney
+personagem-conto: what=A Raposa de Pinóquio>Trapaceira que, junto com o Gato, engana Pinóquio
+personagem-conto: what=Espelho Mágico>Responde à rainha quem é a mais bela em Branca de Neve
+personagem-conto: what=Galinha dos Ovos de Ouro>Ave da fábula de Esopo, morta pelo dono ganancioso
+personagem-conto: what=Minotauro>Monstro que captura Tia Nastácia em O Minotauro, de Monteiro Lobato
+personagem-conto: what=Cão>Larga a carne ao ver o próprio reflexo na água, em fábula de Esopo
+personagem-conto: what=O lenhador>Salva Chapeuzinho Vermelho e a avó do Lobo Mau
+personagem-conto: what=Rei>Soberano enganado pelos falsos tecelões em A Roupa Nova do Rei
+personagem-conto: what=Conselheiro>Nome do Burro Falante no Sítio do Picapau Amarelo
+personagem-conto: what=Sol>Vence o Vento na aposta de tirar o casaco do viajante, em fábula de Esopo
+personagem-conto: what=Vento>Perde para o Sol a aposta de tirar o casaco do viajante, em fábula de Esopo
+personagem-conto: drop=O rei dos ladrões
+quadrinho: what=Looney Tunes>Gibi com Pernalonga, Patolino e companhia, publicado pela DC Comics
+quadrinho: what=Obelix>Amigo de Asterix que dá nome ao álbum Obelix e Companhia
+quadrinho: what=Pluto>Mangá de Naoki Urasawa inspirado em uma história de Astro Boy
+quadrinho: what=Minnie>Namorada do Mickey, que teve revista própria da Editora Abril
+quadrinho: what=Peninha>Primo atrapalhado do Donald, que teve revista própria da Editora Abril
+quadrinho: what=O Edifício>Graphic novel de Will Eisner sobre vidas ligadas a um prédio de Nova York
+quadrinho: what=Becos Sem Saída>
+quadrinho: what=Fantomás>Ladrão mascarado da literatura francesa que ganhou gibi próprio no México
+quadrinho: what=Laertevisão>Livro de quadrinhos de Laerte com memórias da infância e da TV
+quadrinho: what=Minecraft>Jogo que ganhou série em quadrinhos pela editora Dark Horse
+quadrinho: what=Gibi>Revista lançada em 1939 que virou sinônimo de quadrinhos no Brasil
+genero-livro: what=Palestra>Gênero textual oral em que alguém expõe um tema ao público
+potter: what=Nazgûl>Os nove Espectros do Anel, servos de Sauron em O Senhor dos Anéis
+rio-mundo: what=Trinity>Rio do Texas que passa por Dallas
+rio-mundo: what=Rio Baia>Rio da Romênia
+rio-mundo: what=Rio Buda>Rio da Romênia que se junta ao Capra para formar o Argeș
+rio-mundo: what=Rio Capra>Rio da Romênia que se junta ao Buda para formar o Argeș
+rio-mundo: what=Rio Torto>Rio do norte de Portugal, afluente do Douro
+rio-mundo: what=Rio Cireş>Rio da Romênia
+rio-mundo: what=Rio Alunul>Rio da Romênia
+montanha: what=Monte Stromboli>Vulcão ativo que forma uma ilha italiana no mar Tirreno
+montanha: what=Serra Pelada>Serra do Pará que virou um enorme garimpo de ouro nos anos 1980
+montanha: what=Serra do Talhado>Serra da Paraíba, em Santa Luzia, com comunidade quilombola
+pais-a: drop=Listenstaina;; nope=Listenstaina>nome grafado incorretamente, o país se chama Liechtenstein
+pais-c: what=Coreia do Norte>País asiático governado pela família Kim, com capital em Pyongyang
+pais-c: what=Catar>País do Golfo Pérsico que sediou a Copa do Mundo de 2022
+pais-c: what=Cazaquistão>Maior país sem saída para o oceano, na Ásia Central
+pais-c: what=Cabo Verde>Arquipélago africano de língua portuguesa, com capital em Praia
+pais-c: what=Chipre>País insular do Mediterrâneo, com capital em Nicósia
+pais-c: what=Camboja>País do Sudeste Asiático onde ficam os templos de Angkor
+pais-c: what=Cidade do Vaticano>Menor país do mundo, sede da Igreja Católica, dentro de Roma
+pais-c: what=Chade>País do centro da África, com capital em Jamena
+pais-c: what=Chéquia>País da Europa Central, também chamado República Tcheca, com capital em Praga
+pais-c: what=Comores>Arquipélago africano no oceano Índico, perto de Madagascar
+capital: what=Taipé>Capital de Taiwan, famosa pelo arranha-céu Taipei 101
+capital: drop=Abidjan;; nope=Abidjan>maior cidade da Costa do Marfim, mas não sua capital
+cidade-mundo: what=Monte Carlo>Parte mais famosa de Mônaco, conhecida pelo cassino e pela Fórmula 1
+cidade-mundo: what=Tripoli>Segunda maior cidade do Líbano, xará da capital da Líbia
+cidade-mundo: what=Hamilton>Cidade industrial do Canadá, na província de Ontário
+cidade-mundo: what=Freiburg>Cidade universitária da Alemanha, junto à Floresta Negra
+cidade-mundo: what=Oliveira de Azeméis>Cidade do norte de Portugal, no distrito de Aveiro
+cidade-mundo: what=Hiderabade>Metrópole do sul da Índia, polo de tecnologia
+monumento: what=Göbekli Tepe>Templo de pedra pré-histórico na Turquia, com mais de 11 mil anos
+moeda: what=Libra australiana>Moeda da Austrália até 1966, trocada pelo dólar australiano
+moeda: what=Drex>Versão digital do real desenvolvida pelo Banco Central
+moeda: drop=Dinar marroquino;; nope=Dinar marroquino>marrocos usa o dirham, não o dinar
+moeda: what=Peso guineense>Moeda da Guiné-Bissau até 1997, trocada pelo franco CFA
+bandeira: what=Dinamarca>Bandeira vermelha com cruz branca, uma das mais antigas em uso
+bandeira: what=Polônia>Bandeira com uma faixa branca em cima e uma vermelha embaixo
+bandeira: what=Noruega>Bandeira vermelha com cruz azul de borda branca
+bandeira: what=Áustria>Bandeira com três faixas: vermelha, branca e vermelha
+bandeira: what=Mônaco>Bandeira com uma faixa vermelha em cima e uma branca embaixo
+religiao: what=Amish>Grupo cristão anabatista que vive de forma simples e evita tecnologia
+religiao: what=Positivismo>Doutrina de Auguste Comte, com templos da Religião da Humanidade no Brasil
+religiao: what=Igreja de Deus do Sétimo Dia>Denominação cristã que guarda o sábado
+religiao: what=Falun Gong>Movimento espiritual chinês de meditação, criado em 1992 por Li Hongzhi
+religiao: what=Escolástica>Filosofia cristã medieval que uniu fé e razão, com Tomás de Aquino
+pais-duas: what=País de Gales>País que integra o Reino Unido, com capital em Cardiff
+danca: what=Calypso>Ritmo dançante do Pará que a Banda Calypso espalhou pelo Brasil
+danca: what=Pagode de viola>Ritmo caipira criado por Tião Carreiro, marcado pela batida da viola
+danca: drop=Banda colorida;; nope=Banda colorida>grupo musical, não gênero ou dança
+danca: what=Ponto cantado>Cântico da umbanda, acompanhado de atabaques e palmas
+danca: drop=Tambor de batuque;; nope=Tambor de batuque>instrumento de percussão, não dança ou gênero musical
+danca: drop=Tambor de crioula de caixa;; nope=Tambor de crioula de caixa>tipo de tambor, não dança ou gênero musical
+danca: what=Samba de caboclo>Samba cantado e dançado nas festas de caboclo dos terreiros da Bahia
+danca-mundo: what=Bumba meu boi>Dança dramática popular sobre a morte e a ressurreição de um boi
+danca-mundo: what=Maracatu>Dança de cortejo de Pernambuco, ao som de alfaias e gonguês
+danca-mundo: what=Rock>Dança de casal ou solta, com giros e passos rápidos, dos anos 1950
+danca-mundo: what=Reggae>Dança de balanço lento, feita agarradinha no Maranhão
+danca-mundo: what=Brega>Dança de casal com giros, popular no Pará e em Pernambuco
+danca-mundo: what=Congada>Dança afro-brasileira de cortejo que encena a coroação do rei do Congo
+danca-mundo: what=Batuque>Dança de origem africana em roda, com umbigadas e tambores
+danca-mundo: what=Reggaeton>Dança latina de muito quadril e rebolado, nascida em Porto Rico
+danca-mundo: what=Batucada>Samba de percussão que puxa a dança nos blocos de rua
+danca-mundo: what=Afrobeat>Dança de passos soltos e ritmados, ligada à música da Nigéria
+danca-mundo: what=Vallenato>Dança colombiana de casal, ao som de acordeão
+danca-mundo: what=Morna>Dança lenta de casal de Cabo Verde
+danca-mundo: what=Coladeira>Dança animada de casal de Cabo Verde
+cantor: drop=Jorge & Mateus;; nope=Jorge & Mateus>dupla sertaneja, não cantor individual
+cantor: drop=Henrique & Juliano;; nope=Henrique & Juliano>dupla sertaneja, não cantor individual
+cantor: drop=Bonde do Tigrão;; nope=Bonde do Tigrão>grupo de funk, não cantor individual
+cantor: drop=Cláudio Camunguieri;; nope=Cláudio Camunguieri>compositor e pianista cearense, não cantor
+cantor: drop=Mauro Mateus dos Santos;; nope=Mauro Mateus dos Santos>nome civil do rapper Sabotage, não seu nome artístico
+cantor: what=Dado Villa-Lobos>Guitarrista da Legião Urbana, que também canta em seus discos solo
+cantora: what=Mel>Cantora goiana revelada na Banda Uó
+cantora: what=Laurinha>
+cantora: what=Bivolt>Rapper e cantora paulistana revelada nas batalhas de rima
+cantora: drop=Catharina Pimentel Hakme;; nope=Catharina Pimentel Hakme>o nome é completo, não artístico
+banda-br: what=The Baggios>Banda sergipana de blues rock indicada ao Grammy Latino
+dupla: what=Tião Carreiro e Carreirinho>Parceria de viola caipira que gravou antes da fama de Tião com Pardinho
+sertanejo: what=Banda Calypso>Banda paraense de Joelma e Chimbinha que mistura calypso, brega e forró
+sertanejo: what=Rolando Boldrin>Cantor e compositor caipira que apresentou o Som Brasil e o Sr. Brasil
+musica-crianca: what=He-Man>Sucesso do Trem da Alegria sobre o herói do desenho
+musica-carnaval: drop=Atirei o pau no gato;; nope=Atirei o pau no gato>cantiga infantil popular, não ligada a Carnaval, festa junina ou Natal
+musica-carnaval: what=Ai que saudade da Amélia>Samba de Ataulfo Alves e Mário Lago, sucesso do carnaval de 1942
+musica-carnaval: what=Feliz Natal>
+musica-carnaval: what=Frevo nº 3 do Recife>Frevo de Antônio Maria com saudade do carnaval pernambucano
+musica-carnaval: drop=Festa do Círio de Nazaré;; nope=Festa do Círio de Nazaré>festa religiosa paraense, não uma canção
+genero: what=Big band>Jazz dançante das grandes orquestras dos anos 1930 e 1940
+genero: what=Lo-fi>Estilo calmo de batidas simples e som caseiro, popular para estudar
+genero: what=Gafieira>Samba sincopado com metais, tocado nos salões de dança
+genero: what=Música de câmara>Música clássica escrita para poucos instrumentos, como o quarteto de cordas
+genero: what=Música contemporânea>Música erudita experimental feita da metade do século 20 para cá
+instrumento: drop=Apito de árbitro;; nope=Apito de árbitro>objeto de sinalização esportiva, não instrumento musical
+musica-termo: what=Compasso tético e acéfalo>Começo da melodia no tempo forte ou depois de uma pausa
+planta-remedio: what=Baru>Árvore do Cerrado cujo óleo da castanha é usado contra reumatismo
+clima: what=Desastre natural>Evento extremo da natureza, como enchente, terremoto ou furacão
+clima: what=Êxodo de animais>Migração em massa de animais atrás de comida, água ou clima melhor
+nome-homem: drop=Jong-hyun;; nope=Jong-hyun>nome coreano, não usado como prenome no Brasil
+nome-velho: what=Gá>Apelido de Gabriel e também de Gabriela
+nome-flor: drop=Granada;; nope=Granada>cidade espanhola e explosivo de mão, mas não usual como prenome
+nome-flor: drop=Boto;; nope=Boto>golfinho dos rios da Amazônia, não usado como prenome
+nome-homem-e: what=Edson Luís>Nome composto usado no Brasil, como o do estudante morto em 1968
+nome-homem-e: what=Erickson>Prenome de origem nórdica, com o sentido de filho de Eric
+verbo-cozinha: what=Acender>Ligar a chama do fogão ou do forno
+verbo-cozinha: what=Lavar as mãos>Primeiro passo de quem vai mexer com comida
+verbo-cozinha: what=Aguar>Pôr água para afinar ou fazer render, como no feijão
+verbo-cozinha: what=Pipocar>Estourar o milho na panela até virar pipoca
+verbo-boca: what=Pregoar>Anunciar em voz alta, como faz o vendedor na rua
+verbo-boca: what=Desjejuar>Comer a primeira refeição do dia
+verbo-boca: what=Beliscar>Comer um pouquinho de cada coisa
+sentimento: what=Cansaço>Sensação de esgotamento do corpo ou da mente
+sentimento: what=Sofrimento>Dor emocional ou física que se prolonga
+sentimento: what=Amizade>Afeto e confiança entre pessoas que se querem bem
+sentimento: what=Ambição>Desejo forte de alcançar sucesso, riqueza ou poder
+roupa: what=Capulana>Pano estampado que se amarra no corpo como saia, típico de Moçambique
+roupa: what=Colete salva-vidas>Colete que se veste para boiar na água
+roupa: what=Colete à prova de balas>Colete reforçado que protege o tronco de tiros
+roupa: drop=Sapatilha;; nope=Sapatilha>calçado leve de balé, não roupa que se veste como peça de vestuário
+calcado: drop=Sapato de hóquei;; nope=Sapato de hóquei>hóquei usa patins, não sapatos como categoria própria
+acessorio: drop=Acessório;; nope=Acessório>categoria geral, não um acessório específico
+acessorio: drop=Bota;; nope=Bota>calçado, não acessório
+acessorio: drop=Calçado;; nope=Calçado>categoria de peças usadas nos pés, não acessório
+acessorio: drop=Tênis;; nope=Tênis>calçado, não acessório
+acessorio: drop=Sandália;; nope=Sandália>calçado, não acessório
+acessorio: what=Sacola>Bolsa grande de alça, levada no ombro ou na mão
+acessorio: drop=Sapato;; nope=Sapato>calçado, não acessório
+acessorio: what=Miçanga>Continha colorida usada em colares e pulseiras
+acessorio: drop=Meia;; nope=Meia>peça de vestuário usada nos pés, não acessório
+acessorio: drop=Chinelo;; nope=Chinelo>calçado, não acessório
+acessorio: drop=Meia arrastão;; nope=Meia arrastão>peça de vestuário para as pernas, não acessório
+marca-roupa: what=Grendene>Fabricante brasileira de calçados, dona da Melissa, da Rider e da Ipanema
+marca-roupa: what=Guararapes>Grupo têxtil brasileiro, dono da Riachuelo
+marca-roupa: what=Alpargatas S/A>Fabricante brasileira de calçados, dona da Havaianas
+marca-roupa: what=Alpargatas Roda>Calçado de lona e sola de corda que deu fama à Alpargatas no Brasil
+tecido: drop=Tecido mole;; nope=Tecido mole>descrição vaga de uma textura, não de um tecido específico
+tecido: what=Pano impermeável>Pano que barra a água, usado em capas de chuva e toalhas de mesa
+estampa: what=Ombro>Parte da roupa onde a manga se prende
+estampa: what=Trapézio>Corte de vestido ou saia que vai abrindo até a barra
+estampa: drop=Sangria;; nope=Sangria>termo de impressão gráfica, não detalhe de roupa
+maquiagem: drop=Elástico de cabelo;; nope=Elástico de cabelo>acessório de cabelo, não é produto ou instrumento de beleza
+tecnologia-emp: what=Microtec>Fabricante brasileira de computadores, pioneira dos PCs nacionais
+tecnologia-emp: what=Procomp>Fabricante brasileira de automação bancária, comprada pela Diebold
+programa-pc: what=Calculadora>Programa de contas que já vem no Windows
+programa-pc: drop=Aplicativos do Google Chrome
+invencao-coisa: what=Máquina de barbear>Aparelho que tornou a barba em casa rápida e segura
+profissao: what=Freira>Religiosa que vive em congregação e atua em escolas, hospitais e obras sociais
+profissao: what=Freelancer>Profissional autônomo que trabalha por projeto
+profissao: what=Assistente virtual>Profissional que presta serviço administrativo a distância
+profissao: what=Multi-instrumentista>Músico que toca vários instrumentos
+profissao-a: what=Aeroportuário>Trabalhador da administração e da operação de aeroportos
+profissao-c: what=Chefe de Estado>Representa o país, como o presidente ou o rei
+profissao-c: what=Cacique>Líder político de uma aldeia indígena
+profissao-c: what=Canteiro>Artesão que talha pedra para construções e monumentos
+profissao-c: what=Compositor tipográfico>Montava os textos com tipos de metal para a impressão
+profissao-c: what=Chefe militar>Comandante de tropas
+profissao-eiro: drop=Diretor financeiro;; nope=Diretor financeiro>cargo ligado a finanças, não termina em “eiro” ou “eira”
+profissao-uniforme: what=Cangaceiro>Bandoleiro do sertão, com chapéu de couro e roupa enfeitada
+profissao-uniforme: what=Mascote>Animador que veste a fantasia de um time ou de uma marca
+profissao-uniforme: drop=Rainha;; nope=Rainha>título de realeza, não profissão
+profissao-uniforme: what=Lavador de carros>Trabalha de macacão ou avental e botas de borracha
+trabalho-noite: drop=Caçador;; nope=Caçador>captura animais silvestres, não é ofício manual aceito
+trabalho-noite: what=Copeiro>Prepara e serve café, bebidas e refeições
+trabalho-noite: what=Paisagista>Projeta, planta e cuida de jardins
+loja-tipo: what=Manicure>Espaço que faz as unhas das mãos e dos pés
+loja-tipo: what=Estúdio fotográfico>Estabelecimento que vende ensaios e retratos
+loja-tipo: what=Clínica veterinária>Estabelecimento que atende animais, muitas vezes junto do pet shop
+loja-tipo: what=Escola de idiomas>Estabelecimento que vende cursos de línguas
+loja-tipo: what=Cooperativa de crédito>Estabelecimento que oferece conta e empréstimo aos associados
+loja-tipo: what=Hostel>Hospedagem barata com quartos coletivos
+loja-tipo: what=Galeria de arte>Espaço que expõe e vende quadros e esculturas
+loja-tipo: what=Consultório odontológico>Estabelecimento onde o dentista atende os pacientes
+loja-tipo: what=Reveladora de fotos>Loja que revela filmes e imprime fotografias
+loja-tipo: what=Retífica de motores>Oficina que recupera motores gastos
+loja-tipo: what=Loja de conserto de máquina de costura>Oficina que repara máquinas de costura
+loja-tipo: what=Curso profissionalizante>Estabelecimento que vende aulas para aprender uma profissão
+loja-tipo: what=Loja de conserto de sanfona>Oficina que afina e repara sanfonas
+carro: what=Autolatina>União da Ford com a Volkswagen no Brasil e na Argentina, de 1987 a 1996
+carro: what=Tecnologia Automotiva Catarinense>Montadora catarinense conhecida como TAC, criadora do jipe Stark
+carro: what=Chamonix Tribute Cars>Montadora paulista de réplicas do Porsche 550 Spyder e do 356
+carro: what=Wladimir Martins Veículos>
+carro: what=Matra Veículos>
+carro-modelo: what=Jeep Willys>Jipe fabricado pela Willys no Brasil a partir dos anos 1950
+carro-modelo: what=Troller RF>Primeiro jipe da Troller, com as iniciais do fundador Rogério Farias
+carro-modelo: what=Gurgel G-15>Utilitário brasileiro da Gurgel, vendido como picape e furgão
+moto: what=Triton>Moto inglesa customizada, com motor Triumph em quadro Norton
+transporte: drop=Veículo
+transporte: what=Cavalo mecânico>Caminhão que puxa carretas nas estradas
+transporte: what=Veículo flex>Carro que roda com gasolina, etanol ou a mistura dos dois
+transporte: what=Transporte tubular>Leva petróleo, gás ou água por dutos
+carro-parte: what=Triângulo>Item obrigatório do carro, usado para sinalizar uma parada de emergência
+barco: what=Navio pirata>Embarcação usada para atacar e saquear outros navios
+aviao: what=Martin Marietta>Empresa aeroespacial americana que hoje faz parte da Lockheed Martin
+aviao: what=Aquila Aviation>Fabricante alemã de aviões leves, como o Aquila A210
+desenho-cachorro: what=Cérbero>Cão de três cabeças que guarda o mundo dos mortos nos mitos gregos
+desenho-cachorro: drop=Al
+desenho-cachorro: what=T-Bone>Buldogue amarelo amigo do Clifford, o gigante cão vermelho
+desenho-cachorro: what=Copérnico>Cachorro do Doc Brown em 1955, em De Volta para o Futuro
+desenho-cachorro: what=Vinny>
+bicho-ficcao: what=Capitão>Cavalo que ajuda os filhotes em 101 Dálmatas
+bicho-ficcao: what=Spyro>Dragão roxo dos jogos e da série animada Skylanders Academy
+bicho-ficcao: what=Flash>Bicho-preguiça do departamento de trânsito em Zootopia, chamado aqui de Flecha
+bicho-ficcao: what=Eddie>Gambá maluco, irmão de Crash em A Era do Gelo
+bicho-ficcao: what=Superpato>Identidade de super-herói do Pato Donald
+bicho-ficcao: what=Bowser Jr.>Filho do Bowser, parecido com uma tartaruga, da série Mario
+bicho-ficcao: what=Duck Dodgers>Patolino no papel de herói espacial do futuro
+novela-mexicana: what=As Aventuras de Poliana>Novela infantil do SBT sobre a menina que ensina o jogo do contente
+novela-mexicana: what=Poliana Moça>Novela infantil do SBT, continuação de As Aventuras de Poliana
+novela-mexicana: what=O Pequeno Lorde>História do menino herdeiro, adaptada pela TV Tupi nos anos 1950
+vilao: what=Gru>Vilão que planeja roubar a Lua em Meu Malvado Favorito
+apresentador: drop=Ricardo Noblat;; nope=Ricardo Noblat>jornalista e colunista, não conhecido como apresentador de programa
+apresentador: what=Michele Crispim>
+humorista: drop=Jailson Mendes;; nope=Jailson Mendes>figura conhecida principalmente por vídeos virais, não por humor profissional
+jornalista: what=Pâmela Bório>Jornalista e apresentadora de TV, ex-primeira-dama da Paraíba
+programa-tv: what=Tapas & Beijos>Série de comédia da Globo com Fernanda Torres e Andréa Beltrão
+programa-tv: what=Caldeirão de Ouro>Especial de fim de ano do Caldeirão, da Globo, com sucessos musicais
+humor-tv: what=Desimpedidos>Canal de futebol e zoeira do YouTube
+desenho: what=Wallace e Gromit>Animação britânica de massinha sobre um inventor e seu cachorro
+personagem-desenho: what=Buzz Lightyear>Patrulheiro de Toy Story, que ganhou série animada própria em 2000
+personagem-desenho: what=Bela>Moça que gosta de ler no desenho A Bela e a Fera
+personagem-desenho: what=Bela Adormecida>Princesa Aurora do desenho da Disney de 1959
+personagem-desenho: what=Lorde Farquaad>Nobre baixinho que quer casar com Fiona em Shrek
+personagem-desenho: what=Inspetor Clouseau>Detetive atrapalhado que inspirou O Inspetor, desenho da Pantera Cor-de-Rosa
+sitcom: what=Luke Skywalker>Jedi de Star Wars, que aparece na série The Mandalorian
+sitcom: drop=Crô;; nope=Crô>personagem da novela brasileira Fina Estampa, interpretado por Marcelo Serrado
+sitcom: what=Mulher-Maravilha>Heroína vivida por Lynda Carter na série dos anos 1970
+sitcom: drop=Sakura Kinomoto;; nope=Sakura Kinomoto>personagem de anime, não de série com atores
+sitcom: what=Dona Hermínia>Mãe escandalosa criada por Paulo Gustavo, presente na série 220 Volts
+sitcom: what=Yennefer de Vengerberg>Feiticeira da série The Witcher, da Netflix
+sitcom: drop=Zé Pequeno;; nope=Zé Pequeno>personagem de filme brasileiro, não de série com atores
+sitcom: drop=Griselda Pereira;; nope=Griselda Pereira>personagem de novela, não de série com atores
+bordao: drop=Eu não sou cachorro não;; nope=Eu não sou cachorro não>título e refrão de música popular brasileira, não frase de TV
+bordao: what=Existem coisas que o dinheiro não compra>Frase famosa dos comerciais da Mastercard
+bordao: drop=Fala aí  galera!
+bordao: drop=Isso é que é vida
+bordao: what=Fala  Brasil!>Saudação que dá nome ao telejornal matinal da Record
+bordao: what=Boa noite  Brasil!>Saudação que deu nome ao programa de Gilberto Barros na Band
+bordao: drop=Lá vem o pato  pato aqui  pato acolá;; nope=Lá vem o pato, pato aqui, pato acolá>trecho de canção infantil, não uma frase de TV
+bordao: drop=Tá no ar  Faustão
+bordao: drop=Não tem comparação
+meme: drop=Uepa!;; nope=Uepa!>interjeição comum, sem referência específica
+meme: what=Vai  Corinthians!>Grito da torcida que virou piada pronta para qualquer hora
+meme: what=Ô  meu!>Jeito de falar do Faustão, repetido em imitações e memes
+meme: drop=Rapaz!;; nope=Rapaz!>interjeição comum, sem referência específica
+meme: drop=Ui!;; nope=Ui!>interjeição comum, sem referência específica
+infantil-tv: what=Chapolin Colorado>Herói atrapalhado de Roberto Bolaños, clássico das tardes do SBT
+infantil-tv: what=A Turma do Mickey>Mickey, Donald, Pateta e companhia, presença antiga na TV infantil
+infantil-tv: what=Turma da Mônica Jovem>Versão adolescente da turma, que virou série animada de TV
+infantil-tv: what=Chiquinha>Menina sardenta e esperta da vila do Chaves, exibido no SBT
+infantil-tv: what=Manda-Chuva>Gato malandro da Hanna-Barbera, exibido por anos na TV brasileira
+infantil-tv: what=Ratinho>Ratinho de massinha que canta no banho no Castelo Rá-Tim-Bum
+infantil-tv: what=Mundo Mágico>
+infantil-tv: what=Mundo Animado>
+infantil-tv: drop=Dr. Pardal;; nope=Dr. Pardal>personagem de desenho animado estrangeiro, não ligado à TV infantil brasileira
+infantil-tv: what=Pata>Pata Vina, uma das aves da turma de Cocoricó
+infantil-tv: drop=A Turma do Tintim;; nope=A Turma do Tintim>série estrangeira de histórias em quadrinhos, não atração infantil brasileira
+hanna: what=Du  Dudu e Edu>Trio de amigos que inventa golpes para comprar balas
+hanna: what=The Powerpuff Girls>Florzinha, Lindinha e Docinho, as Meninas Superpoderosas
+hanna: what=Ursinhos Carinhosos>Ursos coloridos com símbolos na barriga, sucesso dos anos 1980
+hanna: what=Bambi>Filhote de cervo do desenho da Disney de 1942
+hanna: what=Quarteto Fantástico>Equipe de heróis da Marvel com desenho da Hanna-Barbera em 1967
+hanna: what=Rugrats>Os Anjinhos, bebês aventureiros da Nickelodeon
+hanna: what=Dumbo>Elefantinho de orelhas enormes do desenho da Disney de 1941
+hanna: what=Pocahontas>Indígena do desenho da Disney de 1995
+hanna: what=Gênio>Gênio azul da lâmpada, do filme e da série animada Aladdin
+hanna: what=Jafar>Vizir malvado do desenho Aladdin
+hanna: what=Bagheera>Pantera-negra que protege Mogli
+hanna: what=Os Impossíveis>Trio de roqueiros super-heróis da Hanna-Barbera
+hanna: what=Super Ratinho>Rato de capa e superforça, o Mighty Mouse dos desenhos americanos
+ani-canal: drop=Tsunami;; nope=Tsunami>nome de um bloco do Cartoon Network, sem relação com anime
+ani-canal: what=ZyB Bom>
+ani-canal: what=Zás Trás>
+ani-canal: drop=TVA;; nope=TVA>operadora de televisão por assinatura, não canal ou editora de anime
+ani-canal: what=Animenew>Site brasileiro de notícias sobre anime e mangá
+ani-canal: drop=ÓTV;; nope=ÓTV>emissora local, sem relação conhecida com animes ou mangás
+ani-canal: drop=FizTV;; nope=FizTV>canal de televisão participativo, sem relação conhecida com animes ou mangás
+ani-abertura: what=Hikaru Utada>Voz de Pink Blood, abertura de To Your Eternity
+ani-abertura: what=Imagination>Primeira abertura de Haikyuu!!, da banda SPYAIR
+ani-abertura: what=Babymetal>
+ani-abertura: what=Pokémon Johto>Tema de abertura da fase Johto de Pokémon
+ani-abertura: what=Brave Heart>Tema das digievoluções de Digimon Adventure
+ani-abertura: what=Ayumi Miyazaki>Cantor de Brave Heart, tema das digievoluções de Digimon Adventure
+ani-abertura: what=Mugen>
+ani-abertura: drop=Evangelion;; nope=Evangelion>série de anime, não música, banda ou cantor
+ani-abertura: what=Perfume>Trio de technopop que gravou tema para filme do Doraemon
+ani-abertura: what=Kyary Pamyu Pamyu>Cantora de Kimi ni 100 Percent, abertura de Crayon Shin-chan
+ani-abertura: drop=Sakura Mishiranai
+ani-abertura: what=The Gazette>Banda de Shiver, abertura da segunda temporada de Black Butler
+ani-abertura: drop=Makyū Densetsu Aceman;; nope=Makyū Densetsu Aceman>título de uma série japonesa de televisão, não uma abertura
+ani-abertura: drop=Mii-chan to Pii-chan
+ani-abertura: drop=Sore wa Totsuzen Yatte Kuru;; nope=Sore wa Totsuzen Yatte Kuru>título sem relação conhecida com abertura de anime
+ani-honorifico: what=Muda>Quer dizer "inútil", grito repetido por Dio em JoJo
+ani-honorifico: what=Itamiirimasu>Agradecimento muito formal e humilde, como "fico muito grato"
+ani-honorifico: what=Akiramenai>Quer dizer "não vou desistir", frase típica de herói
+ani-honorifico: what=Are>Exclamação de surpresa, como "ué?"
+ani-honorifico: what=Ero>Quer dizer safado ou erótico, como em Ero-sennin, de Naruto
+ani-honorifico: what=Tomodachi>Quer dizer "amigo"
+ani-honorifico: what=Taihen>Exclamação de apuro, como "que problema!"
+ani-genero: what=Média-metragem>Anime de duração entre a do curta e a do longa
+ani-genero: what=Light novel>Romance ilustrado japonês que dá origem a muitos animes
+ani-genero: what=Série de TV>Formato clássico de anime, exibido em episódios semanais
+ani-golpe: what=Hidro Bomba>Jato de água fortíssimo, usado por Blastoise em Pokémon
+ani-golpe: what=Ataque do Dragão>
+ani-golpe: what=Surf>Golpe de Pokémon que cria uma onda gigante
+ani-golpe: what=Meteoro>Meteoro de Pégaso, a chuva de socos do Seiya
+ani-golpe: what=Psíquico>Golpe mental de Pokémon, usado por Mewtwo e Alakazam
+ani-golpe: what=Canhão de Luz>
+ani-golpe: what=Destruição do Silêncio!>Ataque da Sailor Saturno com a Foice do Silêncio
+ani-jutsu: what=Jiton: Rasengan>Rasengan de Naruto com o poder magnético do Shukaku
+ani-transform: what=Titã de Ataque>Titã em que Eren se transforma em Attack on Titan
+ani-transform: what=Modo Sailor>Forma de guerreira que Serena e as amigas assumem em Sailor Moon
+ani-transform: drop=Henshin;; nope=Henshin>palavra japonesa para transformação, não uma forma específica
+ani-transform: what=Kid Boo>Forma pequena, original e mais selvagem de Majin Boo
+ani-transform: what=Super Boo>Forma alta e cruel de Majin Boo em Dragon Ball Z
+ani-transform: what=Forma Perfeita>Estágio final de Cell depois de absorver os androides 17 e 18
+ani-transform: what=Rei das Fadas Adulto>Forma madura de King, com asas crescidas, em The Seven Deadly Sins
+ani-transform: what=Etherious Natsu Dragneel>Forma demoníaca END, a verdadeira origem de Natsu em Fairy Tail
+ani-transform: what=Forma Passo>Forma dançarina de Meloetta em Pokémon
+ani-transform: what=Forma Completa>Forma de poder total de Zygarde em Pokémon
+ani-transform: what=Forma Desencadeada>Forma gigante e de vários braços de Hoopa em Pokémon
+ani-transform: what=Forma Crepúsculo>Forma alaranjada do Lycanroc de Ash em Pokémon
+ani-transform: what=Forma Espada Suprema>Forma de Zacian com a espada na boca em Pokémon
+ani-transform: what=Forma Escudo Supremo>Forma de Zamazenta com o escudo no rosto em Pokémon
+ani-transform: what=Chifre da Salvação>
+ani-transform: what=Majin>Estado de quem é dominado por Babidi, como o Majin Vegeta
+ani-transform: what=Fullbring>Poder de Bleach que dá a Ichigo uma nova armadura
+ani-transform: what=Forma Dragão>Forma de dragão gigante de Kaido em One Piece
+ani-transform: what=Gigantamax>Forma gigante e de visual novo de alguns Pokémon
+ani-transform: what=Modo Monstro>Forma gigante e descontrolada de Chopper em One Piece
+ani-transform: what=Modo Sábio das Cobras>Modo Sábio usado por Kabuto em Naruto
+ani-arma: what=Espada de Kirito>Elucidator, a lâmina negra do herói de Sword Art Online
+ani-arma: what=Master Ball>Bola que captura qualquer Pokémon sem falhar
+ani-arma: what=Bastão de Miroku>Cajado de monge com argolas usado por Miroku em Inuyasha
+ani-arma: drop=Kabuto
+ani-akuma: what=Explosão>Individualidade de Bakugo em My Hero Academia
+ani-akuma: what=One Punch>Soco único com que Saitama derrota qualquer inimigo
+ani-lugar: what=Castelo Animado>Casa andante do mago Howl no filme do Studio Ghibli
+ani-lugar: what=Metrópolis>Cidade futurista do filme de 2001 baseado em Osamu Tezuka
+ani-lugar: what=Academia de Cavaleiros da Vera Cruz>Escola que forma exorcistas em Blue Exorcist
+ani-lugar: what=Era>Cidade sede do Conselho Mágico em Fairy Tail
+ani-lugar: what=Reino de Camelot>Reino do jovem rei Arthur em The Seven Deadly Sins
+ani-lugar: what=Carne>Vilarejo protegido por Ainz em Overlord
+ani-lugar: what=Reino dos Feiticeiros>Reino governado por Ainz em Overlord
+ani-lugar: what=Ilha dos Dinossauros>Little Garden, a ilha pré-histórica de One Piece
+ani-grupo: what=Classe S>Elite da Associação de Heróis em One Punch Man
+ani-grupo: what=Homúnculos>Vilões com nomes de pecados capitais em Fullmetal Alchemist
+ani-grupo: what=Cavaleiros da Távola Redonda>Tropa de elite do imperador de Britannia em Code Geass
+ani-grupo: what=Cápsula Corp>Empresa da família de Bulma em Dragon Ball
+ani-grupo: what=Anti-Spiral>Raça inimiga da humanidade em Gurren Lagann
+ani-grupo: drop=Falcon of Darkness;; nope=Falcon of Darkness>nome incorreto, o grupo de aventureiros se chama Darkness
+ani-grupo: what=Guarnição>Tropa que cuida das muralhas em Attack on Titan
+ani-grupo: what=Quatro Arcanjos>Guerreiros de elite do Clã das Deusas em The Seven Deadly Sins
+ani-grupo: what=Clã dos Gigantes>Povo de Diane em The Seven Deadly Sins
+ani-grupo: what=Clube de Sobrevivência>Clube escolar de jogos com armas de airsoft em Sabagebu!
+ani-grupo: drop=Time dos Exploradores
+ani-grupo: what=Clã das Fadas>Povo de King em The Seven Deadly Sins
+ani-grupo: what=Clã das Deusas>Povo de Elizabeth, inimigo dos demônios, em The Seven Deadly Sins
+ani-grupo: drop=Andarilhos do Deserto
+ani-grupo: what=Olho de Michael>Organização de assassinos ligada a Wolfwood em Trigun
+ani-raca: what=Deus>Ser divino, como os Deuses da Destruição de Dragon Ball
+ani-raca: what=Feiticeiro>Humano que usa energia amaldiçoada em Jujutsu Kaisen
+ani-raca: what=Pikachu>Rato elétrico amarelo, a espécie mais famosa de Pokémon
+ani-raca: what=Hibrido>Mistura de duas raças, como o meio-demônio Inuyasha
+ani-raca: what=Androide>Ser artificial de Dragon Ball, como 17 e 18
+ani-raca: what=Monstro gigante>Kaiju, criatura colossal que destrói cidades
+ani-raca: what=Sailor Senshi>Guerreiras protegidas por planetas em Sailor Moon
+ani-raca: what=Mononoke>Espírito vingativo do folclore japonês, como no filme do Studio Ghibli
+ani-raca: what=Monstro mágico>Fera com poderes, comum em animes de fantasia
+ani-raca: what=Mutante>Ser com o corpo alterado, que ganha poderes ou forma estranha
+ani-raca: what=Gigante ancestral>Gigante de linhagem antiga em One Piece, como Oars
+ani-raca: what=Invader>Parasita alienígena da série Getter Robo
+ani-raca: drop=Overman;; nope=Overman>categoria de robô de Overman King Gainer, não ser vivo
+ani-raca: what=Espírito guardião>Alma que luta ao lado de um xamã em Shaman King
+ani-raca: what=Espírito artificial>Espírito criado por magia, como Beatrice em Re:Zero
+ani-raca: what=Espírito divino>Divindade invocada como Servo na franquia Fate
+ani-raca: what=Espírito da floresta>Ser que protege a mata, como os kodamas de Princesa Mononoke
+ani-raca: what=Espírito de água>Ser elemental ligado à água, comum em animes de fantasia
+ani-raca: what=Espírito de vento>Ser elemental ligado ao ar, comum em animes de fantasia
+ani-raca: what=Espírito de terra>Ser elemental ligado ao solo, comum em animes de fantasia
+ani-raca: what=Semideus>Filho de um deus com um mortal
+ani-raca: drop=Beholder;; nope=Beholder>monstro de Dungeons & Dragons, não de anime
+ani-raca: drop=Betazoides;; nope=Betazoides>povo telepata de Star Trek, não de anime
+ani-raca: drop=Klingons;; nope=Klingons>povo extraterrestre de Star Trek, não de anime
+ani-raca: drop=Ferengis;; nope=Ferengis>povo extraterrestre de Star Trek, não de anime
+ani-raca: drop=Gorn;; nope=Gorn>povo extraterrestre de Star Trek, não de anime
+ani-raca: drop=Ultra-guerreiro
+ani-raca: drop=Tolianos;; nope=Tolianos>povo extraterrestre de Star Trek, não de anime
+ani-anime: what=Hello Kitty>Gatinha da Sanrio que ganhou várias séries animadas japonesas
+ani-filme: drop=As Cores do Mal
+ani-filme: drop=Pokémon: Alma Gêmea
+ani-filme: what=Violet Evergarden Eternidade>Filme de 2019 em que Violet vira tutora de uma jovem nobre
+ani-filme: what=Shin Chan Os Ventos da Coragem>
+ani-esporte: what=Suzuka>Romance entre um corredor e uma atleta do salto em altura
+ani-esporte: what=Jellyfish Can't Swim in the Night>Garotas formam um grupo anônimo de música na internet
+ani-esporte: what=Tomodachi Game>Amigos presos em um jogo de apostas que testa a confiança
+ani-esporte: what=Levius>Lutas de boxe com braços mecânicos
+ani-esporte: what=The King's Game>Turma obrigada a cumprir ordens de um jogo mortal por celular
+ani-esporte: what=C: The Money of Soul and Possibility Control>Duelos que valem dinheiro e o futuro dos jogadores
+ani-comedia: what=Shokugeki no Soma>Duelos de culinária com reações exageradas e engraçadas
+ani-comedia: what=Medaka Box>Presidente do conselho estudantil atende pedidos absurdos, com ação e comédia
+ani-comedia: what=The Ambition of Oda Nobuna>Garoto vai parar no Japão feudal, onde os generais são mulheres
+ani-comedia: what=Mameshiba>Curtas de feijõezinhos com cara de cachorro que contam curiosidades
+ani-manga: drop=Ninja Scroll;; nope=Ninja Scroll>filme japonês de animação, não mangá
+ani-manga: what=Zona Fantasma>Coletânea de contos de terror de Junji Ito
+ani-antigo: what=O Menino Biônico>Jetter Mars, série de 1977 de Osamu Tezuka sobre um menino robô
+ani-antigo: what=O Menino e o Dragão>
+ani-tokusatsu: what=Ultraman Dekker>Herói da série de 2022 da franquia Ultraman
+ani-naruto: what=Menma Uzumaki>Versão sombria de Naruto no filme Road to Ninja
+ani-naruto: what=Maki>Ninja da Vila da Areia, aluna de Pakura
+ani-naruto: drop=Mirai Uchiha
+ani-deathnote: what=Alexander Tucker>Cachorro de Nina Tucker em Fullmetal Alchemist
+ani-bnha: what=Crust>Herói profissional que cria escudos com o corpo
+ani-jojo: drop=Golden Wind;; nope=Golden Wind>título da quinta parte, não personagem nem Stand
+ani-jojo: what=Requiem>Forma evoluída de Stand, como em Gold Experience Requiem
+ani-protagonista: what=Kaori Miyazono>Violinista que devolve a música à vida de Kosei em Your Lie in April
+ani-protagonista: what=Saori Kido>Reencarnação de Atena, protegida pelos Cavaleiros do Zodíaco
+ani-protagonista: what=Reki>Skatista ruivo de SK8 the Infinity, parceiro de Langa
+ani-protagonista: drop=Kage
+ani-protagonista: what=Haru>Garota que vai parar no mundo dos felinos em O Reino dos Gatos
+ani-protagonista: what=Ushio Kofune>Amiga de infância de Shinpei e peça central de Summer Time Rendering
+ani-protagonista: what=Mio Akiyama>Baixista tímida da banda de K-On!
+ani-protagonista: what=Mizore Yoroizuka>Oboísta que protagoniza o filme Liz e o Pássaro Azul
+ani-protagonista: what=Nozomi Kasaki>Flautista que protagoniza o filme Liz e o Pássaro Azul
+ani-protagonista: what=Kyo Sohma>Garoto que vira gato, do trio central de Fruits Basket
+ani-protagonista: what=Suzu Naito>Garota tímida que vira a cantora virtual Belle no filme de Mamoru Hosoda
+ani-protagonista: what=Nikaido>Cozinheira e lutadora, parceira de Caiman em Dorohedoro
+ani-protagonista: drop=Fee Carmichael;; nope=Fee Carmichael>mecânica de Planetes, mas não protagonista
+ani-protagonista: drop=Teresa;; nope=Teresa>personagem importante de Claymore, mas não protagonista
+ani-protagonista: what=Nijika Ijichi>Baterista da Kessoku Band em Bocchi the Rock!
+ani-protagonista: drop=Chamber;; nope=Chamber>robô parceiro do protagonista em Gargantia, mas não protagonista
+ani-protagonista: what=Momo Miyaura>Menina que muda para uma ilha no filme Uma Carta para Momo
+ani-protagonista: what=Stark>Guerreiro do trio principal de Frieren
+ani-protagonista: what=Nicholas D. Wolfwood>Padre armado que viaja com Vash em Trigun
+ani-protagonista: what=Jet Black>Ex-policial e dono da nave de Cowboy Bebop
+ani-protagonista: what=Faye Valentine>Caçadora de recompensas da tripulação de Cowboy Bebop
+ani-protagonista: what=Integra Hellsing>Líder da organização que caça vampiros em Hellsing
+ani-protagonista: what=Reigen Arataka>Falso médium e mestre de Mob em Mob Psycho 100
+ani-protagonista: what=Erza Scarlet>Maga das armaduras do time principal de Fairy Tail
+ani-protagonista: what=Gray Fullbuster>Mago do gelo do time principal de Fairy Tail
+ani-protagonista: what=Elizabeth Liones>Princesa que reúne os Sete Pecados Capitais
+ani-protagonista: what=Darkness>Cruzada masoquista do grupo principal de KonoSuba
+ani-protagonista: what=Raphtalia>Espadachim meio-guaxinim, parceira de Naofumi em Shield Hero
+ani-protagonista: what=Yukio Okumura>Irmão gêmeo de Rin e exorcista em Blue Exorcist
+ani-protagonista: what=Kaguya Shinomiya>Herdeira rica que dá nome a Kaguya-sama: Love Is War
+ani-protagonista: what=Sango>Exterminadora de youkais do grupo principal de Inuyasha
+ani-protagonista: what=Miroku>Monge mulherengo do grupo principal de Inuyasha
+ani-protagonista: what=Lucy>Lucy Heartfilia, a maga das chaves celestiais de Fairy Tail
+ani-protagonista: what=Haruko Haruhara>Alienígena da Vespa e do baixo em FLCL
+ani-protagonista: what=Tatsumi>Jovem espadachim que entra para o Night Raid em Akame ga Kill!
+ani-protagonista: what=Yuki Nagato>Protagonista de The Disappearance of Nagato Yuki-chan
+ani-protagonista: what=Mai Sakurajima>Atriz vestida de coelhinha em Bunny Girl Senpai
+ani-protagonista: what=Riko>Menina que desce o Abismo atrás da mãe em Made in Abyss
+ani-protagonista: what=Josuke Higashikata>Protagonista de Diamond is Unbreakable, a parte 4 de JoJo
+ani-protagonista: what=Hiro>Piloto e par de Zero Two em Darling in the Franxx
+ani-protagonista: what=Rin Tohsaka>Maga e mestra de Archer em Fate/stay night
+ani-protagonista: what=Jin>Espadachim sério de óculos em Samurai Champloo
+ani-protagonista: what=Sora Takenouchi>Uma das crianças escolhidas de Digimon Adventure, parceira de Piyomon
+ani-protagonista: what=Hina Amano>Garota que faz o sol aparecer em O Tempo com Você
+ani-protagonista: what=Makoto Tachibana>Nadador de costas e melhor amigo de Haruka em Free!
+ani-protagonista: what=Fujiko Mine>Ladra que protagoniza Lupin III: The Woman Called Fujiko Mine
+ani-vilao: what=Gato>Magnata do crime que oprime o País das Ondas em Naruto
+ani-vilao: drop=Yukishiro Tomoe;; nope=Yukishiro Tomoe>personagem trágica de Rurouni Kenshin, não vilã
+ani-vilao: what=Jiren>Adversário mais forte de Goku no Torneio do Poder
+ani-vilao: what=Haku>Ninja do gelo que luta ao lado de Zabuza contra Naruto
+ani-vilao: what=Tenshinhan>Rival de três olhos que enfrenta Goku antes de virar aliado
+ani-vilao: what=Near>Detetive que enfrenta Light na reta final de Death Note
+ani-vilao: what=Kuromi>Rival encrenqueira da My Melody no anime Onegai My Melody
+ani-vilao: what=Rohan Kishibe>Mangaká que ataca Koichi ao surgir em JoJo, antes de virar aliado
+ani-mestre: what=Isshin Kurosaki>Pai de Ichigo, que o orienta no treino do Getsuga Tensho final
+ani-pet: drop=Mario;; nope=Mario>personagem de videogame, não de anime
+ani-espada: what=Shanks>Imperador pirata de One Piece que luta com a espada Gryphon
+ani-espada: what=Etoile>Jovem cavaleira da Lusitânia em Arslan Senki
+ani-espada: what=Saya Otonashi>Caça monstros com uma katana em Blood+
+ani-espada: what=Ja'far>Ex-assassino de Magi que luta com lâminas presas a fios
+ani-espada: what=Kuraudo Kurashiki>Espadachim violento que enfrenta Ikki em Rakudai Kishi no Cavalry
+ani-espada: what=Licht>Líder dos elfos em Black Clover, dono de espadas mágicas
+ani-espada: what=Kazuma>Aventureiro azarado de KonoSuba, que usa uma espada curta
+ani-espada: what=Assassin>Sasaki Kojiro, o Servo da katana longa em Fate/stay night
+ani-espada: what=Archer>Servo que luta com duas espadas curtas em Fate/stay night
+ani-espada: what=Kurogane>Ninja espadachim de Tsubasa Reservoir Chronicle
+ani-espada: what=Syaoran>Jovem que luta com espada em Sakura Card Captors e Tsubasa
+ani-espada: what=Shura>Cavaleiro de Capricórnio, cujo braço corta como a Excalibur
+ani-espada: what=Rider>Iskandar, o rei que luta de espada em Fate/Zero
+ani-espada: what=Kamina>Líder de Gurren Lagann, que carrega uma katana
+ani-espada: what=Killer>Pirata mascarado de One Piece que luta com lâminas giratórias
+bib-nome-m: what=Mitã>
+fut-apelido-jog: what=Fred>Frederico Chaves Guedes, centroavante e ídolo do Fluminense
+fut-apelido-jog: drop=Popó;; nope=Popó>apelido de um boxeador brasileiro, não jogador
+fut-apelido-jog: what=Juninho Pernambucano>Antônio Augusto, meia do Vasco e do Lyon, mestre das faltas
+fut-apelido-jog: what=Capitão>Oleúde, volante da Portuguesa nos anos 1990
+fut-apelido-jog: what=Nei>Claudinei, lateral-direito do Inter campeão da Libertadores de 2010
+fut-apelido-jog: what=Mito>Apelido de Rogério Ceni entre os são-paulinos
+fut-apelido-craque: what=CR7>Apelido de Cristiano Ronaldo, das iniciais e do número da camisa
+fut-apelido-craque: what=Dadá Maravilha>Apelido do atacante Dario, ídolo do Atlético Mineiro
+fut-apelido-craque: what=Gato de Anzing>Apelido do goleiro alemão Sepp Maier
+fut-apelido-craque: what=Quinto Beatle>Apelido de George Best, craque do Manchester United
+fut-clube-rj: what=Central>Clube de Barra do Piraí, no interior do Rio
+fut-clube-rj: what=Rio São Paulo>Clube da zona oeste do Rio de Janeiro
+fut-clube-sul: what=Atlética Portuguesa>
+fut-clube-no: what=Pará>
+fut-clube-no: what=Juventus>Clube de Rio Branco, no Acre
+fut-clube-no: what=Bom Jesus>Clube da cidade de Bom Jesus, em Goiás
+fut-clube-no: what=São Luís>
+fut-clube-no: what=Barcelona>Clube de Rondônia que joga em Vilhena
+fut-clube-no: what=Olímpico>Clube tradicional de Manaus, no Amazonas
+fut-clube-no: what=Agro>
+fut-clube-no: what=Chapada>
+fut-clube-no: what=Atlética Tiradentes>Antigo clube do Distrito Federal, ligado à Polícia Militar
+fut-clube-no: what=Tupy de Esportes>
+fut-clube-no: what=RB do Norte>
+fut-clube-no: drop=Norte
+fut-estadio-sp: drop=Estádio Municipal de Ribeirão Preto
+fut-estadio-mundo: what=Estádio Mundialista de Seul>Estádio sul-coreano construído para a Copa de 2002
+fut-estadio-mundo: what=Estádio de Fukuoka>Casa do Avispa Fukuoka, no Japão
+fut-estadio-mundo: what=Estádio da Amizade>Estádio de Libreville, no Gabão, palco da Copa Africana
+fut-estadio-mundo: what=Estádio de Brisbane>Estádio australiano também chamado de Lang Park
+fut-estadio-mundo: what=Estádio Dinamo>Estádio nacional da Belarus, em Minsk
+fut-estadio-mundo: what=Estádio Nacional de Lagos>Estádio da maior cidade da Nigéria, aberto em 1972
+fut-estadio-mundo: what=Estádio Nacional de Abidjan>Estádio da maior cidade da Costa do Marfim
+fut-giria: what=Torcida organizada>Grupo de torcedores com nome, bandeira, bateria e cantos próprios
+fut-giria: what=Artilheiro>Jogador que marca mais gols
+fut-giria: what=Lateral>Jogador que atua pelos lados, ou a cobrança feita com as mãos
+fut-giria: what=Pivô>Atacante que segura a bola de costas para o gol e ajeita para quem chega
+fut-giria: what=Dar cartão>Punir o jogador com amarelo ou vermelho
+fut-giria: what=Rachar>Dividir a bola com força, sem tirar o pé
+fut-giria: what=Gandula>Quem devolve a bola que sai de campo
+fut-giria: what=Gol de falta>Gol marcado direto na cobrança de falta
+fut-giria: what=Vaia>Protesto barulhento da torcida contra time, jogador ou juiz
+fut-giria: what=Bandeirinha>Apelido do árbitro assistente, por causa da bandeira
+fut-giria: what=Passe de primeira>Tocar a bola sem dominar antes
+fut-giria: what=Toque de bola>Jogo de passes curtos e troca constante de posição
+fut-giria: what=Gol de cabeça>Gol marcado com uma cabeçada
+fut-giria: drop=Manteiga derretida;; nope=Manteiga derretida>expressão para pessoa muito sensível, não é específica do futebol
+fut-giria: what=A bola é redonda>Frase de boleiro que lembra que no futebol tudo pode acontecer
+fut-giria: what=Tríplice coroa>Conquista de três grandes títulos na mesma temporada
+fut-giria: what=Torcida empurra>Diz que o apoio da arquibancada dá força ao time
+fut-giria: what=Dominar>Controlar a bola na chegada, com pé, peito ou coxa
+fut-giria: what=Dar o passe>Entregar a bola a um companheiro
+fut-giria: what=Totozinho>Toquinho leve na bola, só para tirar do goleiro ou do marcador
+fut-giria: drop=Chapéu mexicano;; nope=Chapéu mexicano>não é nome consolidado de drible ou expressão futebolística
+fut-giria: what=Dormir com a bola>Demorar demais com ela no pé até ser desarmado
+fut-drible: drop=Passe
+fut-drible: what=Gol de mão>Lance ilegal que ficou famoso com Maradona na Copa de 1986
+fut-drible: what=Drible da paradinha>Pausa na corrida do pênalti para enganar o goleiro
+fut-drible: what=Chute com a sola>Finalização em que a bola é empurrada com a sola da chuteira
+fut-drible: what=Gol de pé trocado>Gol marcado com a perna que não é a boa do jogador
+fut-idolo-sp: what=Léo>Lateral-esquerdo do Santos, campeão brasileiro e da Libertadores
+fut-idolo-sul: what=Zé Carlos>Meio-campista do Cruzeiro nos anos 1960 e 1970
+fut-real-barca: what=Robert Lewandowski>Centroavante polonês contratado pelo Barcelona em 2022
+fut-real-barca: what=Antoine Griezmann>Atacante francês que jogou no Barcelona de 2019 a 2021
+fut-real-barca: what=Arthur Melo>Meio-campista brasileiro que jogou no Barcelona de 2018 a 2020
+fut-real-barca: what=Dejan Petković>Meia sérvio que passou pelo Real Madrid antes de brilhar no Brasil
+fut-real-barca: what=Douglas>Lateral-direito brasileiro que trocou o São Paulo pelo Barcelona em 2014
+fut-real-barca: what=Dmytro Chyhrynskyi>Zagueiro ucraniano que jogou no Barcelona em 2009 e 2010
+fut-real-barca: what=Santiago Cañizares>Goleiro espanhol que jogou no Real Madrid antes do Valencia
+fut-ronaldos: what=Wellington Silva>Ponta revelado pelo Fluminense e contratado pelo Arsenal
+fut-ronaldos: what=Elton>Centroavante que passou por Vasco e Corinthians
+fut-ronaldos: what=Araújo>Atacante que brilhou no Goiás e passou pelo Cruzeiro
+fut-ronaldos: what=Dudu>Ponta multicampeão pelo Palmeiras
+fut-ronaldos: what=Marquinhos>Ponta revelado pelo São Paulo e contratado pelo Arsenal
+fut-ronaldos: what=Giovanni>Craque do Santos em 1995, que jogou no Barcelona
+fut-ronaldos: what=Luiz Henrique>Ponta campeão da Libertadores de 2024 pelo Botafogo
+fut-ronaldos: what=Nunes>Centroavante do Flamengo campeão mundial em 1981
+fut-ronaldos: what=Marques>Atacante ídolo do Atlético Mineiro
+fut-ronaldos: what=França>Centroavante goleador do São Paulo na virada dos anos 2000
+fut-ronaldos: what=Luan>Atacante do Grêmio, melhor jogador da América em 2017
+fut-ronaldos: what=Aílton>Centroavante goleador do Werder Bremen, campeão alemão em 2004
+fut-ronaldos: what=Índio>Atacante do Flamengo que jogou a Copa de 1954
+fut-ronaldos: what=Assis>Carrasco do Flamengo, fez dupla com Washington no Fluminense
+fut-ronaldos: what=Roni>Atacante veloz que passou por Fluminense e Goiás
+fut-ronaldos: what=Baiano>Fernando Baiano, centroavante revelado pelo Corinthians
+fut-ronaldos: what=Cacau>Atacante nascido no Brasil que defendeu a Alemanha na Copa de 2010
+fut-goleiro: what=Bento>Goleiro revelado pelo Athletico Paranaense e convocado para a Seleção
+fut-zagueiro: what=Aloísio>Zagueiro que jogou no Inter, no Barcelona e no Porto
+fut-zagueiro: what=Mateus Silva>
+fut-meia: what=Dorival Júnior>Volante do Palmeiras nos anos 1990, depois técnico da Seleção
+fut-meia: what=Serginho>Volante revelado pelo Atlético Mineiro
+fut-meia: what=Boiadeiro>Marco Antônio Boiadeiro, meia de Vasco e Cruzeiro
+fut-africano: what=Luis García>Atacante mexicano que marcou dois gols na Copa de 1994
+fut-africano: what=Pavel Pardo>Meio-campista mexicano campeão alemão pelo Stuttgart
+fut-africano: what=Tomasz Radzinski>Atacante da seleção canadense que jogou no Everton
+fut-escandalo: drop=Odair Hellmann;; nope=Odair Hellmann>treinador brasileiro, não jogador folclórico
+fut-narrador: what=Antônio Maria>Cronista e compositor que também narrou futebol no rádio
+fut-arbitro: what=Árbitro Margarida>Jorge Emiliano, juiz carioca famoso pelos gestos exagerados
+fut-arbitro: what=Paolo Maldini>Ex-zagueiro italiano que virou diretor do Milan
+fut-arbitro: what=Juninho Pernambucano>Ex-meia que virou diretor esportivo do Lyon
+fut-posicao: what=Auxiliar técnico>Braço direito do treinador na comissão técnica
+fut-regra: drop=Violação de vinte e quatro segundos no basquete;; nope=Violação de vinte e quatro segundos no basquete>não tentar arremesso dentro do tempo permitido
+fut-1970: drop=Itália;; nope=Itália>país europeu, não jogador brasileiro
+fut-selecao-eu: what=Indonésia>Jogou a Copa de 1938 com o nome de Índias Orientais Holandesas
+fut-tec-br: what=Toninho Cerezo>Ex-volante que foi campeão como técnico do Kashima Antlers, no Japão
+fut-tec-br: what=Cláudio Adão>Ex-centroavante que também trabalhou como treinador
+fut-tec-br: what=Pugliesi>
+fut-torcida: drop=Torcida do Remo
+fut-torcida: drop=Torcida Atleticana
+fut-torcida: what=Facção Jovem>
+fut-torcida: what=Os Tigres>
+fut-torcida: what=Ponte Preta Amor Maior>
+fut-torcida: what=Alvirrubro>Apelido do torcedor do Náutico, pelas cores vermelha e branca
+jog-criador: drop=Guilherme Zaiden;; nope=Guilherme Zaiden>humorista dos primeiros anos do YouTube, não da área de jogos
+jog-criador: what=Enrico Lima>
+jog-brasil: what=IMPUNES>
+jog-brasil: what=Bravo  Gaspar!>
+jog-mk: drop=Damashi;; nope=Damashi>disfarce de Onaga no modo história, não é lutador
+jog-gow: drop=Hécate
+jog-gow: drop=Hipnos
+jog-chefe: drop=Viktor Reznov;; nope=Viktor Reznov>soldado soviético aliado, não é antagonista em Call of Duty
+jog-chefe: what=Sahelanthropus>Metal Gear gigante enfrentado em Metal Gear Solid V
+fut-estadio-sp: add=Estádio Santa Cruz|60|Santa Cruz|Casa do Botafogo de Ribeirão Preto
+ani-naruto: add=Mirai Sarutobi|85|Mirai|Filha de Asuma e Kurenai
+materia: add=Comunicação|85||Estuda jornalismo, publicidade e outras formas de falar com o público
+natal-comida: add=Pinha|85|fruta-do-conde,ata|Fruta doce de gomos brancos, posta na mesa de frutas
