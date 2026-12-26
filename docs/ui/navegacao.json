@@ -22,7 +22,7 @@
     ],
     "problemas": [],
     "telas": 18,
-    "usados": 593
+    "usados": 598
   },
   "mouse": {
     "lugares": [
@@ -47,7 +47,7 @@
     ],
     "problemas": [],
     "telas": 18,
-    "usados": 693
+    "usados": 698
   },
   "teclado": {
     "lugares": [
@@ -72,6 +72,6 @@
     ],
     "problemas": [],
     "telas": 18,
-    "usados": 589
+    "usados": 594
   }
 }

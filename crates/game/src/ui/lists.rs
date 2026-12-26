@@ -426,6 +426,9 @@ pub fn options(p: &mut Page, w: &mut World) {
     let mut o = w.save.options.clone();
     let tab = w.tab;
     let mut asked = false;
+    if tab == 0 {
+        r.max.y -= 90.0;
+    }
     p.at(r, |p| {
         p.list("options", r.height(), |p| {
             p.ui.spacing_mut().item_spacing.y = 18.0;
@@ -511,9 +514,13 @@ pub fn options(p: &mut Page, w: &mut World) {
                     });
                 }
             }
-            p.space(80.0);
+            p.space(if tab == 0 { 0.0 } else { 80.0 });
         });
     });
+    if tab == 0 {
+        // Its own line: floating, it would cover the next option.
+        p.at(Rect::from_min_size(pos2(r.left() + 14.0, r.bottom() + 8.0), vec2(r.width() - 28.0, 70.0)), |p| p.tip_here(70.0));
+    }
     if asked {
         if matches!(w.news, News::Found(_)) { w.install() } else { w.look_for_update() }
     }

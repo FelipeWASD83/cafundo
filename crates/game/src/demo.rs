@@ -106,3 +106,17 @@ pub fn result(mode: Mode, inside_out: bool) -> Game {
     }
     g
 }
+
+/// A free match with some questions already answered, so that the scene is deep down.
+pub fn halfway(answered: usize) -> Game {
+    let mut g = veteran();
+    let mut m = finished(&g, Mode::Free, false, 3);
+    for r in &mut m.rounds[answered..] {
+        (r.given, r.done) = (None, false);
+        r.refused.clear();
+    }
+    g.world.scene.depth = m.points() as f32;
+    g.world.session = Some(session::Session::new(m, &g.world.bank, &[], cafundo_core::save::Clock::Normal));
+    g.kit.open("play");
+    g
+}

@@ -75,7 +75,7 @@ pub fn draw(p: &mut Page, w: &mut World) {
         let at = all.min + vec2(plan.title.0, plan.title.1) * a;
         let font = skin::huge(pen.painter, plan.title.2);
         let d = skin::dot(pen.painter) * if small_letters { 2.0 } else { 1.0 };
-        for (x, y) in [(-1.0, 0.0), (1.0, 0.0), (0.0, -1.0), (-1.0, 1.0), (1.0, 1.0), (0.0, 1.0), (0.0, 2.0), (-1.0, 2.0), (1.0, 2.0)] {
+        for (x, y) in [(-1.0, 0.0), (1.0, 0.0), (0.0, -1.0), (-1.0, -1.0), (1.0, -1.0), (-1.0, 1.0), (1.0, 1.0), (0.0, 1.0), (0.0, 2.0), (-1.0, 2.0), (1.0, 2.0)] {
             pen.painter.text(at + vec2(x, y) * d, Align2::CENTER_CENTER, "Cafundó", font.clone(), INK);
         }
         pen.text(at, Align2::CENTER_CENTER, "Cafundó", font, PAPER);

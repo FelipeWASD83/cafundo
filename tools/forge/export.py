@@ -44,9 +44,32 @@ def sourced(q, i):
     return bool(i.get("page") or i.get("refs") or q.exact or q.city is not None or any(o.startswith("D:") for o in i["from"]) or "review" in i["from"] or i["name"] in TITLES)
 
 
+# What people call these towns.
+SHORT = {"Campos dos Goytacazes": ["Campos"], "Armação dos Búzios": ["Búzios"], "Jaboatão dos Guararapes": ["Jaboatão"], "Foz do Iguaçu": ["Foz"], "Rio de Janeiro": ["Rio"],
+         "Sant'Ana do Livramento": ["Livramento", "Santana do Livramento"], "São Paulo": ["Sampa", "SP"], "Belo Horizonte": ["BH", "Belô", "Beagá"], "Balneário Camboriú": ["Balneário", "BC"],
+         "São José dos Campos": ["São José", "SJC", "Sanja"], "São José do Rio Preto": ["Rio Preto"], "Cabo de Santo Agostinho": ["Cabo"], "Embu das Artes": ["Embu"], "Duque de Caxias": ["Caxias"],
+         "Santa Bárbara d'Oeste": ["Santa Bárbara"], "São Bernardo do Campo": ["São Bernardo", "SBC"], "São Caetano do Sul": ["São Caetano"], "Mogi das Cruzes": ["Mogi"], "Itaquaquecetuba": ["Itaquá"],
+         "Florianópolis": ["Floripa"], "Governador Valadares": ["Valadares", "GV"], "Conselheiro Lafaiete": ["Lafaiete"], "Vitória da Conquista": ["Conquista"], "Bom Jesus da Lapa": ["Lapa"], "Paraty": ["Parati"],
+         "Presidente Prudente": ["Prudente"], "Porto Alegre": ["Poa"], "Aparecida de Goiânia": ["Aparecida"], "Águas de Lindóia": ["Lindoia"], "Aparecida": ["Aparecida do Norte"], "Santa Rita do Sapucaí": ["Santa Rita"],
+         "Brasília": ["BSB"], "Moji Mirim": ["Mogi Mirim"], "Mogi Guaçu": ["Moji Guaçu"], "São João del Rei": ["São João del-Rey"], "Santo Antônio de Jesus": ["SAJ"], "Ribeirão Preto": ["Ribeirão"], "Juazeiro do Norte": ["Juazeiro do Padre Cícero"]}
+
+
 def shown(name):
     """The first letter is always a capital on the screen, but for names that begin small on purpose, as iPhone."""
     return name if name[1:2].isupper() else name[:1].upper() + name[1:]
+
+
+def once(items):
+    """The same name twice is one answer, with the better place of the two."""
+    out = {}
+    for i in items:
+        first, *more = [n.strip().strip('"\u201c\u201d') for n in i["name"].split(";") if n.strip()]
+        i["name"], i["forms"] = first, i["forms"] + more
+        old = out.setdefault(key(i["name"]), i)
+        if old is not i:
+            old["forms"] += i["forms"]
+            old["score"] = max(old["score"], i["score"])
+    return list(out.values())
 
 
 def by_rule(q, items):
@@ -71,7 +94,7 @@ def best_ones(q, items, level_of):
     told = TELL.get(q.id, {})
     deep = [n for n in deep if told.get(items[n]["name"], ["ok"])[0] != "no"]
     deep.sort(key=lambda n: (-items[n].get("pride", 0), -items[n]["score"]))
-    most = min(36, max(6, round(0.16 * len(items))))
+    most = min(36, max(6, round(0.16 * sum(i["score"] > -8.9 for i in items))))
     good = [n for n in deep if items[n].get("pride", 0) >= 2][:most]
     if len(good) < most:
         good += [n for n in deep if 1.5 <= items[n].get("pride", 0) < 2][:most - len(good)]
@@ -122,6 +145,22 @@ PEOPLE = re.compile(r"personagem|garota|menina|vil[ãa]|her[óo][ií]|protagonis
 TITLED = set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
 
+SAME_VERB = [{"por", "botar", "colocar", "meter"}, {"ficar", "estar", "ta", "to", "tar", "andar"}, {"pegar", "agarrar"}, {"falar", "dizer"}, {"jogar", "atirar"}, {"nao ter", "sem"}]
+
+
+def said_otherwise(name):
+    """An idiom is said with the verb or without it, and with one verb in the place of another."""
+    first, _, rest = name.partition(" ")
+    if not rest:
+        return []
+    out = [f"{v} {rest}" for group in SAME_VERB if plain(first) in group for v in group if v != plain(first)]
+    if len(rest.split()) > 1 and plain(first) in {"ter", "estar", "ficar", "ser", "ta", "to", "fazer", "dar", "botar", "por", "colocar", "meter", "entrar", "sair", "andar", "viver"}:
+        out.append(rest)
+    if re.match(r"(com|na|no|de|em|sem|ao|a)$", plain(first)):
+        out += [f"{v} {name}" for v in ("estar", "ficar", "ser", "tar", "andar")]
+    return out
+
+
 def find(items, name):
     k = key(name)
     for i in items:
@@ -136,7 +175,10 @@ def find(items, name):
 def build(q):
     data = read("rank", q.id)
     items = [dict(i, forms=list(dict.fromkeys(i["forms"] + i.get("said", [])))) for i in data["items"]]
-    items = by_rule(q, items)
+    if q.city is not None:
+        for i in items:
+            i["forms"] += SHORT.get(i["name"], [])
+    items = by_rule(q, once(items))
     judge = read("judge", q.id) or {"bad": {}}
     commands = REVIEWS.get(q.id, [])
     if "out" in commands:
@@ -209,7 +251,9 @@ def build(q):
         else:
             notes.append(c)
     items.sort(key=lambda i: -i["score"])
-    level_of = steps(items)
+    # What only the review brought has its points written there: it does not move the borders of the others.
+    ranked = [i for i in items if i["score"] > -8.9]
+    level_of = steps(ranked) + [3] * (len(items) - len(ranked))
     # The far end only pays 100 for what somebody would be proud of; the rest of it pays 85.
     good = best_ones(q, items, level_of)
     for i, it in enumerate(items):
@@ -244,6 +288,9 @@ def build(q):
             notes.append(f"trap: {trap}")
     if it:
         it["points"] = 15
+    if q.id.startswith(("expressao", "giria", "regional")):
+        for i in items:
+            i["forms"] += said_otherwise(i["name"])
     if PEOPLE.search(q.text) and q.pack in ("anime", "jogos"):
         for i in items:
             parts = [w for w in i["name"].split() if w[:1].isupper()]
@@ -304,6 +351,12 @@ def build(q):
     top = [i["score"] for i in items[:3]]
     if reverse is None:
         reverse = len(top) > 2 and top[0] - top[1] > 0.05
+        # Who never saw the list has to begin by the same answer. By our second one, twice: the two are worth the same.
+        said = [next((n for n, a in enumerate(answers) if key(a[0]) == key(r["obvious"])), 99) for r in (read("blind", f"{q.id}.{n}") for n in (1, 4)) if r and "obvious" in r]
+        if any(n > 1 for n in said):
+            reverse = False
+        elif said and all(n == 1 for n in said):
+            reverse, tie = len(top) > 2, max(tie, 2)
     out = {"id": q.id, "theme": q.theme, "text": q.text, "what": q.what, "level": level or easy(q), "reverse": reverse, "tied": tie}
     if q.exact:
         out["exact"] = True
@@ -384,10 +437,10 @@ def brief(q):
     by = defaultdict(list)
     for a in out["answers"]:
         by[a[1]].append(a)
-    print(f"## {q.id}: {q.text} ({q.what}) {'REV' if out['reverse'] else 'norev'} n={len(items)}" + "".join(f" MISSING{p}" for p in POINTS if not by[p]))
-    for p, most in ((10, 14), (30, 14), (15, 1), (60, 9), (100, 30)):
+    print(f"## {q.id}: {q.text} {'REV' if out['reverse'] else 'norev'} n={len(items)}" + "".join(f" MISSING{p}" for p in POINTS if not by[p]))
+    for p, most in ((10, 9), (30, 9), (15, 1), (60, 3), (100, 15)):
         print(f" {p}:", ", ".join(a[0] + ("" if a[4] or p < 100 else "!") for a in by[p][:most]) + (f" +{len(by[p]) - most}" if len(by[p]) > most else ""))
-    lost = [n for n, c in (read("rank", q.id) or {}).get("lost", []) if c > 2][:8]
+    lost = [n for n, c in (read("rank", q.id) or {}).get("lost", []) if c > 2][:5]
     if lost:
         print(" lost:", ", ".join(lost))
     if notes:

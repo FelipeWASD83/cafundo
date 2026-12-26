@@ -502,7 +502,7 @@ impl World {
         self.scene.dim = match screen.as_str() {
             "menu" | "play" => 0.0,
             "result" => 0.25,
-            _ => 0.68,
+            _ => 0.74,
         };
         if let Some(yes) = kit.answer("leave") {
             if let Some((mode, inside_out)) = self.wanted.take().filter(|_| yes) {

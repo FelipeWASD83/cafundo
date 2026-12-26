@@ -1,0 +1,860 @@
+{
+ "exit": 0,
+ "photos": [
+  "digitando.png",
+  "digitando_fundo.png",
+  "digitando_cheio.png"
+ ],
+ "results": [
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "pause.icon0",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "pause.icon0",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "points.text1",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 61.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2890,
+    51,
+    38,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "points.text1",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2890,
+    51,
+    38,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "points.text2",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2857,
+    142,
+    103,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "points.text2",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2857,
+    142,
+    103,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "points.text4",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2958,
+    699,
+    131,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "points.text4",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2958,
+    699,
+    131,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "question.text6",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 60.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1547,
+    287,
+    672,
+    80
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "question.text6",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1547,
+    287,
+    672,
+    80
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "question.text7",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1464,
+    392,
+    836,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "question.text7",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1464,
+    392,
+    836,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "field.text9",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 57.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1018,
+    530,
+    525,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "field.text9",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1018,
+    530,
+    525,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "send.icon10",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 39.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    2693,
+    529,
+    64,
+    64
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando.png",
+   "scene": "bright",
+   "id": "send.icon10",
+   "check": "contraste",
+   "status": "ok",
+   "value": 4.19,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2693,
+    529,
+    64,
+    64
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "pause.icon6",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "pause.icon6",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "points.text7",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 61.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2842,
+    51,
+    133,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "points.text7",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2842,
+    51,
+    133,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "points.text8",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2857,
+    142,
+    103,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "points.text8",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2857,
+    142,
+    103,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "points.text10",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2958,
+    699,
+    131,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "points.text10",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2958,
+    699,
+    131,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "question.text12",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 57.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1019,
+    291,
+    1728,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "question.text12",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1019,
+    291,
+    1728,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "question.text13",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 26.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1408,
+    392,
+    948,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "question.text13",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1408,
+    392,
+    948,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "field.text15",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 57.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1018,
+    530,
+    525,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "field.text15",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1018,
+    530,
+    525,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "send.icon16",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 39.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    2693,
+    529,
+    64,
+    64
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_fundo.png",
+   "scene": "dark",
+   "id": "send.icon16",
+   "check": "contraste",
+   "status": "ok",
+   "value": 4.19,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2693,
+    529,
+    64,
+    64
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "pause.icon2",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "pause.icon2",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "points.text3",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 61.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2864,
+    51,
+    89,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "points.text3",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2864,
+    51,
+    89,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "points.text4",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2857,
+    142,
+    103,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "points.text4",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2857,
+    142,
+    103,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "points.text6",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2958,
+    699,
+    131,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "points.text6",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2958,
+    699,
+    131,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "question.text8",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 60.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1144,
+    287,
+    1479,
+    80
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "question.text8",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1144,
+    287,
+    1479,
+    80
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "question.text9",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 58.7,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1737,
+    391,
+    289,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "question.text9",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1737,
+    391,
+    289,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "question.text10",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 26.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1282,
+    492,
+    1201,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "question.text10",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1282,
+    492,
+    1201,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "field.text12",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 57.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1018,
+    630,
+    525,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "field.text12",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1018,
+    630,
+    525,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "send.icon13",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 39.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    2693,
+    629,
+    64,
+    64
+   ],
+   "optional": false
+  },
+  {
+   "photo": "digitando_cheio.png",
+   "scene": "busy",
+   "id": "send.icon13",
+   "check": "contraste",
+   "status": "ok",
+   "value": 4.19,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2693,
+    629,
+    64,
+    64
+   ],
+   "optional": false
+  }
+ ]
+}

@@ -22,6 +22,9 @@ fn make(moment: &str) -> Game {
         "pausa" | "pergunta" | "digitando" | "fim_do_tempo" | "recusada" | "quis_dizer" | "caindo" | "faixa_10" | "faixa_30" | "faixa_60" | "faixa_85" | "faixa_100" | "faixa_15" | "sem_resposta" => {
             w.play(&mut g.kit, Mode::Daily(today), false);
         }
+        // The same screen in the busiest layer and far below, where the scene is dark.
+        "digitando_cheio" => return demo::halfway(2),
+        "digitando_fundo" => return demo::halfway(6),
         "avesso" | "avesso_100" | "avesso_3" => w.play(&mut g.kit, Mode::Free, true),
         m if m.starts_with("pacote_") => {
             w.pack = m["pacote_".len()..].to_owned();
@@ -58,7 +61,7 @@ fn stage(host: &mut Host, moment: &str) {
         host.run(3.2);
     };
     match moment {
-        "digitando" | "avesso" => {
+        "digitando" | "digitando_fundo" | "digitando_cheio" | "avesso" => {
             long(host);
             host.run(6.0);
             let w = &mut host.game.world;

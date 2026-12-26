@@ -1,0 +1,1776 @@
+{
+ "exit": 0,
+ "photos": [
+  "achados.png"
+ ],
+ "results": [
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "title.text0",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 58.7,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    724,
+    58,
+    313,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "title.text0",
+   "check": "contraste",
+   "status": "ok",
+   "value": 13.52,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    724,
+    58,
+    313,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "finds.0.text1",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 39.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    751,
+    187,
+    192,
+    39
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "finds.0.text1",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    751,
+    187,
+    192,
+    39
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "finds.1.text3",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 34.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1016,
+    192,
+    236,
+    34
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "finds.1.text3",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1016,
+    192,
+    236,
+    34
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text5",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 61.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    724,
+    301,
+    38,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text5",
+   "check": "contraste",
+   "status": "ok",
+   "value": 13.52,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    724,
+    301,
+    38,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text6",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    721,
+    385,
+    168,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text6",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.04,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    721,
+    385,
+    168,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text7",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 61.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1324,
+    301,
+    40,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text7",
+   "check": "contraste",
+   "status": "ok",
+   "value": 13.52,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1324,
+    301,
+    40,
+    61
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text8",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1321,
+    385,
+    270,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "streak.text8",
+   "check": "contraste",
+   "status": "ok",
+   "value": 8.4,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1321,
+    385,
+    270,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text9",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    474,
+    86,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text9",
+   "check": "contraste",
+   "status": "ok",
+   "value": 5.25,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    474,
+    86,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text10",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1835,
+    474,
+    140,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text10",
+   "check": "contraste",
+   "status": "ok",
+   "value": 8.4,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1835,
+    474,
+    140,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text11",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2188,
+    474,
+    135,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text11",
+   "check": "contraste",
+   "status": "ok",
+   "value": 8.4,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2188,
+    474,
+    135,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text12",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2537,
+    471,
+    95,
+    28
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "heads.text12",
+   "check": "contraste",
+   "status": "ok",
+   "value": 8.4,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2537,
+    471,
+    95,
+    28
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text13",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 28.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    552,
+    91,
+    28
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text13",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.8,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    552,
+    91,
+    28
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text14",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1937,
+    555,
+    38,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text14",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.8,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1937,
+    555,
+    38,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text15",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2268,
+    555,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text15",
+   "check": "contraste",
+   "status": "ok",
+   "value": 7.26,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2268,
+    555,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text16",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2577,
+    555,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book0.text16",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.8,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2577,
+    555,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text18",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    643,
+    221,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text18",
+   "check": "contraste",
+   "status": "ok",
+   "value": 6.01,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    643,
+    221,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text19",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1958,
+    643,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text19",
+   "check": "contraste",
+   "status": "ok",
+   "value": 6.01,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1958,
+    643,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text20",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2306,
+    643,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text20",
+   "check": "contraste",
+   "status": "ok",
+   "value": 6.01,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2306,
+    643,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text21",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2616,
+    643,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book1.text21",
+   "check": "contraste",
+   "status": "ok",
+   "value": 6.01,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2616,
+    643,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text23",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    731,
+    80,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text23",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    731,
+    80,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text24",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    731,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text24",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    731,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text25",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2268,
+    731,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text25",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2268,
+    731,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text26",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2577,
+    731,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book2.text26",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2577,
+    731,
+    54,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text28",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    816,
+    306,
+    31
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text28",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    816,
+    306,
+    31
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text29",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    819,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text29",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    819,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text30",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2265,
+    819,
+    58,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text30",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2265,
+    819,
+    58,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text31",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2574,
+    819,
+    58,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book3.text31",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2574,
+    819,
+    58,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text33",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    907,
+    119,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text33",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    907,
+    119,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text34",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    907,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text34",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    907,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text35",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2276,
+    907,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text35",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2276,
+    907,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text36",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2586,
+    907,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book4.text36",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2586,
+    907,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text38",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 23.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    992,
+    346,
+    31
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text38",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    992,
+    346,
+    31
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text39",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    995,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text39",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    995,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text40",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2306,
+    995,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text40",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2306,
+    995,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text41",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2616,
+    995,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book5.text41",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2616,
+    995,
+    16,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text43",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    1083,
+    95,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text43",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    1083,
+    95,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text44",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    1083,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text44",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    1083,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text45",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2295,
+    1083,
+    28,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text45",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2295,
+    1083,
+    28,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text46",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2604,
+    1083,
+    28,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book6.text46",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2604,
+    1083,
+    28,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text48",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    1168,
+    321,
+    31
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text48",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    1168,
+    321,
+    31
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text49",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    1171,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text49",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    1171,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text50",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2276,
+    1171,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text50",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2276,
+    1171,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text51",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2586,
+    1171,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book7.text51",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2586,
+    1171,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text53",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.8,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    1259,
+    96,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text53",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    1259,
+    96,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text54",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    1259,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text54",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    1259,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text55",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2286,
+    1259,
+    36,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text55",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2286,
+    1259,
+    36,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text56",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2596,
+    1259,
+    36,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book8.text56",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2596,
+    1259,
+    36,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text58",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    771,
+    1344,
+    323,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text58",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    771,
+    1344,
+    323,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text59",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1965,
+    1347,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text59",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1965,
+    1347,
+    9,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text60",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2276,
+    1347,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text60",
+   "check": "contraste",
+   "status": "ok",
+   "value": 10.78,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2276,
+    1347,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text61",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2586,
+    1347,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "book9.text61",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2586,
+    1347,
+    46,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "back.text63",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 32.7,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2520,
+    65,
+    134,
+    34
+   ],
+   "optional": false
+  },
+  {
+   "photo": "achados.png",
+   "scene": "",
+   "id": "back.text63",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2520,
+    65,
+    134,
+    34
+   ],
+   "optional": false
+  }
+ ]
+}

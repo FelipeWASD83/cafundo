@@ -527,7 +527,7 @@ fn reveal(p: &mut Page, w: &mut World, r: &Room) {
     let top = r.all.top() + if r.big_letters { if inside_out { 130.0 } else { 90.0 } } else if inside_out { 236.0 } else { 176.0 };
     p.draw("reveal", false, |pen| {
         let q = pen.painter;
-        let k = if r.big_letters { 2.0 } else { 4.0 };
+        let k = if r.big_letters { 1.5 } else { 4.0 };
         let side = if r.big_letters { 180.0 } else { 440.0 };
         let text_wide = wide - side - 40.0;
         let name = round.given.as_ref().map_or(String::new(), |g| g.name.clone());
@@ -535,8 +535,10 @@ fn reveal(p: &mut Page, w: &mut World, r: &Room) {
         let high = |t: &str, f: &FontId| if t.is_empty() { 0.0 } else { q.layout(t.to_owned(), f.clone(), PAPER, text_wide).size().y + 8.0 };
         let named = fitted(pen, &name, text_wide, 1, !r.big_letters);
         let points_high = if r.big_letters { 50.0 } else { 110.0 };
-        let tall = high(&title, &huge) + points_high + high(&name, &named) + high(&line, &small) + high(&what, &small) + if r.big_letters { 30.0 } else { 56.0 };
-        let tall = tall.max(if r.big_letters { 180.0 } else { 430.0 });
+        let fixed = high(&title, &huge) + points_high + high(&name, &named) + high(&what, &small) + if r.big_letters { 30.0 } else { 56.0 };
+        // When everything does not fit above the button, the joke is what goes.
+        let line = if fixed + high(&line, &small) > r.all.bottom() - button - 30.0 - top { String::new() } else { line.clone() };
+        let tall = (fixed + high(&line, &small)).max(if r.big_letters { 180.0 } else { 430.0 });
         let plate = Rect::from_min_size(pos2(r.column.left(), top), vec2(wide, tall));
         skin::slab(pen, plate, c.fill, INK, c.lit);
         let color = step.map_or(skin::CORAL_LIT, |n| TIER_COLORS[n]);

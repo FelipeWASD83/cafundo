@@ -57,9 +57,9 @@ fn some_rares() -> Game {
 }
 
 fn walk(hand: Hand) -> Report {
+    let makes: [fn() -> Game; 8] = [some_rares, demo::fresh, || playing(false), asking, || answered(false), result, paused, || demo::result(Mode::Daily(demo::today()), false)];
     let mut all = Report::default();
-    for make in [&some_rares as &dyn Fn() -> Game, &demo::fresh, &|| playing(false), &asking, &|| answered(false), &result, &paused, &|| demo::result(Mode::Daily(demo::today()), false)] {
-        let mut one = crawl_with(make, WIDE, hand);
+    for mut one in std::thread::scope(|s| makes.map(|make| s.spawn(move || crawl_with(&make, WIDE, hand))).map(|t| t.join().unwrap())) {
         all.problems.append(&mut one.problems);
         all.places.append(&mut one.places);
         all.used += one.used;
