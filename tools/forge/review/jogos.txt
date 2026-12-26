@@ -8,3 +8,28 @@ jog-chefe: 100=Omega Flowey,Jack Baker,Illidan,William Birkin,Wheatley,Psycho Ma
 jog-puzzle: 100=Vib-Ribbon,Gitaroo Man
 jog-esporte: 10=FIFA,PES,NBA 2K,Rocket League,Wii Sports;; 30=Tony Hawk;; trap=Punch-Out!!
 jog-estrategia: trap=Theme Hospital
+jog-ps2: add=Pro Evolution Soccer|10|PES|
+jog-ps3: add=Just Dance 3|60|Just Dance|
+jog-ps4: drop=Minecraft;; nope=Minecraft>saiu em 2011
+jog-inimigo: drop=Freddy Krueger;; add=Freddy Fazbear|30|Freddy,Urso Freddy|
+jog-console: drop=PC;; nope=PC>é computador;; name=Nintendo Entertainment System>Nintendinho
+jog-criador: add=Zangado|30||;; add=Cerol|30||;; add=BRKsEDU|60|BRKs Edu,Edu|
+jog-ps2: add=Bomba Patch|30|Bombapatch|jogo de futebol modificado por brasileiros, sucesso das bancas
+jog-portatil: form=Phoenix Wright: Ace Attorney>Phoenix Wright,Ace Attorney
+jog-navegador: add=Dino do Chrome|30|Jogo do dinossauro,Dinossauro do Google,Dinossauro do Chrome,T-Rex Runner,Dino|
+jog-tiro: add=Metal Slug|30||;; add=Contra|30||
+jog-luta: add=UFC 4|60||
+jog-esporte: form=Mario Strikers>Super Mario Strikers
+jog-rpg: form=Clair Obscur: Expedition 33>Clair Obscur,Expedition 33
+jog-estrategia: form=XCOM: Enemy Unknown>XCOM
+jog-brasil: add=Hazel Sky|85||
+jog-inimigo: form=Locust Drone>Locust
+jog-parceiro: add=Carpeado|85|Roach|;; add=Boomer|85||;; add=Carbuncle|85||
+jog-arma: add=Picareta|30||;; add=Casco azul|30|Blue Shell,Casco espinhoso|
+jog-item: add=Mapa|30||;; add=Tetranca|85||
+jog-fase: add=Templo da Água|60|Water Temple|
+jog-veiculo: add=Carpeado|85|Roach|;; add=Metal Slug|60||;; add=Landstalker|60||;; add=Falcon Flyer|85||
+jog-criador: add=Baiano|30||
+jog-filme: form=Cyberpunk 2077>Cyberpunk
+jog-estrategia: drop=Project Rene
+jog-mundo: drop=Stranger Than Heaven

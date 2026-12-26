@@ -18,3 +18,20 @@ ani-mestre: drop=Mestre Splinter;; nope=Mestre Splinter>é das Tartarugas Ninja,
 ani-vilao: drop=Coringa,Shredder;; nope=Coringa>é dos quadrinhos do Batman;; nope=Thanos>é da Marvel
 ani-tokusatsu: nope=Power Rangers>é a versão americana dos Super Sentai
 ani-magica: drop=K-On!
+ani-lugar: form=Sunagakure>Suna,Vila da Areia
+ani-anime: add=Great Teacher Onizuka|60|GTO|;; add=Bakuman|60||
+ani-filme: add=Promare|85||
+ani-robo: add=Cyberpunk: Mercenários|60|Cyberpunk Mercenários,Cyberpunk Edgerunners|
+ani-magica: add=Super Doll Licca|85|Licca-chan|
+ani-isekai: form=Magi: Labirinto da Magia>Magi
+ani-comedia: form=Daily Lives of High School Boys>Danshi Koukousei;; add=Beelzebub|60||
+ani-digimon: add=Omegamon|30|Omnimon|
+ani-protagonista: add=Emma|60||
+ani-espada: form=Zabuza Momochi>Zabuza
+ani-loiro: add=Power|60||
+ani-jutsu: form=Clã Ōtsutsuki>Otsutsuki
+ani-transform: add=Manto da Kyuubi|60|Manto da Raposa,Modo Kyuubi,Manto da Nove Caudas|;; add=Fusão|30||;; add=Modo Seis Caminhos|60|Modo Sábio dos Seis Caminhos,Modo Senin dos Seis Caminhos|
+ani-akuma: add=Kagune|60||;; add=Cosmo|30||
+ani-grupo: add=Seis Caminhos de Pain|60|Seis Caminhos da Dor|;; add=Tokyo Manji|60|Toman,Gangue Tokyo Manji|
+ani-dublador: add=Melissa Garcia|60||
+ani-abertura: add=Ricardo Cruz|60||

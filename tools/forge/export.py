@@ -123,7 +123,7 @@ def steps(items):
     share = [10 ** i["score"] for i in items]
     total = sum(share[:60]) or 1
     out, run = [], 0.0
-    n = len(items)
+    n = min(len(items), 400)
     # Every step keeps a decent number of answers, whatever the shape of the list.
     least = [max(3, n // 25), max(5, n // 14), max(7, n // 8), max(7, n // 7)]
     marks = [0.38, 0.66, 0.86]
@@ -143,10 +143,11 @@ def steps(items):
 
 POINTS = [10, 30, 60, 85, 100]
 # Turns of blind.py made by different models, each one telling the most obvious answer.
-FIRST = (1, 4, 7, 8)
+FIRST = (1, 4, 7, 8, "A", "B", "C")
 # Characters are called by the first name or by the last one; not by what is only a title or a colour.
 PEOPLE = re.compile(r"personagem|garota|menina|vil[ãa]|her[óo][ií]|protagonista|ninja|pirata|chefe|lutador|mulher|menino|mestre|cavaleiro|sensei|professor", re.I)
-TITLED = set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
+BALL = re.compile(r"jogador|t[ée]cnico|goleiro|zagueiro|lateral|atacante|meia|volante|brasileiro que jogou|estrangeiro que|Bola de Ouro|ídolo|juiz|convocado|craque|jogadora|Copa pelo", re.I)
+TITLED = set("river plate santos junior filho neto silva souza ".split()) | set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
 
 SAME_VERB = [{"por", "botar", "colocar", "meter"}, {"ficar", "estar", "ta", "to", "tar", "andar"}, {"pegar", "agarrar"}, {"falar", "dizer"}, {"jogar", "atirar"}, {"nao ter", "sem"}]
@@ -202,7 +203,7 @@ def build(q):
     for c in commands:
         name, _, arg = c.partition("=")
         if name == "drop":
-            for a in arg.split(","):
+            for a in [arg] if find(items, arg) else arg.split(","):
                 it = find(items, a)
                 if it:
                     items.remove(it)
@@ -311,7 +312,7 @@ def build(q):
     if q.id.startswith(("expressao", "giria", "regional")):
         for i in items:
             i["forms"] += said_otherwise(i["name"])
-    if PEOPLE.search(q.text) and q.pack in ("anime", "jogos"):
+    if PEOPLE.search(q.text) and q.pack in ("anime", "jogos") or q.pack == "futebol" and BALL.search(q.text):
         for i in items:
             parts = [w for w in i["name"].split() if w[:1].isupper()]
             if 2 <= len(parts) <= 3:
@@ -386,6 +387,11 @@ def build(q):
             reverse = False
         elif said and all(n == 1 for n in said):
             reverse, tie = len(top) > 2, max(tie, 2)
+        # In a pack, when whoever likes the subject always begins by the same one, there is nothing to guess.
+        fast = [f for f in (read("crowd", q.id) or {"fast": []})["fast"] if f]
+        if q.pack != "gerais" and items:
+            names = {key(n) for i in items[:tie] for n in [i["name"], *i["forms"]]}
+            reverse = reverse and sum(key(f[0]) in names for f in fast) < 0.95 * len(fast)
     out = {"id": q.id, "theme": q.theme, "text": q.text, "what": q.what, "level": level or easy(q), "reverse": reverse, "tied": tie}
     if q.exact:
         out["exact"] = True

@@ -490,9 +490,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2577,
+    2582,
     555,
-    54,
+    50,
     25
    ],
    "optional": false
@@ -507,9 +507,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2577,
+    2582,
     555,
-    54,
+    50,
     25
    ],
    "optional": false
@@ -864,9 +864,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2265,
+    2275,
     819,
-    58,
+    48,
     25
    ],
    "optional": false
@@ -881,9 +881,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2265,
+    2275,
     819,
-    58,
+    48,
     25
    ],
    "optional": false
@@ -898,9 +898,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2574,
+    2584,
     819,
-    58,
+    48,
     25
    ],
    "optional": false
@@ -915,9 +915,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2574,
+    2584,
     819,
-    58,
+    48,
     25
    ],
    "optional": false
@@ -1000,9 +1000,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2276,
+    2268,
     907,
-    46,
+    54,
     25
    ],
    "optional": false
@@ -1017,9 +1017,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2276,
+    2268,
     907,
-    46,
+    54,
     25
    ],
    "optional": false
@@ -1034,9 +1034,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2586,
+    2577,
     907,
-    46,
+    54,
     25
    ],
    "optional": false
@@ -1051,9 +1051,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2586,
+    2577,
     907,
-    46,
+    54,
     25
    ],
    "optional": false
@@ -1136,9 +1136,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2306,
+    2266,
     995,
-    16,
+    56,
     25
    ],
    "optional": false
@@ -1153,9 +1153,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2306,
+    2266,
     995,
-    16,
+    56,
     25
    ],
    "optional": false
@@ -1170,9 +1170,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2616,
+    2576,
     995,
-    16,
+    56,
     25
    ],
    "optional": false
@@ -1187,9 +1187,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2616,
+    2576,
     995,
-    16,
+    56,
     25
    ],
    "optional": false
@@ -1272,9 +1272,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2295,
+    2268,
     1083,
-    28,
+    54,
     25
    ],
    "optional": false
@@ -1289,9 +1289,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2295,
+    2268,
     1083,
-    28,
+    54,
     25
    ],
    "optional": false
@@ -1306,9 +1306,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2604,
+    2577,
     1083,
-    28,
+    54,
     25
    ],
    "optional": false
@@ -1323,9 +1323,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2604,
+    2577,
     1083,
-    28,
+    54,
     25
    ],
    "optional": false
@@ -1408,9 +1408,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2276,
+    2275,
     1171,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1425,9 +1425,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2276,
+    2275,
     1171,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1442,9 +1442,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2586,
+    2584,
     1171,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1459,9 +1459,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2586,
+    2584,
     1171,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1544,9 +1544,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2286,
+    2268,
     1259,
-    36,
+    54,
     25
    ],
    "optional": false
@@ -1561,9 +1561,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2286,
+    2268,
     1259,
-    36,
+    54,
     25
    ],
    "optional": false
@@ -1578,9 +1578,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2596,
+    2577,
     1259,
-    36,
+    54,
     25
    ],
    "optional": false
@@ -1595,9 +1595,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2596,
+    2577,
     1259,
-    36,
+    54,
     25
    ],
    "optional": false
@@ -1680,9 +1680,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2276,
+    2275,
     1347,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1697,9 +1697,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2276,
+    2275,
     1347,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1714,9 +1714,9 @@
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2586,
+    2584,
     1347,
-    46,
+    48,
     25
    ],
    "optional": false
@@ -1731,9 +1731,9 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2586,
+    2584,
     1347,
-    46,
+    48,
     25
    ],
    "optional": false

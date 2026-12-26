@@ -105,20 +105,45 @@ fut-1970: nope=Pepe>foi campeão em 1958
 fut-1970: drop=Lucas Moura,Thiago Neves,Amoroso,Antônio Carlos Zago,Alex;; form=Danilo Luiz da Silva>Danilo;; form=Philippe Coutinho>Coutinho;; form=Mário Peres>Marinho Peres;; name=Mário Peres>Marinho Peres;; form=Cássio Ramos>Cássio;; name=Cássio Ramos>Cássio
 fut-2002: drop=Quarentinha;; form=Marcos>São Marcos;; add=Branco|60||lateral de 1994, do gol de falta contra a Holanda;; add=Jair Marinho|85||lateral reserva de 1962;; nope=Zico>jogou três Copas e não ganhou nenhuma;; nope=Neymar>ainda não ganhou uma Copa;; nope=Sócrates>jogou duas Copas e não ganhou nenhuma
 fut-apelido-jog: drop=João do Pulo,Magic Paula,Mão Santa
-fut-apelido-clube: drop=Flamengo,Corinthians,Palmeiras,Atlético Mineiro,São Paulo;; 100=Íbis;; 100=Burro da Central,Gigante do Agreste,Pantera Negra,Tubarão,Dragão
 fut-arbitro: drop=Árbitro,Bandeirinha
 fut-drible: drop=Kiricocho
 fut-estadio-br: name=Estádio Estadual Jornalista Edgar Proença>Mangueirão;; name=Estádio Adelmar da Costa Carvalho>Ilha do Retiro;; name=Estádio do Governo do Estado de Goiás>Serra Dourada;; name=Estádio Nacional Mané Garrincha>Mané Garrincha;; name=Estádio Castelão (Fortaleza)>Castelão;; nope=Maracanã>fica no Rio, no Sudeste
 fut-estadio-sp: name=Estádio Nilton Santos>Engenhão;; name=Estádio Independência>Independência;; name=Estádio Municipal Major José Levy Sobrinho>Limeirão;; name=Estádio Municipal Walter Ribeiro>Walter Ribeiro;; 100=Moça Bonita,Anacleto Campanella,Brinco de Ouro da Princesa,Barão de Serra Negra
 fut-estadio-mundo: nope=Maracanã>fica no Rio de Janeiro
 fut-clube-no: name=Clube do Remo>Remo
-fut-clube-sul: 100=Metropol,Britânia,Esporte Clube São Luiz,Ypiranga,Aimoré,Marcílio Dias,Hercílio Luz
 fut-selecao-eu: 100=Liechtenstein,Kosovo,Taiti,Ilhas Faroé,San Marino,Curaçao,Andorra
 fut-giria: 100=Gol olímpico,Gol de barriga,Folha seca,Chuveirinho,Onde a coruja dorme,Matar a jogada,Zona do agrião
 fut-gringo-br: 100=Romerito,Pedro Rocha,Dario Pereyra,Sorín,Loco Abreu,Gamarra,Figueroa,Mazurkiewicz
 fut-clube-ne: name=Sport Club do Recife>Sport;; name=Moto Club>Moto Club;; name=Centro Sportivo Alagoano>CSA
-fut-clube-sul: name=Grêmio Esportivo Brasil>Brasil de Pelotas;; name=Sociedade Esportiva e Recreativa Caxias>Caxias
 fut-clube-arg: name=Liga Deportiva Universitaria>LDU
 fut-clube-ale: name=Hamburger Sport-Verein>Hamburgo
 fut-clube-no: name=Atlético Clube Goianiense>Atlético Goianiense
 fut-estadio-br: name=Estádio José do Rego Maciel>Arruda;; name=Estádio Manoel Barradas>Barradão
+fut-copa-elenco: out
+fut-apelido-clube: name=Alviverde>Verdão;; drop=Flamengo,Corinthians,Palmeiras,Atlético Mineiro,São Paulo,Santos,Cruzeiro,Vitória,Grêmio,Internacional,Coritiba,Vasco da Gama,Fluminense,Náutico,Portuguesa,Guarani,Figueirense,Fortaleza,Cuiabá,CSA,Remo,Sport,CRB,Santa Cruz,Goiás,Criciúma,Ferroviário,Vila Nova,Paysandu,Íbis,JEC;; noform=Vozão>Ceará;; noform=Tricolor de Aço>Bahia;; add=Timão|10||O Corinthians;; add=Verdão|10||O Palmeiras;; add=Timbu|30||O Náutico;; add=Flu|30||O Fluminense;; add=Inter|30||O Internacional, de Porto Alegre;; add=Imortal|30||O Grêmio;; 30=Tricolor,Fogão,Rubro-Negro,Glorioso;; 60=Cruzmaltino,Lusa,Chape,Celeste,Alvinegro,Periquito,Mais Querido,Mecão;; 100=Burro da Central,Gigante do Agreste,Pantera Negra,Tubarão,Dragão,Leão do Seridó;; add=Gigante da Colina|60||O Vasco;; add=Massa Bruta|60||O Bragantino;; add=Time de Guerreiros|60||O Fluminense;; add=Galo Doido|60||O Atlético Mineiro;; add=Cabuloso|60||O Cruzeiro;; add=Alvinegro Praiano|60||O Santos;; add=Pó-de-Arroz|60||O Fluminense;; add=Rolo Compressor|85||O Inter dos anos 1940;; add=Coringão|30||O Corinthians;; add=Vovô|60||O Ceará;; add=Todo Poderoso Timão|60|Todo Poderoso|O Corinthians;; add=Tricolor Paulista|60||O São Paulo;; add=Soberano|60||O São Paulo;; add=Leão da Ilha|60||O Sport;; add=Coral|85|Cobra Coral|O Santa Cruz;; add=Campeão do Povo|85||O Inter;; add=Clube do Povo|85||O Inter;; add=Azulina|85|Leão Azul|O Remo;; add=Briosa|85||A Portuguesa Santista
+fut-clube-sul: name=Grêmio Esportivo Brasil>Brasil de Pelotas;; name=Sociedade Esportiva e Recreativa Caxias>Caxias;; name=Caxias Futebol Clube>Caxias de Joinville
+fut-estadio-br: name=Estádio Presidente Vargas (Fortaleza)>Presidente Vargas;; form=Presidente Vargas>PV,Estádio Presidente Vargas
+fut-goleiro: add=Helton|60||
+fut-feminina: add=Priscila|60||
+fut-argentino: form=Nicolás De La Cruz>De La Cruz
+fut-gringo-br: add=Vegetti|60|Pablo Vegetti|
+fut-br-europa: add=Jonas|60||
+fut-apelido-jog: add=Branco|60||;; add=Bigode|60||
+fut-dim: add=Vaguinho|85||
+fut-clube-sul: form=Operário Ferroviário>Operário
+fut-clube-no: form=Operário Futebol Clube>Operário;; form=Rio Branco Football Club>Rio Branco,Rio Branco do Acre
+fut-serie-a: form=Grêmio Barueri>Barueri
+fut-campeao-br: form=Operário Ferroviário>Operário
+fut-mascote: add=Toro Loko|60|Touro Louco|
+fut-torcida: add=Leões da TUF|60|Torcida Uniformizada do Fortaleza,TUF|
+fut-estadio-sp: add=Teixeirão|60|Benedito Teixeira|
+fut-campeonato: form=Copa Mercosul>Mercosul
+fut-classico: add=Superclássico das Américas|60|Brasil e Argentina,Brasil x Argentina|
+fut-posicao: form=Terceiro homem>Terceiro homem de meio-campo
+fut-giria: add=Cartola|60||;; add=Banheira|10||
+fut-drible: add=Tabelinha|30||;; add=De bico|30|Bico,Bicuda,De bicuda|
+fut-narrador: form=Mauro Cezar Pereira>Mauro Cezar
+fut-idolo-sp: add=Calleri|60|Jonathan Calleri|
+fut-real-barca: form=Jude Bellingham>Bellingham;; form=Thomas Gravesen>Gravesen
+fut-escandalo: add=Dodô|60||;; add=Kleber Gladiador|30|Kleber|;; add=Souza|60|Souza Caveirão|;; add=Kerlon Foquinha|60|Kerlon,Foquinha|
+fut-marca: add=Rafamania|85||

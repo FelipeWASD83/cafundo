@@ -74,6 +74,8 @@ def judged(q, refused, listed, second_judge=SONNET):
     """A cheap judge looks at all of them. It is too strict, so what it calls wrong goes to a better one."""
     if not refused:
         return []
+    if len(refused) > 60:       # a judge that gets too many lines loses the thread
+        return [r for at in range(0, len(refused), 60) for r in judged(q, refused[at:at + 60], listed, second_judge)]
     first, wrong = opinion(LUNA, q, [a for a, _ in refused], listed)
     second, _ = opinion(second_judge, q, wrong, listed) if wrong else ([], [])
     return first + second

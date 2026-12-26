@@ -65,17 +65,25 @@ def main():
     elif sys.argv[1] == "settle":
         path = export.REVIEW / "cego.txt"
         lines, kept, cut, raised = path.read_text(encoding="utf-8").splitlines(), [], 0, 0
-        late, deep = set(), set()
+        late, deep, rare = set(), set(), set()
         for q in QUESTIONS:
+            told = set()
+            for t in "12478":
+                f = FOLDER / f"{q.id}.{t}.json"
+                if f.exists():
+                    told |= {plain(a) for a in json.loads(f.read_text(encoding="utf-8"))["given"]}
             for t in "369":
                 f = FOLDER / f"{q.id}.{t}.json"
                 if f.exists():
                     data = json.loads(f.read_text(encoding="utf-8"))
                     order = {a: n for n, a in enumerate(data["given"])}
-                    for form, kind, _, _ in data["right"] or []:
+                    for form, kind, points, _ in data["right"] or []:
                         if kind == "new":
                             deep.add((q.id, form))
-                            if order.get(form, 0) >= LONGEST:
+                            # Nobody else ever thought of it, and the judge did not find it easy either.
+                            if points == "60" and plain(form) not in told:
+                                rare.add((q.id, form))
+                            if q.pack == "gerais" and order.get(form, 0) >= LONGEST:
                                 late.add((q.id, form))
         for line in lines:
             m = re.match(r"(\S+): add=([^|]+)\|(\d+)\|\|(.*)$", line)
@@ -85,6 +93,8 @@ def main():
             if m and (m[1], m[2]) in deep and m[3] in ("10", "30"):
                 raised += 1
                 line = f"{m[1]}: add={m[2]}|60||{m[4]}"
+            elif m and (m[1], m[2]) in rare and m[3] == "60":
+                line = f"{m[1]}: add={m[2]}|85||{m[4]}"
             kept.append(line)
         path.write_text("\n".join(kept) + "\n", encoding="utf-8", newline="\n")
         print(cut, "cut,", raised, "to 60")
