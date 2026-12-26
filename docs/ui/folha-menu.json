@@ -313,14 +313,48 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "reverse.text17",
+   "id": "endless.text17",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 32.7,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    489,
+    963,
+    152,
+    34
+   ],
+   "optional": false
+  },
+  {
+   "photo": "menu.png",
+   "scene": "",
+   "id": "endless.text17",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.74,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    489,
+    963,
+    152,
+    34
+   ],
+   "optional": false
+  },
+  {
+   "photo": "menu.png",
+   "scene": "",
+   "id": "reverse.text20",
    "check": "tamanho",
    "status": "ok",
    "value": 39.1,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    489,
+    2636,
     958,
     274,
     39
@@ -330,14 +364,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "reverse.text17",
+   "id": "reverse.text20",
    "check": "contraste",
    "status": "ok",
    "value": 14.74,
    "limit": ">= 3.0:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    489,
+    2636,
     958,
     274,
     39
@@ -347,15 +381,15 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "finds.text20",
+   "id": "finds.text23",
    "check": "tamanho",
    "status": "ok",
    "value": 32.7,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2636,
-    963,
+    2857,
+    1259,
     183,
     34
    ],
@@ -364,15 +398,15 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "finds.text20",
+   "id": "finds.text23",
    "check": "contraste",
    "status": "ok",
    "value": 14.74,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2636,
-    963,
+    2857,
+    1259,
     183,
     34
    ],
@@ -381,7 +415,7 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.futebol.text23",
+   "id": "pack.futebol.text26",
    "check": "tamanho",
    "status": "ok",
    "value": 32.7,
@@ -398,7 +432,7 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.futebol.text23",
+   "id": "pack.futebol.text26",
    "check": "contraste",
    "status": "ok",
    "value": 14.74,
@@ -415,7 +449,7 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.futebol.text24",
+   "id": "pack.futebol.text27",
    "check": "tamanho",
    "status": "ok",
    "value": 24.1,
@@ -432,7 +466,7 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.futebol.text24",
+   "id": "pack.futebol.text27",
    "check": "contraste",
    "status": "ok",
    "value": 10.92,
@@ -449,14 +483,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.anime.text27",
+   "id": "pack.anime.text30",
    "check": "tamanho",
    "status": "ok",
    "value": 34.1,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1229,
+    1081,
     1231,
     125,
     34
@@ -466,14 +500,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.anime.text27",
+   "id": "pack.anime.text30",
    "check": "contraste",
    "status": "ok",
    "value": 14.74,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1229,
+    1081,
     1231,
     125,
     34
@@ -483,14 +517,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.anime.text28",
+   "id": "pack.anime.text31",
    "check": "tamanho",
    "status": "ok",
    "value": 24.1,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1228,
+    1080,
     1296,
     126,
     25
@@ -500,14 +534,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.anime.text28",
+   "id": "pack.anime.text31",
    "check": "contraste",
    "status": "ok",
    "value": 10.92,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1228,
+    1080,
     1296,
     126,
     25
@@ -517,14 +551,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.jogos.text31",
+   "id": "pack.jogos.text34",
    "check": "tamanho",
    "status": "ok",
    "value": 33.3,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1969,
+    1673,
     1231,
     127,
     43
@@ -534,14 +568,14 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.jogos.text31",
+   "id": "pack.jogos.text34",
    "check": "contraste",
    "status": "ok",
    "value": 14.74,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1969,
+    1673,
     1231,
     127,
     43
@@ -551,16 +585,16 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.jogos.text32",
+   "id": "pack.jogos.text35",
    "check": "tamanho",
    "status": "ok",
    "value": 24.1,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1968,
+    1672,
     1296,
-    126,
+    124,
     25
    ],
    "optional": false
@@ -568,16 +602,16 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.jogos.text32",
+   "id": "pack.jogos.text35",
    "check": "contraste",
    "status": "ok",
    "value": 10.92,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1968,
+    1672,
     1296,
-    126,
+    124,
     25
    ],
    "optional": false
@@ -585,68 +619,34 @@
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.biblia.text35",
+   "id": "packs.text38",
    "check": "tamanho",
    "status": "ok",
-   "value": 37.6,
+   "value": 24.8,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2709,
-    1226,
-    110,
-    39
+    2264,
+    1263,
+    221,
+    32
    ],
    "optional": false
   },
   {
    "photo": "menu.png",
    "scene": "",
-   "id": "pack.biblia.text35",
+   "id": "packs.text38",
    "check": "contraste",
    "status": "ok",
    "value": 14.74,
-   "limit": ">= 3.0:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    2709,
-    1226,
-    110,
-    39
-   ],
-   "optional": false
-  },
-  {
-   "photo": "menu.png",
-   "scene": "",
-   "id": "pack.biblia.text36",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 24.1,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    2708,
-    1296,
-    128,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "menu.png",
-   "scene": "",
-   "id": "pack.biblia.text36",
-   "check": "contraste",
-   "status": "ok",
-   "value": 10.92,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2708,
-    1296,
-    128,
-    25
+    2264,
+    1263,
+    221,
+    32
    ],
    "optional": false
   },

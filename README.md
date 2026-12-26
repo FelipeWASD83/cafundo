@@ -28,6 +28,8 @@ Resposta recusada não encerra a rodada: dá para tentar outra enquanto houver p
 - **Pacotes:** futebol, anime, jogos, Bíblia, filmes e séries, música, desenhos, e história e mitos, cada um com recorde e progresso próprios.
 - **Ao contrário:** ganha quem der a resposta mais óbvia. O mundo vira do avesso e a placa muda de cor, para não haver engano.
 
+![O Infinito, na segunda volta do chão, com um lampião apagado](docs/fotos/infinito.png)
+
 Os Achados guardam a sequência, os recordes, as médias e as respostas mais raras. Recusou uma resposta certa? No fim da partida dá para contestar, escolher a faixa, e ela passa a valer dali em diante.
 
 ## Teclas

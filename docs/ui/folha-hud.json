@@ -1,15 +1,49 @@
 {
  "exit": 0,
  "photos": [
-  "digitando.png",
-  "digitando_fundo.png",
-  "digitando_cheio.png"
+  "infinito_1.png",
+  "infinito_apagou.png",
+  "infinito_3.png"
  ],
  "results": [
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "pause.icon0",
+   "id": "lamps.text3",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.8,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1894,
+    51,
+    179,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_1.png",
+   "scene": "bright",
+   "id": "lamps.text3",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1894,
+    51,
+    179,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_1.png",
+   "scene": "bright",
+   "id": "pause.icon4",
    "check": "tamanho",
    "status": "ok",
    "value": 27.0,
@@ -24,9 +58,9 @@
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "pause.icon0",
+   "id": "pause.icon4",
    "check": "contraste",
    "status": "ok",
    "value": 14.54,
@@ -41,77 +75,77 @@
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "points.text1",
+   "id": "points.text5",
    "check": "tamanho",
    "status": "ok",
    "value": 61.2,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2890,
+    2848,
     51,
-    38,
+    121,
     61
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "points.text1",
+   "id": "points.text5",
    "check": "contraste",
    "status": "ok",
    "value": 14.54,
    "limit": ">= 3.0:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2890,
+    2848,
     51,
-    38,
+    121,
     61
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "points.text2",
+   "id": "points.text6",
    "check": "tamanho",
    "status": "ok",
-   "value": 24.1,
+   "value": 22.5,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2857,
-    142,
-    103,
-    25
+    2852,
+    144,
+    115,
+    30
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "points.text2",
+   "id": "points.text6",
    "check": "contraste",
    "status": "ok",
    "value": 9.03,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2857,
-    142,
-    103,
-    25
+    2852,
+    144,
+    115,
+    30
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "points.text4",
+   "id": "points.text8",
    "check": "tamanho",
    "status": "ok",
    "value": 24.1,
@@ -119,16 +153,16 @@
    "why": "altura da linha",
    "box": [
     2958,
-    813,
+    1215,
     131,
     25
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "points.text4",
+   "id": "points.text8",
    "check": "contraste",
    "status": "ok",
    "value": 16.06,
@@ -136,118 +170,118 @@
    "why": "contra o pior pedaço do fundo",
    "box": [
     2958,
-    813,
+    1215,
     131,
     25
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "question.text6",
+   "id": "question.text10",
    "check": "tamanho",
    "status": "ok",
-   "value": 60.8,
+   "value": 58.9,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1051,
-    286,
-    1662,
-    81
+    1418,
+    291,
+    928,
+    76
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "question.text6",
+   "id": "question.text10",
    "check": "contraste",
    "status": "ok",
    "value": 14.54,
    "limit": ">= 3.0:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1051,
-    286,
-    1662,
-    81
+    1418,
+    291,
+    928,
+    76
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "question.text7",
+   "id": "question.text11",
    "check": "tamanho",
    "status": "ok",
-   "value": 26.2,
+   "value": 24.0,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1338,
-    392,
-    1088,
-    35
+    1607,
+    395,
+    551,
+    32
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "question.text7",
+   "id": "question.text11",
    "check": "contraste",
    "status": "ok",
    "value": 9.03,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1338,
-    392,
-    1088,
-    35
+    1607,
+    395,
+    551,
+    32
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "field.text9",
+   "id": "field.text13",
    "check": "tamanho",
    "status": "ok",
-   "value": 57.0,
+   "value": 32.2,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1018,
-    530,
-    525,
-    76
+    1036,
+    544,
+    225,
+    43
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "field.text9",
+   "id": "field.text13",
    "check": "contraste",
    "status": "ok",
-   "value": 16.06,
-   "limit": ">= 3.0:1",
+   "value": 5.52,
+   "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1018,
-    530,
-    525,
-    76
+    1036,
+    544,
+    225,
+    43
    ],
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "send.icon10",
+   "id": "send.icon14",
    "check": "tamanho",
    "status": "ok",
    "value": 39.0,
@@ -262,9 +296,9 @@
    "optional": false
   },
   {
-   "photo": "digitando.png",
+   "photo": "infinito_1.png",
    "scene": "bright",
-   "id": "send.icon10",
+   "id": "send.icon14",
    "check": "contraste",
    "status": "ok",
    "value": 4.19,
@@ -279,9 +313,111 @@
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_1.png",
+   "scene": "bright",
+   "id": "start.text17",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1732,
+    745,
+    91,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_1.png",
+   "scene": "bright",
+   "id": "start.text17",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1732,
+    745,
+    91,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_1.png",
+   "scene": "bright",
+   "id": "start.text18",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 35.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1855,
+    742,
+    183,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_1.png",
+   "scene": "bright",
+   "id": "start.text18",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1855,
+    742,
+    183,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "pause.icon6",
+   "id": "lamps.text3",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.8,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1888,
+    51,
+    191,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "lamps.text3",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1888,
+    51,
+    191,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "pause.icon4",
    "check": "tamanho",
    "status": "ok",
    "value": 27.0,
@@ -296,9 +432,9 @@
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "pause.icon6",
+   "id": "pause.icon4",
    "check": "contraste",
    "status": "ok",
    "value": 14.54,
@@ -313,9 +449,9 @@
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "points.text7",
+   "id": "points.text5",
    "check": "tamanho",
    "status": "ok",
    "value": 61.2,
@@ -330,9 +466,9 @@
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "points.text7",
+   "id": "points.text5",
    "check": "contraste",
    "status": "ok",
    "value": 14.54,
@@ -347,398 +483,432 @@
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "points.text8",
+   "id": "points.text6",
    "check": "tamanho",
    "status": "ok",
-   "value": 24.1,
+   "value": 22.5,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    2857,
-    142,
-    103,
-    25
+    2852,
+    144,
+    115,
+    30
    ],
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "points.text8",
+   "id": "points.text6",
    "check": "contraste",
    "status": "ok",
    "value": 9.03,
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    2857,
-    142,
-    103,
-    25
+    2852,
+    144,
+    115,
+    30
    ],
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "points.text10",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 24.1,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    2958,
-    699,
-    131,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_fundo.png",
-   "scene": "dark",
-   "id": "points.text10",
-   "check": "contraste",
-   "status": "ok",
-   "value": 16.06,
-   "limit": ">= 4.5:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    2958,
-    699,
-    131,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_fundo.png",
-   "scene": "dark",
-   "id": "question.text12",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 60.0,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    1558,
-    287,
-    650,
-    80
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_fundo.png",
-   "scene": "dark",
-   "id": "question.text12",
-   "check": "contraste",
-   "status": "ok",
-   "value": 14.54,
-   "limit": ">= 3.0:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    1558,
-    287,
-    650,
-    80
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_fundo.png",
-   "scene": "dark",
-   "id": "question.text13",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 27.0,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    1557,
-    392,
-    649,
-    36
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_fundo.png",
-   "scene": "dark",
-   "id": "question.text13",
-   "check": "contraste",
-   "status": "ok",
-   "value": 9.03,
-   "limit": ">= 4.5:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    1557,
-    392,
-    649,
-    36
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_fundo.png",
-   "scene": "dark",
-   "id": "field.text15",
+   "id": "reveal.text10",
    "check": "tamanho",
    "status": "ok",
    "value": 57.0,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1018,
-    530,
-    525,
+    1580,
+    283,
+    570,
     76
    ],
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "field.text15",
+   "id": "reveal.text10",
    "check": "contraste",
    "status": "ok",
-   "value": 16.06,
+   "value": 7.48,
    "limit": ">= 3.0:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1018,
-    530,
-    525,
+    1580,
+    283,
+    570,
     76
    ],
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "send.icon16",
+   "id": "reveal.text11",
    "check": "tamanho",
    "status": "ok",
-   "value": 39.0,
+   "value": 76.3,
    "limit": ">= 18 (em 1080p)",
-   "why": "altura do ícone",
+   "why": "altura da linha",
    "box": [
-    2693,
-    529,
-    64,
-    64
+    1582,
+    398,
+    107,
+    76
    ],
    "optional": false
   },
   {
-   "photo": "digitando_fundo.png",
+   "photo": "infinito_apagou.png",
    "scene": "dark",
-   "id": "send.icon16",
-   "check": "contraste",
-   "status": "ok",
-   "value": 4.19,
-   "limit": ">= 3.0:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    2693,
-    529,
-    64,
-    64
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "pause.icon2",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 27.0,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura do ícone",
-   "box": [
-    56,
-    53,
-    37,
-    37
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "pause.icon2",
+   "id": "reveal.text11",
    "check": "contraste",
    "status": "ok",
    "value": 14.54,
    "limit": ">= 3.0:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    56,
-    53,
-    37,
-    37
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "points.text3",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 61.2,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    2864,
-    51,
-    89,
-    61
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "points.text3",
-   "check": "contraste",
-   "status": "ok",
-   "value": 14.54,
-   "limit": ">= 3.0:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    2864,
-    51,
-    89,
-    61
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "points.text4",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 24.1,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    2857,
-    142,
-    103,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "points.text4",
-   "check": "contraste",
-   "status": "ok",
-   "value": 9.03,
-   "limit": ">= 4.5:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    2857,
-    142,
-    103,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "points.text6",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 24.1,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    2958,
-    699,
-    131,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "points.text6",
-   "check": "contraste",
-   "status": "ok",
-   "value": 16.06,
-   "limit": ">= 4.5:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    2958,
-    699,
-    131,
-    25
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "question.text8",
-   "check": "tamanho",
-   "status": "ok",
-   "value": 57.0,
-   "limit": ">= 18 (em 1080p)",
-   "why": "altura da linha",
-   "box": [
-    1400,
-    291,
-    965,
+    1582,
+    398,
+    107,
     76
    ],
    "optional": false
   },
   {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "question.text8",
-   "check": "contraste",
-   "status": "ok",
-   "value": 14.54,
-   "limit": ">= 3.0:1",
-   "why": "contra o pior pedaço do fundo",
-   "box": [
-    1400,
-    291,
-    965,
-    76
-   ],
-   "optional": false
-  },
-  {
-   "photo": "digitando_cheio.png",
-   "scene": "busy",
-   "id": "question.text9",
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "reveal.text12",
    "check": "tamanho",
    "status": "ok",
    "value": 26.2,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1507,
-    392,
-    751,
+    1577,
+    517,
+    533,
     35
    ],
    "optional": false
   },
   {
-   "photo": "digitando_cheio.png",
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "reveal.text12",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1577,
+    517,
+    533,
+    35
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "next.text13",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 65.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1730,
+    879,
+    304,
+    65
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "next.text13",
+   "check": "contraste",
+   "status": "ok",
+   "value": 4.19,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1730,
+    879,
+    304,
+    65
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "speech.text15",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    320,
+    357,
+    595,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "speech.text15",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    320,
+    357,
+    595,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "speech.text16",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    321,
+    405,
+    312,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_apagou.png",
+   "scene": "dark",
+   "id": "speech.text16",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    321,
+    405,
+    312,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "lamps.text3",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.8,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1887,
+    51,
+    193,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "lamps.text3",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1887,
+    51,
+    193,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "pause.icon4",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 27.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura do ícone",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "pause.icon4",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    56,
+    53,
+    37,
+    37
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "points.text5",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 46.2,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2847,
+    59,
+    124,
+    46
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "points.text5",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2847,
+    59,
+    124,
+    46
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "points.text6",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 22.5,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    2852,
+    144,
+    115,
+    30
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "points.text6",
+   "check": "contraste",
+   "status": "ok",
+   "value": 9.03,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    2852,
+    144,
+    115,
+    30
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "question.text8",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 58.9,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1418,
+    291,
+    928,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "question.text8",
+   "check": "contraste",
+   "status": "ok",
+   "value": 14.54,
+   "limit": ">= 3.0:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1418,
+    291,
+    928,
+    76
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "question.text9",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 24.0,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1607,
+    395,
+    551,
+    32
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
    "scene": "busy",
    "id": "question.text9",
    "check": "contraste",
@@ -747,49 +917,49 @@
    "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1507,
-    392,
-    751,
-    35
+    1607,
+    395,
+    551,
+    32
    ],
    "optional": false
   },
   {
-   "photo": "digitando_cheio.png",
+   "photo": "infinito_3.png",
    "scene": "busy",
    "id": "field.text11",
    "check": "tamanho",
    "status": "ok",
-   "value": 57.0,
+   "value": 32.2,
    "limit": ">= 18 (em 1080p)",
    "why": "altura da linha",
    "box": [
-    1018,
-    530,
-    525,
-    76
+    1036,
+    544,
+    225,
+    43
    ],
    "optional": false
   },
   {
-   "photo": "digitando_cheio.png",
+   "photo": "infinito_3.png",
    "scene": "busy",
    "id": "field.text11",
    "check": "contraste",
    "status": "ok",
-   "value": 16.06,
-   "limit": ">= 3.0:1",
+   "value": 5.52,
+   "limit": ">= 4.5:1",
    "why": "contra o pior pedaço do fundo",
    "box": [
-    1018,
-    530,
-    525,
-    76
+    1036,
+    544,
+    225,
+    43
    ],
    "optional": false
   },
   {
-   "photo": "digitando_cheio.png",
+   "photo": "infinito_3.png",
    "scene": "busy",
    "id": "send.icon12",
    "check": "tamanho",
@@ -806,7 +976,7 @@
    "optional": false
   },
   {
-   "photo": "digitando_cheio.png",
+   "photo": "infinito_3.png",
    "scene": "busy",
    "id": "send.icon12",
    "check": "contraste",
@@ -819,6 +989,74 @@
     529,
     64,
     64
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "start.text15",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 25.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1732,
+    745,
+    91,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "start.text15",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1732,
+    745,
+    91,
+    25
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "start.text16",
+   "check": "tamanho",
+   "status": "ok",
+   "value": 35.1,
+   "limit": ">= 18 (em 1080p)",
+   "why": "altura da linha",
+   "box": [
+    1855,
+    742,
+    183,
+    36
+   ],
+   "optional": false
+  },
+  {
+   "photo": "infinito_3.png",
+   "scene": "busy",
+   "id": "start.text16",
+   "check": "contraste",
+   "status": "ok",
+   "value": 16.06,
+   "limit": ">= 4.5:1",
+   "why": "contra o pior pedaço do fundo",
+   "box": [
+    1855,
+    742,
+    183,
+    36
    ],
    "optional": false
   }

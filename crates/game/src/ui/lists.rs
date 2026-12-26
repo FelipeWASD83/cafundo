@@ -201,7 +201,7 @@ pub fn reverse(p: &mut Page, w: &mut World) {
 pub fn endless(p: &mut Page, w: &mut World) {
     let title = p.t("endless");
     let r = header(p, &title, 1700.0);
-    let rules = [("lamp_off", p.t("endless.rule.miss")), ("tier_100", p.t("endless.rule.relic")), ("fuse", p.t("endless.rule.fuse"))];
+    let rules = [("lamp_on", p.t("endless.rule.miss")), ("tier_100", p.t("endless.rule.relic")), ("fuse", p.t("endless.rule.fuse"))];
     let small = w.save.options.scale > 1.3;
     let mut y = r.top();
     p.draw("rules", false, |pen| {

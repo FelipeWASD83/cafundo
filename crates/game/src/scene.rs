@@ -111,6 +111,20 @@ fn blend(a: Color32, b: Color32, k: f32) -> Color32 {
     Color32::from_rgb(m(a.r(), b.r()), m(a.g(), b.g()), m(a.b(), b.b()))
 }
 
+/// The broken border between the last ground and the first one that comes back, one height for each column. It is the same for
+/// every row of every frame, and working it out in each pixel cost a third of the frame.
+static EDGES: std::sync::OnceLock<Vec<i32>> = std::sync::OnceLock::new();
+
+fn edges() -> Vec<i32> {
+    (0..WIDE as i32).map(|c| ((c as f32 * 0.049).sin() * 5.0 + (c as f32 * 0.123).sin() * 4.0) as i32 + rough(c / 5)).collect()
+}
+
+/// A colour with part of another one, `k` of 256.
+fn stained(p: Color32, to: [u8; 3], k: u32) -> Color32 {
+    let mix = |a: u8, b: u8| ((a as u32 * (256 - k) + b as u32 * k) >> 8) as u8;
+    Color32::from_rgb(mix(p.r(), to[0]), mix(p.g(), to[1]), mix(p.b(), to[2]))
+}
+
 /// Order of the 4 x 4 pattern used to make things vanish without leaving the pixels.
 fn weave(x: usize, y: usize) -> f32 {
     const M: [u8; 16] = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
@@ -346,24 +360,24 @@ impl Scene {
         // The very last rows are the grass of the other side.
         const GRASS: i32 = 30;
         let round = BOTTOM as i32 - YARD_END;
-        let far = d - YARD_END;
+        let far = d - YARD_END + SEAM;
+        let (near, lap) = (far.rem_euclid(round) - SEAM, far.div_euclid(round));
         let w = self.w;
+        let edges = EDGES.get_or_init(edges);
         for x in 0..w {
-            let column = (x as i32 + left).rem_euclid(WIDE as i32);
-            // A broken border between the last ground and the first one that comes back.
-            let edge = ((column as f32 * 0.049).sin() * 5.0 + (column as f32 * 0.123).sin() * 4.0) as i32 + rough(column / 5);
-            let near = (far + SEAM).rem_euclid(round) - SEAM;
+            let column = (x as i32 + left).rem_euclid(WIDE as i32) as usize;
+            let edge = edges[column];
             let above = near < edge;
-            let lap = (far + SEAM).div_euclid(round) - i32::from(above);
             // What is left of the last ground goes on as in a mirror, for the few rows where it passes its own end.
             let row = if !above { YARD_END + near.max(0) } else { BOTTOM as i32 - GRASS - (near + GRASS).abs() };
-            let i = row as usize * WIDE + column as usize;
+            let i = row as usize * WIDE + column;
             let p = if (edge..edge + 2).contains(&near) { Color32::from_rgb(30, 12, 24) } else { art.world[i] };
-            out.pixels_mut()[y * w + x] = match lap.rem_euclid(4) {
+            let [r, g, b, _] = p.to_array();
+            out.pixels_mut()[y * w + x] = match (lap - i32::from(above)).rem_euclid(4) {
                 0 => p,
-                1 => blend(p, Color32::from_rgb(p.b(), p.r(), p.g()), 0.8),
-                2 => blend(p, Color32::from_rgb(p.g(), p.b(), p.r()), 0.8),
-                _ => blend(p, Color32::from_rgb(p.b(), p.g(), p.r()), 0.9),
+                1 => stained(p, [b, r, g], 205),
+                2 => stained(p, [g, b, r], 205),
+                _ => stained(p, [b, g, r], 230),
             };
             glow[y * w + x] = art.glow[i];
         }

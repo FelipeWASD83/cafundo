@@ -127,14 +127,14 @@ Feita em 26/12/2026, com as fotos do jogo em 3440 x 1440 e 1920 x 1080 e com a l
 
 **Medindo**
 
-11. `ui_check.py`: HUD 48 ok e 0 falha, menu 39 e 0, Achados 104 e 0. Código de saída 0 nas três. Quando a folha usa a área de texto da primeira cena para as três, acusa o placar, que cresce de "0" para "300": medido com a área de cada foto, passa.
+11. `ui_check.py`, refeito na 1.1.0 com as telas do Infinito e dos pacotes: HUD do Infinito 62 ok e 0 falha, menu 39 e 0, Achados 104 e 0, tela do Infinito 54 e 0, Pacotes 36 e 0. Código de saída 0 nas três. Quando a folha usa a área de texto da primeira cena para as três, acusa o placar, que cresce de "0" para "300": medido com a área de cada foto, passa.
 12. Pior contraste da HUD: 4,19:1 na seta do botão de responder (ícone, pede 3:1), igual em cena clara, escura e cheia, porque está sempre sobre o coral. O pior texto fica acima de 4,5:1 nas três.
 13. Em 1920 x 1080 nada corta; a pergunta mais comprida quebra em duas linhas. Em 200% o menu troca de arranjo (o dia em faixa, os outros em duas filas), o subtítulo e o Bolota do resultado saem para dar lugar, e tudo cabe.
 14. O jogo é só em português. O teste das peças mede cada texto na caixa dele, em 21 telas e com a letra de 80% a 200% e não acusa nenhum corte; a pergunta comprida ganha reticências só na lista do resultado, e inteira na folha ao lado.
 
 **Usando**
 
-15. O teste percorre 18 lugares só com teclado (609 ações), só com mouse (713) e só com controle (613), e volta de todos. O controle tem teclado na tela para escrever.
+15. O teste percorre 20 lugares só com teclado (956 ações), só com mouse (1082) e só com controle (962), e volta de todos. O controle tem teclado na tela para escrever.
 16. Ao voltar, o foco cai na câmara, na linha ou na aba de onde saiu.
 17. Segurar o direcional repete depois de 400 ms, a cada 110 ms. Apertar no meio da queda pula para o resultado da rodada, e o toque não vaza para o botão seguinte. Trocar de entrada no meio só troca o ícone da dica.
-18. Tem: volume geral, música e efeitos, tela cheia, limite de quadros, tamanho da interface, menos movimento (tremor, faísca e queda) e relógio fora do diário. **Faltam de propósito:** idioma (as perguntas são sobre o Brasil e só existem em português), vozes e legenda (não há fala), sensibilidade (não há câmera), qualidade (roda acima de 180 quadros na placa de teste), resolução (usa sempre a do monitor), HUD mínima (a HUD já é pergunta, campo, tempo e pontos), trocar teclas (é digitar, Enter e Esc) e modo daltônico (cada faixa tem desenho e nome próprios).
+18. Tem: volume geral, música e efeitos, tela cheia, limite de quadros, tamanho da interface, menos movimento (tremor, faísca e queda) e relógio fora do diário. **Faltam de propósito:** idioma (as perguntas são sobre o Brasil e só existem em português), vozes e legenda (não há fala), sensibilidade (não há câmera), qualidade (na placa de teste, em 3440 x 1440, a tela mais pesada, no fundo do Infinito, faz 93 quadros por segundo), resolução (usa sempre a do monitor), HUD mínima (a HUD já é pergunta, campo, tempo e pontos), trocar teclas (é digitar, Enter e Esc) e modo daltônico (cada faixa tem desenho e nome próprios).
