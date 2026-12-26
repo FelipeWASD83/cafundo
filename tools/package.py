@@ -18,7 +18,7 @@ OUT = ROOT / "target/pacote"
 def main():
     exe = ROOT / "target/release/cafundo.exe"
     if not exe.exists():
-        sys.exit("cargo build --release -p cafundo first")
+        sys.exit("tools/build.ps1 first")
     OUT.mkdir(exist_ok=True)
     shutil.copy2(exe, OUT / "Cafundo.exe")
     for name in ("data", "fontes"):

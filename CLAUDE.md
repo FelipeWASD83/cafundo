@@ -48,6 +48,10 @@ cargo run -p cafundo --bin photos -- C:\pasta 3440 1440 menu pergunta resultado
 ```
 
 ```powershell
+powershell -ExecutionPolicy Bypass -File tools\build.ps1
+```
+
+```powershell
 python tools\package.py
 ```
 
@@ -55,7 +59,9 @@ python tools\package.py
 powershell -ExecutionPolicy Bypass -File tools\install.ps1
 ```
 
-`package.py` monta `target/pacote` (com `zip`, também o arquivo da release). `install.ps1` copia para `%LOCALAPPDATA%\Programs\Cafundo` e cria o atalho; agente roda pelo terminal do sistema, porque o AppData que ele vê pode ser virtual.
+`build.ps1` compila o programa que se entrega: sem depender do Visual C++ e sem caminho deste PC dentro dele. `package.py` monta `target/pacote` (com `zip`, também o arquivo da release). `install.ps1` copia para `%LOCALAPPDATA%\Programs\Cafundo` e cria o atalho; agente roda pelo terminal do sistema, porque o AppData que ele vê pode ser virtual.
+
+**Publicar** (decisão do dono): `tools\publicar-versao.ps1`, com o commit da versão já no GitHub. Compila, monta o `.zip`, confere e cria a release, de onde o jogo se atualiza (`crates/game/src/update.rs`).
 
 ## Refazer ou completar as listas
 

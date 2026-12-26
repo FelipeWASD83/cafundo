@@ -42,8 +42,12 @@ Tudo funciona só com o teclado, só com o mouse nos menus ou só com o controle
 
 ## Instalar
 
+Baixe o `.zip` da [última versão](https://github.com/FelipeWASD83/cafundo/releases/latest), extraia numa pasta sua e abra `Cafundo.exe`. Não precisa instalar mais nada. O programa não tem assinatura digital, então o Windows pode avisar na primeira vez. Versão nova chega pelo botão de atualizar, dentro do jogo.
+
+Para compilar, com Rust e Python:
+
 ```powershell
-cargo build --release -p cafundo
+powershell -ExecutionPolicy Bypass -File tools\build.ps1
 ```
 
 ```powershell
@@ -54,7 +58,7 @@ python tools\package.py
 powershell -ExecutionPolicy Bypass -File tools\install.ps1
 ```
 
-Instala em `%LOCALAPPDATA%\Programs\Cafundo` e põe o atalho no Menu Iniciar. O progresso fica em `%LOCALAPPDATA%\Cafundo`, com cópia de segurança, e nenhuma versão nova apaga. Com `-Remove`, desinstala.
+O último comando instala em `%LOCALAPPDATA%\Programs\Cafundo` e põe o atalho no Menu Iniciar. O progresso fica em `%LOCALAPPDATA%\Cafundo`, com cópia de segurança, e nenhuma versão nova apaga. Com `-Remove`, desinstala.
 
 ## Conteúdo
 

@@ -21,7 +21,7 @@ user32 = ctypes.WinDLL("user32", use_last_error=True)
 def inside(program, folder, out):
     """Runs on the hidden desktop."""
     import subprocess
-    env = {**os.environ, "CAFUNDO_SAVE": folder, "CAFUNDO_DATA": str(ROOT / "data")}
+    env = {**os.environ, "CAFUNDO_SAVE": folder}
     save = Path(folder) / "progresso.json"
 
     def window(pid):

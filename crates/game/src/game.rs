@@ -104,10 +104,11 @@ pub struct Game {
     pub world: World,
 }
 
-/// Folder of the questions: beside the program, or in the project while it is being made.
+/// Folder of the questions: beside the program, or above it, in the project, while it is being made.
 pub fn data_folder() -> PathBuf {
-    let beside = std::env::current_exe().ok().and_then(|e| e.parent().map(|p| p.join("data"))).filter(|p| p.join(GENERAL).is_dir());
-    std::env::var_os("CAFUNDO_DATA").map(PathBuf::from).or(beside).unwrap_or_else(|| Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data"))
+    let exe = std::env::current_exe().unwrap_or_default();
+    let found = || exe.ancestors().skip(1).map(|p| p.join("data")).find(|p| p.join(GENERAL).is_dir());
+    std::env::var_os("CAFUNDO_DATA").map(PathBuf::from).or_else(found).unwrap_or_else(|| "data".into())
 }
 
 pub fn local_day() -> Day {
