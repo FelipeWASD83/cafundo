@@ -44,6 +44,11 @@ def sourced(q, i):
     return bool(i.get("page") or i.get("refs") or q.exact or q.city is not None or any(o.startswith("D:") for o in i["from"]) or "review" in i["from"] or i["name"] in TITLES)
 
 
+def shown(name):
+    """The first letter is always a capital on the screen, but for names that begin small on purpose, as iPhone."""
+    return name if name[1:2].isupper() else name[:1].upper() + name[1:]
+
+
 def by_rule(q, items):
     """In questions about letters every accepted name has to obey them, the other names of the same thing too."""
     if not q.rule or q.exact:
@@ -112,6 +117,9 @@ def steps(items):
 
 
 POINTS = [10, 30, 60, 85, 100]
+# Characters are called by the first name or by the last one; not by what is only a title or a colour.
+PEOPLE = re.compile(r"personagem|garota|menina|vil[ãa]|her[óo][ií]|protagonista|ninja|pirata|chefe|lutador|mulher|menino|mestre|cavaleiro|sensei|professor", re.I)
+TITLED = set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
 
 def find(items, name):
@@ -236,6 +244,11 @@ def build(q):
             notes.append(f"trap: {trap}")
     if it:
         it["points"] = 15
+    if PEOPLE.search(q.text) and q.pack in ("anime", "jogos"):
+        for i in items:
+            parts = [w for w in i["name"].split() if w[:1].isupper()]
+            if 2 <= len(parts) <= 3:
+                i["forms"] += [w for w in (parts[0], parts[-1]) if len(w) > 3 and plain(w) not in TITLED]
     names = {key(i["name"]) for i in items}
     holders = defaultdict(list)
     for i in items:
@@ -275,7 +288,7 @@ def build(q):
         what = i["what"].strip().rstrip(".") or TELL.get(q.id, {}).get(i["name"], ["", ""])[1]
         if i["points"] == 10 and q.pack == "gerais":
             what = ""
-        answers.append([i["name"], i["points"], "; ".join(forms), what, origin])
+        answers.append([shown(i["name"]), i["points"], "; ".join(forms), what, origin])
     used = {o for i in items for o in i["from"]}
     kinds = [k for k, on in (("wikipedia", any(i.get("page") for i in items) or any(o[:2] in ("W:", "C:") for o in used)), ("wiktionary", any(o.startswith("D:") for o in used)),
                              ("ibge", q.city is not None), ("vero", q.exact), ("tipnr", "tipnr" in used), ("enwiki", any(a[4].startswith("Wikipédia em inglês") for a in answers)), ("models", q.city is None)) if on]
