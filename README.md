@@ -59,3 +59,9 @@ Instala em `%LOCALAPPDATA%\Programs\Cafundo` e põe o atalho no Menu Iniciar. O 
 ## Conteúdo
 
 As perguntas, as respostas e os textos ficam em `data/`, separados do programa. Pacote novo é uma pasta em `data/pacotes`. De onde veio cada lista está em [FONTES.md](FONTES.md). As posições são estimativa, não pesquisa com gente.
+
+**Cuidado com spoiler:** quem abre `data/` ou `tools/forge/` lê as perguntas e as respostas.
+
+## Licença
+
+O código é MIT, em [LICENSE](LICENSE). As listas e o dicionário de `data/` têm as licenças das fontes, em [data/LICENCA.md](data/LICENCA.md). As letras são SIL OFL 1.1.

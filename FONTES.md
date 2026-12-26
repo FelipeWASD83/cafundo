@@ -20,7 +20,7 @@ Cada pergunta guarda, no próprio arquivo de dados, as fontes da lista dela, com
 | [VERO, dicionário ortográfico do LibreOffice](https://pt-br.libreoffice.org/projetos/vero) | 28 | 25/12/2026 | LGPLv3 ou MPL |
 | [IBGE, localidades e população estimada](https://servicodados.ibge.gov.br/) | 22 | 25/12/2026 | dados públicos, uso livre com citação |
 
-Os nomes da Bíblia também foram conferidos com os de um projeto pessoal de árvore bíblica, só lendo. Os nomes das espécies de Pokémon vêm da [PokéAPI](https://pokeapi.co) (26/12/2026, licença BSD de 3 cláusulas).
+Os nomes da Bíblia também foram conferidos com os de um projeto pessoal de árvore bíblica, só lendo. Os nomes das espécies de Pokémon vêm da [PokéAPI](https://pokeapi.co) (26/12/2026, licença BSD de 3 cláusulas). A frequência das palavras vem do [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (25/12/2026, CC BY-SA 4.0).
 
 **Como a raridade foi estimada.** Uma simulação de brasileiros de idades, regiões e gostos diferentes respondendo com pressa, visitas da Wikipédia em português, frequência da palavra em português do Brasil, população no caso de cidade, e uma revisão pergunta por pergunta. É estimativa, não pesquisa com gente.
 

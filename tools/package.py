@@ -27,6 +27,7 @@ def main():
     (OUT / "fontes").mkdir()
     shutil.copy2(ROOT / "assets/fonts/OFL.txt", OUT / "fontes/OFL.txt")
     shutil.copy2(ROOT / "FONTES.md", OUT / "FONTES.md")
+    shutil.copy2(ROOT / "LICENSE", OUT / "LICENSE")
     print(OUT, f"{sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) / 1e6:.1f} MB")
     if "zip" in sys.argv[1:]:
         version = re.search(r'^version = "([^"]+)"', (ROOT / "Cargo.toml").read_text(encoding="utf-8"), re.M)[1]
