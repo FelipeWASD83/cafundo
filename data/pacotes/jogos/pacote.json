@@ -1,0 +1,14 @@
+{
+ "id": "jogos",
+ "name": "Jogos",
+ "line": "Do fliperama da padaria ao controle que vibra.",
+ "order": 3,
+ "decor": {
+  "accent": "#8f7bff",
+  "props": [
+   "cart",
+   "pad",
+   "token"
+  ]
+ }
+}

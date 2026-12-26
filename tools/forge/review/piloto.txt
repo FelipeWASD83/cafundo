@@ -1,0 +1,8 @@
+# The twelve first questions, used to tune the method.
+giria: noreverse;; trap=caô;; 60=É nóis,sangue bom,perrengue,B.O;; 85=pilantra,Pivete,panaca,moscou
+pais-a: add=Holanda|60||;; drop=Reino da Iugoslávia;; nope=Iugoslávia>não existe mais: virou vários países;; nope=Groenlândia>é território da Dinamarca;; 60=Croácia;; 85=Sérvia
+cozinha: 85=Papel-manteiga
+cantora: trap=Fafá de Belém
+fut-goleiro: drop=Cláudia Graner,César;; form=Júlio César>César;; 30=Fábio;; noreverse
+jog-chefe: 85=Thanos;; 30=Balrog,Drácula;; 60=Kefka;; drop=The Lamb
+bib-mulher: drop=Husim

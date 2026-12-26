@@ -1,0 +1,104 @@
+# id|theme|question|what counts|flags
+fruta|comida|Diga uma fruta|Fruta que se come, do Brasil ou de fora. Variedade (banana-prata) é outra resposta.|
+legume|comida|Diga um legume ou uma verdura|O que se vende como legume, verdura ou raiz na feira.|
+tempero|comida|Diga um tempero|Erva, especiaria ou condimento usado para dar gosto à comida.|
+queijo|comida|Diga um tipo de queijo|Tipo de queijo, brasileiro ou estrangeiro. Marca não vale.|
+doce-br|comida|Diga um doce brasileiro|Doce ou sobremesa típica ou tradicional no Brasil. Marca industrializada não vale.|
+salgado|comida|Diga um salgado de festa ou de lanchonete|Salgado que se vende por unidade ou se serve em festa.|
+prato-br|comida|Diga um prato típico brasileiro|Prato salgado tradicional de qualquer região do Brasil.|
+prato-ne|comida|Diga uma comida típica do Nordeste|Prato, quitute ou doce tradicional de algum estado do Nordeste.|
+prato-mundo|comida|Diga um prato típico de outro país|Prato tradicional que não nasceu no Brasil.|
+massa|comida|Diga um tipo de macarrão ou massa|Formato ou tipo de massa, como as italianas e as orientais.|
+molho|comida|Diga um molho|Molho de comida, quente ou frio. Marca não vale.|
+pizza|comida|Diga um sabor de pizza|Sabor encontrado em cardápio de pizzaria brasileira, salgado ou doce.|
+sorvete|comida|Diga um sabor de sorvete|Sabor vendido em sorveteria no Brasil.|
+suco|comida|Diga um sabor de suco|Fruta, legume ou mistura com nome que se pede como suco.|
+bebida-alc|comida|Diga uma bebida alcoólica|Tipo de bebida, não marca. Drinque com nome fica para outra pergunta.|
+drinque|comida|Diga um drinque ou coquetel|Mistura com nome próprio, como as de carta de bar.|
+bebida-sem|comida|Diga uma bebida sem álcool|Tipo de bebida, não marca.|
+cha|comida|Diga um chá|Planta ou mistura de que se faz chá.|
+cafe|comida|Diga um jeito de tomar ou preparar café|Nome de preparo ou de bebida com café.|
+carne-corte|comida|Diga um corte de carne de boi|Corte vendido em açougue no Brasil.|
+churrasco|comida|Diga uma coisa que vai na grelha do churrasco|Carne, legume ou outro alimento que se assa na churrasqueira.|
+peixe-comida|bicho|Diga um peixe|Peixe de rio, de mar ou de aquário.|
+fruto-mar|comida|Diga um fruto do mar ou bicho de água que se come, sem ser peixe|Crustáceo, molusco ou outro animal aquático comestível.|
+pao|comida|Diga um tipo de pão|Tipo de pão, doce ou salgado, daqui ou de fora.|
+bolo|comida|Diga um sabor ou tipo de bolo|Bolo doce com nome conhecido no Brasil.|
+biscoito|comida|Diga um tipo de biscoito ou bolacha|Tipo de biscoito, não marca.|
+marca-doce|comida|Diga uma marca de chocolate, bala ou chiclete|Marca ou produto vendido no Brasil, hoje ou no passado.|
+bombom|comida|Diga uma marca de comida ou bebida que tem no mercado|Marca de alimento ou bebida vendida no Brasil, hoje ou no passado.|
+refrigerante|comida|Diga uma marca de refrigerante|Marca vendida no Brasil, nacional, regional ou extinta.|
+cerveja|comida|Diga uma marca de cerveja|Marca vendida no Brasil, de qualquer país.|
+cereal|comida|Diga um grão, cereal ou semente que se come|Grão, cereal, leguminosa ou semente comestível.|
+recheio-tapioca|comida|Diga um recheio de pastel|Recheio salgado ou doce comum em feira ou pastelaria.|
+festa-junina-comida|comida|Diga uma comida ou bebida de festa junina|O que se vende em barraca de festa junina.|
+natal-comida|comida|Diga uma comida de ceia de Natal|Prato, acompanhamento, fruta ou doce comum na ceia brasileira.|
+cafe-manha|comida|Diga uma coisa que se come no café da manhã|Alimento, não bebida.|
+rede-restaurante|comida|Diga uma rede de restaurante ou lanchonete|Rede com loja no Brasil, hoje ou no passado.|
+marca-arroz|comida|Diga um ingrediente de feijoada|O que vai na panela ou no prato de acompanhamento da feijoada completa.|
+salada|comida|Diga um ingrediente de salada|O que se põe em salada, de folha, de legume, de fruta ou de maionese.|
+sanduiche|comida|Diga um sanduíche|Sanduíche com nome próprio ou recheio que lhe dá nome.|
+castanha|comida|Diga uma coisa que se passa no pão|O que se espalha ou se põe para rechear pão.|
+bicho|bicho|Diga um mamífero|Animal mamífero, com nome comum. Raça não vale.|
+ave|bicho|Diga uma ave|Qualquer ave, com o nome usado no Brasil.|
+inseto|bicho|Diga um inseto|Inseto de verdade: seis patas. Aranha, por exemplo, não vale.|
+reptil|bicho|Diga um réptil|Cobra, lagarto, tartaruga, jacaré e parentes. Vale nome de espécie.|
+cobra|bicho|Diga uma cobra|Nome de cobra, brasileira ou de fora.|
+cachorro|bicho|Diga uma raça de cachorro|Raça com nome conhecido, reconhecida por algum clube de criação.|
+gato|bicho|Diga uma raça de gato|Raça reconhecida de gato doméstico.|
+cavalo|bicho|Diga uma raça de cavalo, boi ou outro bicho de fazenda|Raça de cavalo, boi, porco, ovelha, cabra, galinha ou búfalo.|
+bicho-mar|bicho|Diga um bicho que vive no mar, sem ser peixe|Mamífero, réptil, ave marinha, molusco, crustáceo ou outro invertebrado.|
+bicho-pantanal|bicho|Diga um animal do Pantanal|Animal silvestre que vive no Pantanal.|
+bicho-amazonia|bicho|Diga um animal da Amazônia|Animal silvestre que vive na Amazônia.|
+bicho-africa|bicho|Diga um animal selvagem da África|Animal nativo do continente africano.|
+bicho-fazenda|bicho|Diga um bicho que se cria em fazenda ou sítio|Animal de criação, inclusive o que não é gado.|
+bicho-noite|bicho|Diga um animal que é ativo de noite|Animal de hábito noturno.|
+bicho-voa|bicho|Diga um bicho que voa sem ser ave|Inseto, morcego ou outro animal voador ou planador, vivo ou extinto.|
+bicho-extinto|bicho|Diga um animal extinto|Espécie ou grupo que não existe mais. Vale dinossauro.|
+dinossauro|bicho|Diga um dinossauro ou outro réptil pré-histórico|Gênero de dinossauro, pterossauro ou réptil marinho extinto.|
+bicho-venenoso|bicho|Diga um animal venenoso ou peçonhento|Animal que tem veneno, picando, mordendo ou só por contato.|
+bicho-ovo|bicho|Diga um animal que não é ave e põe ovo|Réptil, peixe, inseto, anfíbio, aracnídeo ou outro que bote ovo.|
+bicho-a|bicho|Diga um animal que começa com A|Nome comum do animal em português.|r=starts:a
+bicho-c|bicho|Diga um animal que começa com C|Nome comum do animal em português.|r=starts:c
+bicho-p|bicho|Diga um animal que começa com P|Nome comum do animal em português.|r=starts:p
+bicho-t|bicho|Diga um animal que começa com T|Nome comum do animal em português.|r=starts:t
+bicho-4|bicho|Diga um animal com até cinco letras|Nome comum em português, contando as letras.|r=maxlen:5
+bicho-o|bicho|Diga um animal que termina em O|Nome comum do animal em português.|r=ends:o
+filhote|bicho|Diga um coletivo ou grupo de animais|A palavra para um grupo de bichos, como a de peixes ou a de abelhas.|
+som-bicho|bicho|Diga um verbo que é som de bicho|O verbo do som que o animal faz, no infinitivo.|
+macaco|bicho|Diga um primata|Macaco, símio ou parente, com nome comum.|
+felino|bicho|Diga um felino ou canino selvagem|Espécie selvagem das famílias do gato e do cachorro.|
+aranha|bicho|Diga uma parte do corpo de bicho que gente não tem|Estrutura do corpo de animal que não existe no ser humano.|
+desenho-cachorro|tv|Diga um cachorro famoso da ficção|De desenho, filme, quadrinho, livro, série ou jogo.|f
+bicho-ficcao|tv|Diga um bicho famoso de desenho ou filme, sem ser cachorro|Animal com nome próprio em desenho, filme, quadrinho ou série.|f
+flor|natureza|Diga uma flor|Planta conhecida pela flor.|
+arvore|natureza|Diga uma árvore|Nome de árvore, frutífera ou não.|
+planta-casa|natureza|Diga uma planta que se tem em casa|Planta de vaso, de jardim ou de horta caseira.|
+planta-remedio|natureza|Diga uma planta usada como remédio caseiro|Planta de uso medicinal popular no Brasil.|
+rio|brasil|Diga um rio do Brasil|Rio que passa por território brasileiro.|
+rio-mundo|mundo|Diga um rio de fora do Brasil|Rio que não passa pelo Brasil.|
+montanha|mundo|Diga uma montanha, pico, serra ou cordilheira|Formação de relevo com nome próprio, do Brasil ou de fora.|
+vulcao|natureza|Diga uma coisa que se vê no céu|Astro, fenômeno, bicho ou objeto que aparece no céu.|
+ilha|mundo|Diga uma ilha ou arquipélago|Ilha com nome próprio, do Brasil ou de fora. Vale país que é ilha.|
+praia|brasil|Diga uma praia brasileira|Praia com nome próprio no Brasil.|
+mar|mundo|Diga um mar, oceano, golfo ou baía|Porção de mar com nome próprio.|
+deserto|mundo|Diga um deserto, vulcão ou floresta com nome próprio|Lugar natural com nome próprio, de qualquer país.|
+parque-br|brasil|Diga um parque ou atração natural do Brasil|Parque, cachoeira, chapada, gruta, lagoa ou monumento natural.|
+pedra|natureza|Diga uma pedra preciosa ou um mineral|Gema, rocha ou mineral com nome.|
+metal|ciencia|Diga um elemento químico|Elemento da tabela periódica. Vale o símbolo.|
+gas|ciencia|Diga um metal ou liga de metal|Metal puro ou liga.|
+clima|natureza|Diga um fenômeno do tempo ou da natureza|Fenômeno natural, do comum ao desastre.|
+planeta|ciencia|Diga um astro com nome próprio|Planeta, lua, estrela, cometa, asteroide ou planeta-anão.|
+constelacao|ciencia|Diga uma constelação ou um signo|Constelação oficial, do zodíaco ou não. Vale signo chinês.|
+osso|corpo|Diga um osso do corpo humano|Nome atual ou antigo de osso humano.|
+orgao|corpo|Diga um órgão ou uma parte de dentro do corpo|O que fica dentro do corpo humano, sem contar osso.|
+corpo-fora|corpo|Diga uma parte do corpo que se vê por fora|Parte externa do corpo humano, nome comum ou popular.|
+musculo|corpo|Diga um músculo do corpo|Músculo humano com nome próprio.|
+doenca|corpo|Diga uma doença|Doença, física ou mental, com nome comum ou médico.|
+sintoma|corpo|Diga um sintoma ou mal-estar|O que a pessoa sente quando não está bem.|
+remedio|corpo|Diga um remédio|Marca ou princípio ativo vendido no Brasil.|
+vacina|corpo|Diga uma especialidade médica|Área ou nome do médico que cuida dela.|
+vitamina|corpo|Diga uma vitamina, um hormônio ou um nutriente|Substância de que o corpo precisa ou que ele produz.|
+exame|corpo|Diga um exame ou procedimento médico|Exame, cirurgia ou procedimento feito em pessoas.|
+fobia|corpo|Diga uma fobia pelo nome técnico|O nome que termina em fobia e tem significado conhecido.|
+coisa-hospital|corpo|Diga uma coisa que se encontra num hospital|Objeto, lugar, equipamento ou profissional.|

@@ -1,0 +1,105 @@
+cidade-br|brasil|Diga uma cidade brasileira que não é capital|Município do Brasil. Brasília e capitais de estado não valem.|city
+cidade-mg|brasil|Diga uma cidade de Minas Gerais|Município de Minas Gerais.|city=MG
+cidade-sp|brasil|Diga uma cidade do estado de São Paulo|Município paulista.|city=SP
+cidade-rj|brasil|Diga uma cidade do estado do Rio de Janeiro|Município fluminense.|city=RJ
+cidade-ba|brasil|Diga uma cidade da Bahia|Município baiano.|city=BA
+cidade-pr|brasil|Diga uma cidade da região Sul|Município do Paraná, de Santa Catarina ou do Rio Grande do Sul.|city=PR,SC,RS
+cidade-ne|brasil|Diga uma cidade do Nordeste que não é capital|Município de algum dos nove estados do Nordeste, menos as capitais.|city=BA,SE,AL,PE,PB,RN,CE,PI,MA
+cidade-no|brasil|Diga uma cidade do Norte ou do Centro-Oeste|Município de algum estado das duas regiões. Vale capital.|city=AC,AM,RR,RO,PA,AP,TO,MT,MS,GO,DF
+cidade-santo|brasil|Diga uma cidade brasileira com nome de santo ou santa|Município que começa com São, Santo ou Santa.|city;r=saint
+cidade-a|brasil|Diga uma cidade brasileira que começa com A|Município do Brasil.|city;r=starts:a
+cidade-c|brasil|Diga uma cidade brasileira que começa com C|Município do Brasil. Vale capital.|city;r=starts:c
+cidade-j|brasil|Diga uma cidade brasileira que começa com J|Município do Brasil. Vale capital.|city;r=starts:j
+cidade-m|brasil|Diga uma cidade brasileira que começa com M|Município do Brasil. Vale capital.|city;r=starts:m
+cidade-p|brasil|Diga uma cidade brasileira que começa com P|Município do Brasil. Vale capital.|city;r=starts:p
+cidade-i|brasil|Diga uma cidade brasileira que começa com I|Município do Brasil.|city;r=starts:i
+cidade-opolis|brasil|Diga uma cidade brasileira que termina em "polis"|Município do Brasil. Vale capital.|city;r=ends:polis
+cidade-fim-o|brasil|Diga uma cidade brasileira que termina em O|Município do Brasil. Vale capital.|city;r=ends:o
+bairro|brasil|Diga um bairro famoso de cidade brasileira|Bairro ou favela com nome conhecido fora da própria cidade.|
+ponto-tur|brasil|Diga um ponto turístico brasileiro|Monumento, construção, praça ou lugar visitado no Brasil.|
+gentilico|brasil|Diga como se chama quem nasce em algum lugar do Brasil|Gentílico de estado, cidade ou região. Vale o popular, como o de quem nasce em Natal.|
+tradicao|brasil|Diga uma festa ou tradição brasileira|Festa, dança dramática, celebração ou costume popular do Brasil.|
+folclore|brasil|Diga um personagem do folclore brasileiro|Ser, assombração ou figura de lenda contada no Brasil.|
+danca|musica|Diga uma dança ou um ritmo brasileiro|Dança ou gênero musical nascido ou criado no Brasil.|
+danca-mundo|musica|Diga um estilo de dança|Dança com nome, de qualquer lugar.|
+povo-indigena|brasil|Diga um povo indígena do Brasil|Povo ou etnia, atual ou histórica, que vive ou viveu aqui.|
+palavra-tupi|lingua|Diga uma palavra de origem indígena|Palavra do português que veio do tupi ou de outra língua indígena.|
+palavra-africa|lingua|Diga uma palavra de origem africana|Palavra do português do Brasil que veio de língua africana.|
+palavra-ingles|lingua|Diga uma palavra em inglês que brasileiro usa no dia a dia|Palavra usada em português, escrita como em inglês.|
+giria|giria|Diga uma gíria brasileira|Palavra ou expressão curta de gíria, de hoje ou de antigamente.|
+giria-velha|giria|Diga uma gíria antiga, do tempo dos seus pais ou avós|Gíria que caiu ou está caindo em desuso.|
+giria-net|giria|Diga uma abreviação ou expressão da internet|Sigla, abreviação ou gíria usada em mensagem e rede social no Brasil.|
+giria-dinheiro|giria|Diga um jeito popular de falar dinheiro|Gíria ou apelido para dinheiro ou para uma quantia.|
+giria-bebado|giria|Diga um jeito de dizer que alguém está bêbado|Palavra ou expressão popular.|
+giria-morrer|giria|Diga um jeito de dizer que alguém morreu|Palavra ou expressão, séria ou engraçada.|
+giria-bonito|giria|Diga uma palavra para elogiar alguém bonito|Adjetivo ou gíria de elogio à aparência.|
+giria-bobo|giria|Diga um xingamento leve, desses que dá para falar na escola|Ofensa sem palavrão e sem preconceito.|
+giria-legal|giria|Diga um jeito de dizer que uma coisa é muito boa|Palavra ou gíria de aprovação, de qualquer época.|
+giria-cansado|giria|Diga um jeito de dizer que está cansado ou com sono|Palavra ou expressão popular.|
+giria-confusao|giria|Diga uma palavra para confusão ou briga|Palavra ou gíria para bagunça, tumulto ou briga.|
+giria-pouco|giria|Diga um jeito de dizer "muito" ou "um monte"|Palavra ou expressão popular de grande quantidade.|
+giria-embora|giria|Diga um jeito de dizer "ir embora"|Verbo ou expressão popular.|
+giria-namorar|giria|Diga um jeito de falar que duas pessoas estão se paquerando ou namorando|Verbo, gíria ou expressão de paquera, namoro ou beijo.|
+giria-amigo|giria|Diga um jeito de chamar um amigo|Palavra ou gíria que se usa no lugar do nome.|
+giria-crianca|giria|Diga um jeito de chamar criança|Palavra, gíria ou regionalismo para criança.|
+apelido-carinho|giria|Diga um apelido carinhoso de casal|O que namorados dizem no lugar do nome.|
+regional-sul|giria|Diga uma gíria ou expressão gaúcha|Palavra ou expressão típica do Rio Grande do Sul.|
+regional-ne|giria|Diga uma gíria ou expressão nordestina|Palavra ou expressão típica de algum estado do Nordeste.|
+regional-mg|giria|Diga uma gíria ou expressão carioca ou paulista|Palavra ou expressão típica do Rio ou de São Paulo.|
+ditado|lingua|Diga um ditado popular|Ditado conhecido no Brasil. Vale escrever só o começo.|
+expressao-corpo|lingua|Diga uma expressão com parte do corpo|Expressão de sentido figurado, como as com pé, mão ou cabeça.|
+expressao-bicho|lingua|Diga uma expressão ou ditado que tem bicho no meio|Expressão figurada ou ditado que cita um animal.|
+expressao-comida|lingua|Diga uma expressão que tem comida no meio|Expressão figurada que cita um alimento.|
+interjeicao|lingua|Diga uma interjeição|Palavra ou expressão curta de susto, dor, alegria, nojo ou chamado.|
+saudacao|lingua|Diga um jeito de cumprimentar ou se despedir|Palavra ou expressão de chegada ou de despedida.|
+coletivo|lingua|Diga um substantivo coletivo|Palavra no singular que nomeia um conjunto.|
+idioma|mundo|Diga uma língua falada no mundo|Idioma vivo ou antigo. Dialeto com nome próprio vale.|
+lingua-morta|lingua|Diga um trava-língua, parlenda ou cantiga de roda|Vale o nome ou o começo.|
+nome-homem|nomes|Diga um nome de homem que começa com J|Prenome usado no Brasil.|r=starts:j
+nome-mulher|nomes|Diga um nome de mulher que começa com M|Prenome usado no Brasil.|r=starts:m
+nome-homem-a|nomes|Diga um nome de homem que começa com A|Prenome usado no Brasil.|r=starts:a
+nome-mulher-l|nomes|Diga um nome de mulher que começa com L|Prenome usado no Brasil.|r=starts:l
+nome-mulher-a|nomes|Diga um nome de mulher que não termina em A|Prenome feminino usado no Brasil.|r=notends:a
+nome-homem-r|nomes|Diga um nome de homem que começa com R|Prenome usado no Brasil.|r=starts:r
+nome-velho|nomes|Diga um nome que é tanto de homem quanto de mulher|Prenome ou apelido usado pelos dois.|
+sobrenome|nomes|Diga um sobrenome comum no Brasil|Sobrenome de família brasileira, de qualquer origem.|
+nome-cachorro|nomes|Diga um apelido que vem de um nome|Apelido de nome próprio, como os de José e Francisco.|
+nome-flor|nomes|Diga um nome de pessoa que também é outra coisa|Prenome que é flor, pedra, cor, bicho, mês, lugar ou objeto.|
+nome-pet|nomes|Diga um nome comum de cachorro ou gato|Nome que brasileiro costuma dar para bicho de estimação.|
+pais-a|mundo|Diga um país que termina em A|País reconhecido, com o nome usado no Brasil.|r=ends:a
+pais-i|mundo|Diga um país que começa com I ou com L|País reconhecido, com o nome usado no Brasil.|r=starts:i/l
+pais-c|mundo|Diga um país que começa com C ou com S|País reconhecido, com o nome usado no Brasil.|r=starts:c/s
+pais-o|mundo|Diga um país que não termina em A nem em O|País reconhecido, com o nome usado no Brasil.|r=notends:a/o
+pais-africa|mundo|Diga um país da África|País reconhecido do continente africano.|
+pais-asia|mundo|Diga um país da Ásia|País reconhecido com território na Ásia.|
+pais-europa|mundo|Diga um país da Europa|País reconhecido com território na Europa.|
+pais-america|mundo|Diga um país das Américas|País independente das três Américas, inclusive o Caribe.|
+pais-pequeno|mundo|Diga um país com menos de cinco milhões de habitantes|País reconhecido, em qualquer continente.|
+pais-ilha|mundo|Diga um país que não tem saída para o mar ou que é ilha|País cercado de terra ou formado só por ilhas.|
+pais-lingua|mundo|Diga um país onde não se fala nem inglês nem espanhol como língua oficial|País reconhecido. O critério é a língua oficial nacional.|
+capital|mundo|Diga uma capital de país|Capital de país, com o nome usado no Brasil.|
+cidade-mundo|mundo|Diga uma cidade de fora do Brasil que não é capital|Cidade estrangeira que não é capital do país dela.|f
+cidade-eua|mundo|Diga uma cidade dos Estados Unidos|Cidade americana.|f
+estado-eua|mundo|Diga um estado americano|Um dos estados dos Estados Unidos.|f
+cidade-europa|mundo|Diga uma cidade da Itália, de Portugal ou da Espanha|Cidade de qualquer um dos três países. Vale capital.|f
+monumento|mundo|Diga um monumento ou construção famosa de fora do Brasil|Construção, estátua, templo, torre, ponte ou ruína.|f
+moeda|mundo|Diga uma moeda de algum país|Moeda atual ou extinta, inclusive as antigas do Brasil.|
+bandeira|mundo|Diga um país que tem vermelho na bandeira|País reconhecido com vermelho na bandeira nacional.|
+guerra|historia|Diga uma guerra, revolta ou revolução|Conflito com nome próprio, do Brasil ou de fora.|
+presidente|historia|Diga um presidente do Brasil|Quem ocupou a presidência, inclusive interino e regente militar.|
+presidente-eua|historia|Diga um líder ou governante famoso de outro país|Presidente, rei, rainha, ditador, primeiro-ministro ou imperador.|f
+historia-br|historia|Diga um personagem da história do Brasil|Pessoa real que entrou nos livros de história brasileira.|
+rei|historia|Diga um rei, rainha ou imperador|Monarca real, de qualquer época. Personagem inventado não vale.|f
+povo-antigo|historia|Diga um povo ou civilização antiga|Povo, império ou civilização da Antiguidade ou da Idade Média.|
+navegador|historia|Diga um explorador, navegador ou astronauta|Pessoa real que ficou conhecida por explorar.|f
+invencao|historia|Diga um inventor ou cientista|Pessoa real da ciência ou da invenção, de qualquer país.|f
+filosofo|historia|Diga um filósofo ou pensador|Pessoa real conhecida pelas ideias.|f
+mito-grego|historia|Diga um deus ou deusa da mitologia|Divindade de qualquer mitologia antiga.|f
+mito-criatura|historia|Diga uma criatura ou monstro de lenda|Ser imaginário de mitologia, folclore ou conto, de qualquer país.|
+heroi-mito|historia|Diga um orixá, santo ou santa|Santo católico ou orixá cultuado no Brasil.|
+religiao|mundo|Diga uma religião, igreja ou filosofia religiosa|Religião, denominação ou doutrina.|
+feriado|cotidiano|Diga uma data comemorativa|Feriado ou dia especial comemorado no Brasil.|
+simbolo|brasil|Diga uma empresa brasileira|Empresa ou marca nascida no Brasil, ativa ou extinta.|
+banco|cotidiano|Diga um banco ou empresa de cartão ou pagamento|Instituição que atende ou atendeu no Brasil.|
+loja|cotidiano|Diga uma loja ou rede de varejo|Rede que vende ou vendeu no Brasil, física ou na internet.|
+supermercado|cotidiano|Diga uma marca de produto de limpeza ou de higiene|Marca vendida no Brasil, hoje ou no passado.|

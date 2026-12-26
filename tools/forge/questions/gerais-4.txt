@@ -1,0 +1,112 @@
+novela|tv|Diga uma novela brasileira|Novela de qualquer emissora, estreada até 2025.|
+novela-mexicana|tv|Diga uma novela infantil, mexicana ou de fora que passou no Brasil|Novela estrangeira ou infantil exibida na TV brasileira.|
+personagem-novela|tv|Diga um personagem de novela brasileira|Personagem com nome ou apelido conhecido.|
+vilao|tv|Diga um vilão ou vilã da ficção|De novela, filme, desenho, livro ou quadrinho.|f
+ator-br|tv|Diga um ator ou atriz do Brasil|Pessoa real conhecida por atuar.|
+ator-mundo|cinema|Diga um ator ou atriz estrangeiro|Pessoa real conhecida por atuar, de fora do Brasil.|f
+apresentador|tv|Diga um apresentador de TV brasileiro|Homem ou mulher que apresenta ou apresentou programa.|
+humorista|tv|Diga um humorista ou comediante brasileiro|Pessoa real, de qualquer época. Vale grupo.|
+jornalista|tv|Diga um jornalista, repórter ou narrador brasileiro|Pessoa real de TV, rádio, jornal ou internet.|
+programa-tv|tv|Diga um programa de TV brasileiro|Programa que não é novela, de qualquer época.|
+humor-tv|tv|Diga um programa ou grupo de humor brasileiro|De TV, teatro, rádio ou internet.|
+emissora|tv|Diga um canal de TV ou uma rádio|Canal aberto, fechado ou rádio com nome conhecido no Brasil.|
+reality|tv|Diga um reality show ou programa de auditório|Exibido no Brasil, nacional ou de fora.|
+desenho|tv|Diga um desenho animado|Série animada de TV exibida no Brasil. Anime também vale.|f
+personagem-desenho|tv|Diga um personagem de desenho animado|Personagem com nome, de série animada.|f
+monica|livro|Diga um personagem da Turma da Mônica|De qualquer núcleo criado por Mauricio de Sousa.|
+chaves|tv|Diga um personagem, ator ou coisa de Chaves e Chapolin|Personagem, episódio, bordão, objeto ou ator das séries.|
+disney|cinema|Diga um filme da Disney ou da Pixar|Animação ou filme com atores dos dois estúdios.|f
+personagem-disney|cinema|Diga um personagem da Disney ou da Pixar|Personagem com nome, de filme ou quadrinho.|f
+filme-br|cinema|Diga um filme brasileiro|Longa-metragem nacional estreado até 2025.|
+filme|cinema|Diga um filme estrangeiro que não é animação|Longa com atores, pelo título usado no Brasil.|f
+filme-animacao|cinema|Diga uma animação de cinema que não é da Disney nem da Pixar|Longa animado, pelo título usado no Brasil.|f
+filme-terror|cinema|Diga um filme de terror ou suspense|Longa do gênero, pelo título usado no Brasil.|f
+filme-palavra|cinema|Diga um filme que tem número, cor ou nome de bicho no título|Título usado no Brasil. Vale nacional.|f
+filme-serie|cinema|Diga uma franquia ou saga de cinema|Série de três ou mais filmes.|f
+diretor|cinema|Diga um diretor ou diretora de cinema|Pessoa real, do Brasil ou de fora.|f
+heroi|cinema|Diga um super-herói ou super-heroína|De quadrinho, filme, série ou desenho.|f
+serie|tv|Diga uma série de TV ou streaming|Série com atores, de qualquer país, exibida no Brasil.|f
+sitcom|tv|Diga um personagem de série|Personagem de série com atores, de qualquer país.|f
+bordao|tv|Diga um bordão ou frase famosa da TV brasileira|Frase dita por personagem, apresentador, narrador ou comercial.|
+meme|tv|Diga um meme brasileiro|Frase, vídeo ou pessoa que virou meme no Brasil.|
+youtuber|tv|Diga um youtuber, streamer ou influenciador brasileiro|Pessoa ou canal conhecido na internet.|
+rede-social|tecnologia|Diga uma rede social, site ou aplicativo|Serviço de internet usado no Brasil, atual ou extinto.|f
+tecnologia-emp|tecnologia|Diga uma empresa de tecnologia|Fabricante, site ou empresa de software.|f
+computador|tecnologia|Diga uma parte ou acessório de computador|Peça, periférico ou acessório.|
+programa-pc|tecnologia|Diga um programa de computador|Software ou sistema com nome próprio, atual ou extinto.|f
+linguagem-prog|tecnologia|Diga uma palavra de informática|Termo de computador ou de internet.|
+celular|tecnologia|Diga uma marca de celular, eletrônico ou eletrodoméstico|Marca vendida no Brasil, atual ou extinta.|f
+operadora|tecnologia|Diga uma coisa que se faz com o celular|Ação ou função do aparelho.|
+invencao-coisa|tecnologia|Diga uma invenção que mudou o mundo|Objeto, máquina ou técnica inventada.|
+cantor|musica|Diga um cantor brasileiro|Homem, artista solo ou de banda, pelo nome artístico.|
+cantora|musica|Diga uma cantora brasileira|Mulher, artista solo ou de banda, pelo nome artístico.|
+banda-br|musica|Diga uma banda ou grupo musical brasileiro|Banda, grupo ou conjunto de qualquer estilo. Dupla sertaneja não vale.|
+dupla|musica|Diga uma dupla sertaneja|Dupla de qualquer época.|
+sertanejo|musica|Diga um cantor ou cantora de sertanejo, forró ou piseiro|Artista solo, dupla ou banda desses estilos.|
+samba|musica|Diga um artista de samba, pagode ou axé|Cantor, cantora, compositor ou grupo.|
+mpb|musica|Diga um artista de MPB, bossa nova ou rock brasileiro|Cantor, cantora, compositor ou banda.|
+funk|musica|Diga um artista de funk, rap ou trap brasileiro|MC, DJ, rapper ou grupo.|
+musica-br|musica|Diga o nome de uma música brasileira|Título de canção gravada por artista brasileiro.|
+musica-crianca|musica|Diga uma música de criança|Cantiga, tema infantil ou canção de artista infantil.|
+musica-carnaval|musica|Diga uma marchinha, samba-enredo ou música de festa|Canção de carnaval, de festa junina ou de Natal cantada no Brasil.|
+cantor-mundo|musica|Diga um cantor ou cantora estrangeiro|Artista solo de fora do Brasil.|f
+banda-mundo|musica|Diga uma banda ou grupo estrangeiro|Banda, grupo ou dupla de fora do Brasil.|f
+musica-mundo|musica|Diga uma música estrangeira|Título de canção de artista de fora do Brasil.|f
+genero|musica|Diga um gênero musical|Estilo de música, do Brasil ou de fora.|
+instrumento|musica|Diga um instrumento musical|Instrumento de qualquer tipo ou país.|
+instrumento-perc|musica|Diga um instrumento que se bate, se sacode ou se sopra|Instrumento de percussão ou de sopro.|
+compositor|musica|Diga um compositor ou músico de música clássica|Compositor, maestro ou instrumentista de concerto.|f
+musica-termo|musica|Diga um termo de música|Nota, sinal, parte da canção, voz ou conceito.|
+escritor-br|livro|Diga um escritor ou escritora do Brasil|Romancista, poeta, cronista ou autor de qualquer gênero.|
+escritor-mundo|livro|Diga um escritor ou escritora estrangeiro|Autor de livros de fora do Brasil.|f
+livro-br|livro|Diga um livro brasileiro|Obra literária de autor brasileiro.|
+livro-mundo|livro|Diga um livro estrangeiro|Obra literária de autor de fora, pelo título usado no Brasil.|f
+personagem-livro|livro|Diga um personagem de livro|Personagem de obra literária, daqui ou de fora.|f
+conto-fada|livro|Diga um conto de fadas, fábula ou história infantil|Título de história tradicional ou clássica para criança.|
+personagem-conto|livro|Diga um personagem de conto de fadas, de fábula ou do Sítio do Picapau Amarelo|Personagem de história infantil tradicional.|
+quadrinho|livro|Diga um gibi, tirinha ou história em quadrinhos|Título ou personagem que dá nome à revista.|f
+revista|livro|Diga um jornal ou revista do Brasil|Publicação impressa ou digital, atual ou extinta.|
+genero-livro|livro|Diga um tipo de texto ou gênero literário|Gênero ou formato de texto.|
+jogo-video|jogos|Diga um videogame, pelo nome do jogo|Jogo eletrônico de qualquer plataforma.|f
+personagem-jogo|jogos|Diga um personagem de videogame|Personagem com nome, de jogo eletrônico.|f
+console|jogos|Diga um aparelho de videogame|Console de mesa, portátil ou micro usado para jogar.|f
+pokemon|jogos|Diga um Pokémon|Qualquer espécie, de qualquer geração.|f
+palavra-3a|palavra|Diga uma palavra com exatamente três letras A|Palavra do dicionário, com acento ou sem. Vale plural e verbo conjugado.|x;r=count:a=3
+palavra-ao|palavra|Diga uma palavra de cinco letras que termina em "ão"|Palavra do dicionário. Nome próprio não vale.|x;r=len:5+ends:ao
+palavra-z|palavra|Diga uma palavra que começa com Z|Palavra do dicionário. Nome próprio não vale.|x;r=starts:z
+palavra-x|palavra|Diga uma palavra que começa com X|Palavra do dicionário. Nome próprio não vale.|x;r=starts:x
+palavra-j|palavra|Diga uma palavra que tem X no meio|A letra X não pode ser a primeira nem a última. Nome próprio não vale.|x;r=inner:x
+palavra-lh|palavra|Diga uma palavra com LH|Palavra do dicionário. Nome próprio não vale.|x;r=has:lh
+palavra-nh|palavra|Diga uma palavra que termina em "inho" ou "inha" sem ser diminutivo|Palavra com sentido próprio, não o diminutivo de outra.|r=ends:inho/inha
+palavra-rr|palavra|Diga uma palavra com SS|Palavra do dicionário. Nome próprio não vale.|x;r=has:ss
+palavra-5vogais|palavra|Diga uma palavra com quatro vogais diferentes ou mais|Conta A, E, I, O e U escritas, com acento ou sem.|x;r=vowels:4
+palavra-mesma|palavra|Diga uma palavra que começa e termina com a mesma letra|Palavra do dicionário com três letras ou mais.|x;r=sameends
+palavra-palindromo|palavra|Diga uma palavra de três letras|Palavra do dicionário. Sigla e nome próprio não valem.|x;r=len:3
+palavra-oxitona|palavra|Diga uma palavra com acento circunflexo|Palavra do dicionário escrita com â, ê ou ô.|x;r=accent:^
+palavra-til|palavra|Diga uma palavra proparoxítona|A sílaba forte é a antepenúltima. Todas levam acento.|x;r=proparox
+palavra-cedilha|palavra|Diga uma palavra com Ç|Palavra do dicionário. Nome próprio não vale.|x;r=raw:ç
+palavra-guarda|palavra|Diga uma palavra composta com hífen|Palavra composta que se escreve com hífen, como as que começam com guarda.|r=hyphen
+palavra-longa|palavra|Diga uma palavra com doze letras ou mais|Palavra do dicionário. Vale plural e verbo conjugado.|x;r=minlen:12
+palavra-mente|palavra|Diga uma palavra que termina em "agem"|Palavra do dicionário. Nome próprio não vale.|x;r=ends:agem
+palavra-eza|palavra|Diga uma palavra que termina em "ez" ou "eza"|Palavra do dicionário. Nome próprio não vale.|x;r=ends:ez/eza
+palavra-ch|palavra|Diga uma palavra que começa com CH|Palavra do dicionário. Nome próprio não vale.|x;r=starts:ch
+palavra-pro|palavra|Diga uma palavra que começa com "des"|Palavra do dicionário. Nome próprio não vale.|x;r=starts:des
+palavra-u|palavra|Diga uma palavra que termina em U|Palavra do dicionário. Nome próprio não vale.|x;r=ends:u
+palavra-sem-a|palavra|Diga uma palavra de quatro letras sem A nem O|Palavra do dicionário. Nome próprio não vale.|x;r=len:4+without:ao
+verbo-ir|palavra|Diga um verbo terminado em "ir" ou "or"|Verbo no infinitivo.|x;r=ends:ir/or
+verbo-cozinha|palavra|Diga um verbo que se faz na cozinha|Verbo no infinitivo, de preparo ou de arrumação.|
+verbo-boca|palavra|Diga um verbo que se faz com a boca|Verbo no infinitivo.|
+verbo-mao|palavra|Diga um verbo que se faz com a mão|Verbo no infinitivo.|
+verbo-andar|palavra|Diga um verbo de se mexer ou sair do lugar|Verbo no infinitivo, de movimento.|
+adjetivo-gosto|palavra|Diga uma palavra para descrever comida|Adjetivo de gosto, textura, cheiro ou aparência.|
+adjetivo-pessoa|palavra|Diga uma qualidade de uma pessoa|Adjetivo ou substantivo de qualidade boa.|
+defeito|palavra|Diga um defeito de uma pessoa|Adjetivo ou substantivo de defeito de comportamento.|
+sentimento|palavra|Diga um sentimento|Substantivo de sentimento ou emoção.|
+barulho|palavra|Diga uma onomatopeia|Palavra que imita som, como as de gibi.|
+medo|cotidiano|Diga um medo comum|Coisa, bicho, lugar ou situação de que gente tem medo.|
+desculpa|cotidiano|Diga uma tarefa de casa|Serviço doméstico.|
+parente|cotidiano|Diga um parente|Palavra de parentesco, por sangue ou casamento.|
+hobby|cotidiano|Diga um passatempo|Atividade que se faz por gosto.|
+lugar-cidade|cotidiano|Diga um lugar para passear na cidade|Tipo de lugar, não o nome dele.|
+faz-ferias|cotidiano|Diga uma coisa que dá azar ou dá sorte|Superstição, objeto ou número da crença popular.|
+espera|cotidiano|Diga uma coisa que vem em par|Coisa que se usa, se vende ou existe de duas em duas.|

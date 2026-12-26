@@ -1,0 +1,10 @@
+{
+ "id": "gerais",
+ "name": "Gerais",
+ "line": "Um pouco de tudo, do que está na geladeira ao que caiu na prova.",
+ "order": 0,
+ "decor": {
+  "accent": "#ffcf3f",
+  "props": []
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "id": "anime",
+ "name": "Anime",
+ "line": "Da TV aberta de manhã ao que só passa de madrugada, legendado.",
+ "order": 2,
+ "decor": {
+  "accent": "#ff8fb0",
+  "props": [
+   "sword",
+   "star",
+   "mask"
+  ]
+ }
+}

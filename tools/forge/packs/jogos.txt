@@ -1,0 +1,62 @@
+jog-fliper|jogo|Diga um jogo de fliperama|Jogo lançado em máquina de fliperama.|f
+jog-snes|jogo|Diga um jogo de Super Nintendo ou de Mega Drive|Lançado oficialmente em um dos dois.|f
+jog-nes|jogo|Diga um jogo de Atari, Nintendinho ou Master System|Lançado oficialmente em um dos três.|f
+jog-ps1|jogo|Diga um jogo de PlayStation 1 ou Nintendo 64|Lançado oficialmente em um dos dois.|f
+jog-ps2|jogo|Diga um jogo de PlayStation 2|Lançado oficialmente para o console.|f
+jog-ps3|jogo|Diga um jogo de PlayStation 3 ou Xbox 360|Lançado oficialmente em um dos dois.|f
+jog-ps4|jogo|Diga um jogo que saiu de 2013 para cá|Lançado de 2013 a 2025, em qualquer plataforma.|f
+jog-portatil|jogo|Diga um jogo de Game Boy, DS, 3DS ou PSP|Lançado oficialmente em portátil da Nintendo ou da Sony.|f
+jog-nintendo|jogo|Diga um jogo da Nintendo|Publicado pela Nintendo, para qualquer aparelho dela.|f
+jog-sony|jogo|Diga um jogo exclusivo ou famoso da Sony|Publicado pela Sony PlayStation.|f
+jog-pc|jogo|Diga um jogo de computador|Jogo que nasceu ou ficou famoso no PC.|f
+jog-lan|jogo|Diga um jogo de lan house|Jogado em lan house brasileira dos anos 2000.|f
+jog-mobile|jogo|Diga um jogo de celular|Do jogo da cobrinha aos de hoje.|f
+jog-navegador|jogo|Diga um jogo de navegador, de rede social ou de site de joguinho|Jogo em Flash, do Orkut, do Facebook ou de navegador.|f
+jog-tiro|genero|Diga um jogo de tiro|Primeira ou terceira pessoa, ou de nave.|f
+jog-luta|genero|Diga um jogo de luta ou de briga de rua|Um contra um ou de andar e bater.|f
+jog-corrida|genero|Diga um jogo de corrida|De carro, kart, moto ou outro veículo.|f
+jog-esporte|genero|Diga um jogo de esporte|Qualquer modalidade.|f
+jog-rpg|genero|Diga um RPG|De turno, de ação, de mesa adaptado ou online.|f
+jog-plataforma|genero|Diga um jogo de plataforma ou de pular|Em 2D ou 3D.|f
+jog-terror|genero|Diga um jogo de terror ou sobrevivência|Com medo, zumbi ou sobrevivência como tema.|f
+jog-estrategia|genero|Diga um jogo de estratégia, simulação ou construção|Inclui gerência, cidade, fazenda e vida.|f
+jog-puzzle|genero|Diga um jogo de quebra-cabeça ou de ritmo|Raciocínio, blocos, música ou dança.|f
+jog-indie|genero|Diga um jogo indie|Feito por estúdio pequeno ou independente.|f
+jog-mundo|genero|Diga um jogo de mundo aberto|Mapa livre para explorar.|f
+jog-online|genero|Diga um jogo online de várias pessoas|MMO, MOBA, battle royale ou competitivo.|f
+jog-brasil|genero|Diga um jogo brasileiro ou que se passa no Brasil|Feito aqui, adaptado aqui ou com fase brasileira.|f
+jog-coop|genero|Diga um jogo para jogar junto no sofá|Com dois ou mais jogadores na mesma tela.|f
+jog-dificil|genero|Diga um jogo famoso por ser difícil|Com reputação de difícil.|f
+jog-franquia|jogo|Diga uma série de jogos com três jogos ou mais|Nome da franquia.|f
+jog-mario|personagem|Diga um personagem do universo do Mario|Aliado, inimigo ou chefe de qualquer jogo.|f
+jog-sonic|personagem|Diga um personagem de Sonic, Crash ou Mega Man|De qualquer jogo das três séries.|f
+jog-sf|personagem|Diga um lutador de Street Fighter|De qualquer jogo da série.|f
+jog-mk|personagem|Diga um lutador de Mortal Kombat|De qualquer jogo da série.|f
+jog-kof|personagem|Diga um lutador de The King of Fighters ou de Tekken|De qualquer jogo das duas séries.|f
+jog-gta|personagem|Diga um personagem, cidade ou coisa de GTA|De qualquer jogo da série.|f
+jog-re|personagem|Diga um personagem ou monstro de Resident Evil|De qualquer jogo da série.|f
+jog-zelda|personagem|Diga um personagem, item ou lugar de Zelda|De qualquer jogo da série.|f
+jog-lol|personagem|Diga um campeão de League of Legends|Campeão jogável.|f
+jog-mine|personagem|Diga uma coisa de Minecraft|Bloco, criatura, item, lugar ou modo.|f
+jog-gow|personagem|Diga um personagem de God of War, The Last of Us ou Uncharted|De qualquer jogo das três séries.|f
+jog-mulher|personagem|Diga uma personagem feminina de videogame|Jogável ou não.|f
+jog-protag|personagem|Diga um protagonista de videogame|Personagem principal de algum jogo.|f
+jog-chefe|personagem|Diga um chefão ou vilão de videogame|Chefe ou antagonista com nome.|f
+jog-inimigo|personagem|Diga um inimigo comum ou monstro de videogame|Tipo de inimigo com nome.|f
+jog-parceiro|personagem|Diga um ajudante, bicho ou parceiro de personagem de videogame|Com nome próprio.|f
+jog-poke-ini|personagem|Diga um Pokémon inicial, lendário ou uma evolução deles|Inclui míticos.|f
+jog-arma|coisa|Diga uma arma de videogame|Com nome próprio ou tipo marcante, inclusive as reais de jogo de tiro.|f
+jog-item|coisa|Diga um item ou poder que se pega em jogo|Moeda, cura, melhoria ou poder.|f
+jog-fase|coisa|Diga uma fase, mapa ou lugar de videogame|Com nome próprio.|f
+jog-golpe|coisa|Diga um golpe, magia ou código famoso de videogame|Com nome, comando ou código conhecido.|f
+jog-veiculo|coisa|Diga um veículo, nave ou montaria de videogame|Com nome ou de tipo marcante.|f
+jog-console|aparelho|Diga um videogame que não é PlayStation nem Xbox|Console, portátil, clone ou micro.|f
+jog-acessorio|aparelho|Diga um acessório ou uma peça de videogame|Controle, cartão, cabo, pistola e outros.|f
+jog-empresa|empresa|Diga uma empresa de videogame|Produtora, publicadora ou fabricante, atual ou extinta.|f
+jog-criador|empresa|Diga um criador, dublador, streamer ou jogador profissional de videogame|Pessoa real.|f
+jog-genero|cultura|Diga um gênero ou tipo de jogo|Gênero, subgênero ou modo.|f
+jog-termo|cultura|Diga uma gíria ou palavra de gamer|Termo usado por quem joga.|f
+jog-tela|cultura|Diga uma coisa que aparece na tela durante o jogo|Elemento de interface ou de menu.|f
+jog-musica|cultura|Diga um jogo com música inesquecível|Conhecido pela trilha ou por um tema.|f
+jog-loja|cultura|Diga uma loja, revista, site, evento ou canal de videogame|Do Brasil ou de fora, atual ou extinto.|f
+jog-filme|cultura|Diga um jogo que virou filme, série ou desenho|Adaptação lançada até 2025.|f

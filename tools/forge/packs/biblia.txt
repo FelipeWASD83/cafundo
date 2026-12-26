@@ -1,0 +1,62 @@
+bib-homem-at|pessoa|Diga um homem do Antigo Testamento|Homem citado pelo nome. Se o livro é deuterocanônico, também vale.|bib
+bib-mulher|pessoa|Diga uma mulher da Bíblia|Citada pelo nome, em qualquer Testamento. Valem as dos deuterocanônicos.|bib
+bib-nt|pessoa|Diga uma pessoa do Novo Testamento|Citada pelo nome do Mateus ao Apocalipse.|bib
+bib-genesis|pessoa|Diga uma pessoa do Gênesis|Citada pelo nome no livro.|bib
+bib-rei|pessoa|Diga um rei, rainha ou governante da Bíblia|De Israel, de Judá ou estrangeiro, inclusive governador romano.|bib
+bib-profeta|pessoa|Diga um profeta ou profetisa|Chamado assim na Bíblia ou autor de livro profético.|bib
+bib-discipulo|pessoa|Diga um seguidor ou amigo de Jesus|Apóstolo, discípulo, discípula ou quem o recebeu, pelo nome.|bib
+bib-paulo|pessoa|Diga uma pessoa ligada a Paulo ou à igreja primitiva|Citada em Atos ou nas cartas.|bib
+bib-exodo|pessoa|Diga uma pessoa da saída do Egito até os juízes|Citada de Êxodo a Rute.|bib
+bib-davi|pessoa|Diga uma pessoa da história de Davi ou de Salomão|Parente, soldado, inimigo, profeta ou servo.|bib
+bib-vilao|pessoa|Diga um vilão ou inimigo do povo de Deus|Pessoa citada pelo nome.|bib
+bib-filho|pessoa|Diga alguém que é filho ou filha de uma pessoa famosa da Bíblia|Filho com nome citado, de pai ou mãe também conhecidos.|bib
+bib-irmaos|pessoa|Diga alguém da Bíblia que tinha irmão ou irmã com nome citado|Qualquer um dos irmãos vale.|bib
+bib-nome-a|pessoa|Diga um nome da Bíblia que começa com A|Pessoa, com o nome da NTLH ou de outra tradução.|bib;r=starts:a
+bib-nome-j|pessoa|Diga um nome da Bíblia que começa com J|Pessoa, com o nome da NTLH ou de outra tradução.|bib;r=starts:j
+bib-nome-m|pessoa|Diga um nome da Bíblia que começa com M|Pessoa, com o nome da NTLH ou de outra tradução.|bib;r=starts:m
+bib-nome-e|pessoa|Diga um nome da Bíblia que começa com E|Pessoa, com o nome da NTLH ou de outra tradução.|bib;r=starts:e
+bib-nome-s|pessoa|Diga um nome da Bíblia que começa com S|Pessoa, com o nome da NTLH ou de outra tradução.|bib;r=starts:s
+bib-nome-z|pessoa|Diga um nome da Bíblia que começa com B, C ou D|Pessoa, com o nome da NTLH ou de outra tradução.|bib;r=starts:b/c/d
+bib-nome-iel|pessoa|Diga um nome da Bíblia que termina em "el" ou "ias"|Pessoa, anjo ou lugar, com o nome de qualquer tradução.|bib;r=ends:el/ias
+bib-usado|pessoa|Diga um nome da Bíblia que se usa no Brasil hoje|Nome de pessoa da Bíblia comum em cartório.|bib
+bib-livro|livro|Diga um livro da Bíblia|Vale a lista católica, com os 73 livros.|bib
+bib-livro-curto|livro|Diga uma pessoa que dá nome a livro da Bíblia ou que recebeu carta|Autor, personagem ou destinatário. Valem os deuterocanônicos.|bib
+bib-lugar|lugar|Diga um lugar da Bíblia|Cidade, região, monte, rio, mar ou país citado.|bib
+bib-cidade|lugar|Diga uma cidade da Bíblia|Cidade ou povoado citado pelo nome.|bib
+bib-natureza|lugar|Diga um monte, rio, mar, vale ou deserto da Bíblia|Lugar natural citado pelo nome.|bib
+bib-reino|lugar|Diga um povo, tribo ou nação da Bíblia|Tribo de Israel, povo vizinho ou império.|bib
+bib-viagem|lugar|Diga um lugar por onde Paulo ou os apóstolos passaram|Citado em Atos ou nas cartas.|bib
+bib-jesus-lugar|lugar|Diga um lugar da vida de Jesus|Onde ele esteve, segundo os Evangelhos.|bib
+bib-construcao|lugar|Diga uma construção ou parte do Templo na Bíblia|Edifício, torre, porta, altar ou cômodo citado.|bib
+bib-bicho|natureza|Diga um bicho citado na Bíblia|Animal real ou criatura, com o nome de qualquer tradução.|bib
+bib-planta|natureza|Diga uma planta, fruta ou árvore da Bíblia|Citada em qualquer tradução brasileira.|bib
+bib-comida|natureza|Diga uma comida ou bebida da Bíblia|Alimento citado no texto.|bib
+bib-pedra|natureza|Diga uma pedra, metal ou material precioso da Bíblia|Citado em qualquer tradução brasileira.|bib
+bib-objeto|objeto|Diga um objeto da Bíblia|Coisa feita por gente que aparece no texto.|bib
+bib-roupa|objeto|Diga uma roupa, tecido ou enfeite da Bíblia|Peça, pano, joia ou perfume citado.|bib
+bib-arma|objeto|Diga uma arma ou coisa de guerra da Bíblia|Arma, armadura ou equipamento, até a figurada.|bib
+bib-instrumento|objeto|Diga um instrumento musical ou uma coisa do culto na Bíblia|Instrumento, móvel ou utensílio do Templo e da Tenda.|bib
+bib-profissao|objeto|Diga uma profissão ou função da Bíblia|Ocupação, cargo ou ofício citado.|bib
+bib-milagre|historia|Diga um milagre da Bíblia|De qualquer Testamento, em poucas palavras.|bib
+bib-milagre-jesus|historia|Diga um milagre de Jesus|Narrado nos Evangelhos, em poucas palavras.|bib
+bib-parabola|historia|Diga uma parábola ou comparação que Jesus contou|Pelo título comum ou pela ideia principal.|bib
+bib-historia|historia|Diga uma história famosa da Bíblia|Episódio conhecido pelo nome ou pela ideia.|bib
+bib-paixao|historia|Diga uma coisa ou pessoa da Semana Santa na Bíblia|Pessoa, objeto, lugar ou momento, da entrada em Jerusalém à ressurreição.|bib
+bib-natal|historia|Diga uma pessoa ou coisa do nascimento de Jesus|Pessoa, lugar, presente, sinal ou visitante dos Evangelhos.|bib
+bib-criacao|historia|Diga uma coisa que aparece na Criação, no Éden ou no Dilúvio|Do primeiro ao nono capítulo do Gênesis.|bib
+bib-praga|historia|Diga um castigo, praga ou desastre da Bíblia|Enviado ou anunciado no texto.|bib
+bib-morte|historia|Diga alguém que morreu de um jeito marcante na Bíblia|Morte narrada, com o nome da pessoa.|bib
+bib-sonho|historia|Diga alguém que teve sonho, visão ou visita de anjo|Pessoa com nome citado. Valem os deuterocanônicos.|bib
+bib-idade|historia|Diga alguém que viveu mais de cem anos na Bíblia|Pessoa com a idade citada no texto.|bib
+bib-anjo|crenca|Diga um anjo, demônio, deus falso ou ser espiritual da Bíblia|Nome ou tipo de ser citado. Valem os deuterocanônicos.|bib
+bib-titulo|crenca|Diga um nome ou título de Deus ou de Jesus|Usado em alguma tradução da Bíblia.|bib
+bib-pecado|crenca|Diga um pecado ou coisa errada que a Bíblia condena|Citado em mandamento, lista ou história.|bib
+bib-virtude|crenca|Diga uma virtude, dom ou fruto do Espírito|Qualidade ou dom citado na Bíblia.|bib
+bib-mandamento|crenca|Diga um mandamento ou ensinamento da Bíblia|Ordem ou conselho conhecido, em poucas palavras.|bib
+bib-frase|crenca|Diga uma frase ou versículo famoso da Bíblia|Vale começo da frase ou a referência.|bib
+bib-expressao|crenca|Diga uma expressão do dia a dia que veio da Bíblia|Expressão usada em português.|bib
+bib-festa|crenca|Diga uma festa, costume ou cerimônia da Bíblia|Festa, sacrifício, rito ou costume do povo.|bib
+bib-numero|historia|Diga alguém ou algo da Bíblia que está sempre com um número|Pessoa, coisa ou grupo ligado a um número conhecido.|bib
+bib-apocalipse|historia|Diga uma coisa ou criatura do Apocalipse ou das visões dos profetas|Ser, objeto ou sinal citado.|bib
+bib-corpo|natureza|Diga uma parte do corpo importante em alguma história da Bíblia|Parte do corpo citada em episódio conhecido.|bib
+bib-salmo|livro|Diga um salmo, cântico ou oração da Bíblia|Número, começo ou nome conhecido.|bib

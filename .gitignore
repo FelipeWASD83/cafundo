@@ -1,0 +1,9 @@
+/target/
+/build/
+/.forge/
+__pycache__/
+*.pyc
+*.log
+.env
+Thumbs.db
+desktop.ini

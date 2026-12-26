@@ -1,0 +1,87 @@
+# Falas do Bolota, uma por linha: ocasião<TAB>fala. Repete só depois de gastar todas daquela ocasião.
+10	Mal sujei a unha.
+10	Essa estava em cima da grama.
+10	Até a galinha sabia.
+10	Certo está. Fundo não está.
+10	Bati na raiz da mandioca e parei.
+10	Resposta de quem quer almoçar cedo.
+10	Isso aí eu cavo dormindo.
+10	Todo mundo respondeu junto com você.
+10	Garantiu o arroz com feijão.
+10	Buraco de plantar cebolinha.
+30	Achei um chinelo, mas só um pé.
+30	Já dá pra esconder o controle remoto.
+30	Passei pelo formigueiro. Elas mandaram oi.
+30	Fundo o bastante pra perder a chave.
+30	Tem gente que pensou nisso no chuveiro.
+30	Aqui embaixo já pega mal o sinal.
+30	Cabe uma piscina de plástico.
+30	Uma moeda! De um dinheiro que não existe mais.
+30	Tá esquentando. A terra, digo.
+60	Opa, um fóssil. Não é parente.
+60	Agora sim, buraco de respeito.
+60	Daqui eu não escuto mais o cachorro do vizinho.
+60	Essa foi do fundo da gaveta.
+60	Quem lembrou disso prestou atenção na aula.
+60	Bonito. Vou até passar um pano no capacete.
+60	Já passei da conta de luz enterrada.
+60	Isso tem cheiro de resposta de tia sabida.
+85	Eu nem sabia que esse chão tinha outro chão.
+85	Aqui a pizza não chega.
+85	Cristal! Ninguém encosta, tá brilhando.
+85	Quase ninguém passou por aqui. Tem eco, eco.
+85	De onde você tirou isso, criatura?
+85	Vou precisar de um casaco e de um diploma.
+85	Que memória é essa? Empresta?
+85	Lá onde Judas perdeu as botas, achei as botas.
+100	Relíquia! Vou pôr na estante e não deixo ninguém pegar.
+100	Pode ligar pra família e contar.
+100	Nem eu acreditei, e eu sou o tatu.
+100	Essa merece moldura.
+100	Para tudo. Tira uma foto.
+100	Isso não é resposta, é herança.
+100	Rolei de alegria. Literalmente.
+100	Quem te ensinou isso merece um abraço.
+15	Brilhou, brilhou... e era pirita.
+15	Todo mundo achou que só ele ia lembrar.
+15	Parecia rara, né? Pareceu pra muita gente.
+15	Ouro de tolo. Já enchi uma gaveta disso.
+15	Escorreguei no caminho dos espertinhos.
+0	Fiquei no escuro.
+0	O pavio foi mais rápido.
+0	Acontece. Eu também esqueço onde enterrei as coisas.
+0	Estava na ponta da língua, eu vi.
+0	Silêncio também é resposta. Só não vale ponto.
+0	Bom, pelo menos eu sentei um pouco.
+rev.4	Cheguei no quintal! Todo mundo disse a mesma.
+rev.4	Óbvio. Lindamente óbvio.
+rev.4	Se fosse pesquisa de rua, ganhava.
+rev.4	Resposta de capa de caderno.
+rev.3	Já escuto a galinha.
+rev.3	Quase a mais óbvia. Quase.
+rev.3	Boa! Só faltou ser mais preguiçoso.
+rev.3	Estou vendo uma luz, e é a boa.
+rev.2	Conhecida, mas não a primeira da fila.
+rev.2	Metade do caminho pra casa.
+rev.2	Pense mais simples. Mais. Isso.
+rev.1	Você pensou demais.
+rev.1	Aqui ser sabido atrapalha.
+rev.1	Lembre: hoje a gente quer o óbvio.
+rev.0	Rara demais! Lá em cima ninguém lembrou.
+rev.0	Linda resposta. Pro outro modo.
+rev.0	Cavei pro lado errado.
+refused	Hum, essa não.
+refused	Bati numa pedra.
+refused	Tenta outra, ainda tem pavio.
+refused	Aqui não passa.
+end.low	Todo buraco começa raso.
+end.low	Já dá pra plantar uma bananeira.
+end.mid	Buraco honesto. Dá orgulho de olhar.
+end.mid	Metade do planeta já ficou pra cima.
+end.high	Já escuto gente falando japonês.
+end.high	Cavou feio. No bom sentido.
+end.top	Saí do outro lado! Aqui já é amanhã.
+end.rev.low	Ainda estou longe do quintal.
+end.rev.mid	Dá pra sentir o cheiro do café.
+end.rev.high	Cheguei perto: já escuto a galinha.
+end.rev.top	Em casa! Pode pôr a água pra ferver.

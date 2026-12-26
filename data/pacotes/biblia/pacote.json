@@ -1,0 +1,14 @@
+{
+ "id": "biblia",
+ "name": "Bíblia",
+ "line": "De Gênesis a Apocalipse, com os nomes da NTLH. Vale a grafia de qualquer tradução.",
+ "order": 4,
+ "decor": {
+  "accent": "#e8b04a",
+  "props": [
+   "jar",
+   "scroll",
+   "lamp"
+  ]
+ }
+}

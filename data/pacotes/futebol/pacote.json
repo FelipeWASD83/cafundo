@@ -1,0 +1,14 @@
+{
+ "id": "futebol",
+ "name": "Futebol",
+ "line": "Do craque da Seleção ao reserva que só o seu tio lembra.",
+ "order": 1,
+ "decor": {
+  "accent": "#6fb83a",
+  "props": [
+   "trophy",
+   "boot",
+   "whistle"
+  ]
+ }
+}

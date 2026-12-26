@@ -1,0 +1,64 @@
+fut-ronaldos|jogador|Diga um atacante brasileiro|Centroavante ou ponta, homem ou mulher, de qualquer época.|
+fut-goleiro|jogador|Diga um goleiro ou goleira do Brasil|De clube ou seleção, de qualquer época.|
+fut-lateral|jogador|Diga um lateral brasileiro|Lateral direito ou esquerdo, de qualquer época.|
+fut-zagueiro|jogador|Diga um zagueiro brasileiro|De qualquer época.|
+fut-meia|jogador|Diga um meia ou volante brasileiro|Jogador de meio-campo, de qualquer época.|
+fut-tec-br|tecnico|Diga um técnico brasileiro|Treinador de clube ou seleção, de qualquer época.|
+fut-tec-mundo|tecnico|Diga um técnico estrangeiro|Treinador que não é brasileiro, de qualquer época.|f
+fut-2002|selecao|Diga um campeão mundial pelo Brasil|Jogador ou técnico do elenco de 1958, 1962, 1970, 1994 ou 2002.|
+fut-1970|selecao|Diga um jogador que foi a uma Copa pelo Brasil e não foi campeão|Convocado para alguma Copa que nunca ganhou uma.|
+fut-7a1|selecao|Diga alguém da seleção brasileira de 2014, 2018 ou 2022|Jogador convocado para a Copa ou técnico.|
+fut-feminina|jogador|Diga uma jogadora de futebol|Brasileira ou estrangeira, de qualquer época.|f
+fut-argentino|jogador|Diga um jogador argentino ou uruguaio|De qualquer época, de clube ou seleção.|f
+fut-europeu|jogador|Diga um jogador europeu|De qualquer época e país da Europa.|f
+fut-africano|jogador|Diga um jogador africano, asiático ou da América do Norte|De qualquer época.|f
+fut-gringo-br|jogador|Diga um estrangeiro que jogou em clube brasileiro|Jogador que não é brasileiro e atuou por clube daqui.|f
+fut-br-europa|jogador|Diga um brasileiro que jogou na Europa|De qualquer época, por qualquer clube europeu.|
+fut-goleiro-mundo|jogador|Diga um goleiro estrangeiro|De qualquer época.|f
+fut-bola-ouro|jogador|Diga alguém que ganhou ou ficou entre os três da Bola de Ouro|Premiação da France Football ou da Fifa, masculina ou feminina.|f
+fut-artilheiro|jogador|Diga um jogador com fama de craque ou de artilheiro nos anos 90|Homem que atuou naquela década, de qualquer país.|f
+fut-apelido-jog|apelido|Diga um jogador conhecido por apelido|O nome de campo não é o nome nem o sobrenome dele.|
+fut-apelido-craque|apelido|Diga um apelido de craque|Como "Fenômeno": o título, não o nome.|
+fut-dim|apelido|Diga um jogador com nome terminado em "inho" ou "ão"|O nome de campo tem de terminar assim.|r=ends:inho/ao
+fut-composto|apelido|Diga um jogador brasileiro com nome duplo ou com lugar no nome|Como os que levam "Paulista", "Carioca" ou dois prenomes.|
+fut-clube-sp|clube|Diga um clube paulista|Clube profissional do estado de São Paulo, atual ou extinto.|
+fut-clube-rj|clube|Diga um clube do Rio, de Minas ou do Espírito Santo|Clube profissional, atual ou extinto.|
+fut-clube-sul|clube|Diga um clube da região Sul|Clube profissional, atual ou extinto.|
+fut-clube-ne|clube|Diga um clube do Nordeste|Clube profissional, atual ou extinto.|
+fut-clube-no|clube|Diga um clube do Norte ou do Centro-Oeste|Clube profissional, atual ou extinto.|
+fut-serie-a|clube|Diga um clube que já jogou a primeira divisão do Brasileirão|Pelo menos uma edição desde 1971.|
+fut-campeao-br|clube|Diga um clube que já ganhou título nacional ou internacional no Brasil|Brasileirão, Copa do Brasil, Série B, C ou D, Libertadores ou Sul-Americana.|
+fut-clube-ing|clube|Diga um clube inglês|Clube da Inglaterra, de qualquer divisão.|f
+fut-clube-esp|clube|Diga um clube espanhol ou português|De qualquer divisão, atual ou extinto.|f
+fut-clube-ita|clube|Diga um clube italiano ou francês|De qualquer divisão, atual ou extinto.|f
+fut-clube-ale|clube|Diga um clube alemão, holandês ou belga|De qualquer divisão, atual ou extinto.|f
+fut-clube-arg|clube|Diga um clube sul-americano de fora do Brasil|De qualquer divisão, atual ou extinto.|f
+fut-clube-resto|clube|Diga um clube da Ásia, da África, da América do Norte ou do leste da Europa|De qualquer divisão, atual ou extinto.|f
+fut-cor|clube|Diga um clube que usa vermelho|Clube de qualquer país com vermelho entre as cores principais.|f
+fut-apelido-clube|apelido|Diga um apelido de clube brasileiro|O apelido, não o nome oficial.|
+fut-mascote|clube|Diga um mascote de clube|O bicho, objeto ou personagem que representa um clube daqui.|
+fut-torcida|torcida|Diga uma torcida organizada ou um apelido de torcida|De clube brasileiro.|
+fut-estadio-sp|estadio|Diga um estádio do Sudeste|Pelo nome oficial ou pelo apelido.|
+fut-estadio-br|estadio|Diga um estádio do Sul, do Norte, do Nordeste ou do Centro-Oeste|Pelo nome oficial ou pelo apelido.|
+fut-estadio-mundo|estadio|Diga um estádio de fora do Brasil|Pelo nome oficial ou pelo apelido.|f
+fut-campeonato|campeonato|Diga um campeonato ou uma taça|Competição de clubes ou de seleções, atual ou extinta.|
+fut-classico|clube|Diga um clássico|Nome do clássico ou os dois times. Vale do Brasil ou de fora.|
+fut-selecao-eu|selecao|Diga uma seleção que nunca ganhou Copa do Mundo|Seleção masculina filiada à Fifa.|
+fut-sede|selecao|Diga uma cidade que já recebeu jogo de Copa do Mundo|Copa masculina, de 1930 a 2026.|f
+fut-copa-elenco|selecao|Diga um artilheiro ou craque de Copa que não é brasileiro|Jogador que marcou uma Copa, de qualquer época.|f
+fut-posicao|regra|Diga uma posição ou função no futebol|Nome atual ou antigo.|
+fut-giria|giria|Diga uma gíria do futebol|Palavra ou expressão de boleiro, torcida ou narrador.|
+fut-drible|giria|Diga um drible, passe, chute ou jeito de fazer gol|Nome de lance ou de jogada.|
+fut-regra|regra|Diga uma coisa da regra do jogo|Infração, punição, marcação do campo ou tempo de jogo.|
+fut-objeto|regra|Diga uma coisa que se vê num estádio em dia de jogo|Objeto, pessoa, comida ou parte do estádio.|
+fut-narrador|midia|Diga um narrador, comentarista ou repórter de futebol|Pessoa real do rádio, da TV ou da internet no Brasil.|
+fut-bordao|midia|Diga um bordão de narrador ou uma frase do futebol|Frase conhecida de narração, entrevista ou torcida.|
+fut-arbitro|midia|Diga um juiz ou um cartola|Árbitro, bandeirinha ou dirigente, do Brasil ou de fora.|f
+fut-idolo-rj|idolo|Diga um ídolo de Flamengo, Fluminense, Vasco ou Botafogo|Jogador ou técnico que marcou um dos quatro.|
+fut-idolo-sp|idolo|Diga um ídolo de Corinthians, Palmeiras, São Paulo ou Santos|Jogador ou técnico que marcou um dos quatro.|
+fut-idolo-sul|idolo|Diga um ídolo de Grêmio, Inter, Cruzeiro ou Atlético Mineiro|Jogador ou técnico que marcou um dos quatro.|
+fut-real-barca|idolo|Diga alguém que jogou no Real Madrid ou no Barcelona|Jogador de qualquer época.|f
+fut-premier|idolo|Diga alguém que jogou num grande da Inglaterra ou da Itália|United, City, Liverpool, Chelsea, Arsenal, Milan, Inter ou Juventus.|f
+fut-pai-filho|jogador|Diga um jogador que virou técnico, comentarista ou político|Ex-jogador, do Brasil ou de fora.|f
+fut-escandalo|jogador|Diga um jogador folclórico do futebol brasileiro|Conhecido por confusão, frase, personagem ou lance curioso.|
+fut-marca|regra|Diga uma marca que já patrocinou ou vestiu time de futebol|Fornecedora de uniforme ou patrocinadora, do Brasil ou de fora.|f

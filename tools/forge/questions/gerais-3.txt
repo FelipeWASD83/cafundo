@@ -1,0 +1,111 @@
+movel|casa|Diga um móvel de casa|Móvel, não eletrodoméstico.|
+eletro|casa|Diga um eletrodoméstico ou aparelho elétrico de casa|Aparelho ligado na tomada ou na pilha.|
+cozinha|casa|Diga um utensílio de cozinha|Objeto usado para preparar, servir ou guardar comida, sem ser elétrico.|
+banheiro|casa|Diga uma coisa que se encontra no banheiro|Objeto ou produto comum em banheiro de casa.|
+quarto|casa|Diga uma coisa que se encontra no quarto de dormir|Objeto comum em quarto.|
+limpeza|casa|Diga uma coisa usada para limpar a casa|Objeto ou produto de limpeza. Marca não vale.|
+ferramenta|casa|Diga uma ferramenta|Ferramenta manual ou elétrica, de qualquer ofício.|
+material-obra|casa|Diga um material de construção|O que se compra em loja de material de construção para obra.|
+parte-casa|casa|Diga uma parte ou cômodo de uma casa|Cômodo, área ou parte da construção.|
+quintal|casa|Diga uma coisa que se encontra num quintal ou jardim|Objeto, planta, bicho ou construção comum em quintal.|
+cama-mesa|casa|Diga uma coisa feita de pano|Objeto de tecido, de casa ou de vestir.|
+bolsa|casa|Diga uma coisa que se leva na bolsa ou na mochila|Objeto pequeno carregado no dia a dia.|
+gaveta|casa|Diga uma coisa que vive na gaveta da bagunça|Objeto miúdo que se guarda sem saber por quê.|
+casa-vo|casa|Diga uma coisa que tem em casa de vó|Objeto, enfeite, comida ou móvel típico de casa de avó brasileira.|
+obsoleto|casa|Diga um objeto que quase ninguém usa mais|Aparelho ou objeto que já foi comum e saiu de uso.|
+objeto-vidro|casa|Diga uma coisa feita de vidro|Objeto todo de vidro ou com vidro como parte principal.|
+corta|casa|Diga uma coisa que corta|Ferramenta, objeto ou máquina de cortar.|
+gelado|casa|Diga uma coisa que se guarda na geladeira ou no congelador|Alimento, bebida ou outra coisa que se põe no frio.|
+tem-roda|transporte|Diga uma coisa que tem roda|Veículo, brinquedo, móvel ou equipamento com rodas.|
+tem-chave|casa|Diga uma coisa que se tranca com chave, senha ou cadeado|Objeto, lugar ou aparelho que se tranca.|
+cai|cotidiano|Diga uma coisa que as pessoas vivem perdendo|Objeto que some no dia a dia.|
+empresta|cotidiano|Diga uma coisa que se aluga|Bem, objeto, lugar ou veículo que se aluga.|
+coleciona|cotidiano|Diga uma coisa que gente coleciona|Objeto de coleção.|
+presente|cotidiano|Diga um presente que se dá em amigo secreto ou aniversário|Presente comum, objeto ou não.|
+praia-leva|cotidiano|Diga uma coisa que se leva para a praia|Objeto, roupa, comida ou bebida.|
+acampar|cotidiano|Diga uma coisa que se leva para acampar|Objeto, roupa ou comida de acampamento.|
+viagem|cotidiano|Diga uma coisa que se põe na mala de viagem|Objeto, roupa ou documento.|
+bebe|cotidiano|Diga uma coisa de bebê|Objeto, roupa, móvel ou alimento de bebê.|
+casamento|festa|Diga uma coisa que tem em casamento|Pessoa, objeto, comida ou momento de festa de casamento.|
+aniversario|festa|Diga uma coisa que tem em festa de aniversário infantil|Comida, enfeite, brincadeira ou atração.|
+carnaval|festa|Diga uma coisa do carnaval|Fantasia, instrumento, personagem, comida ou elemento da festa.|
+escola-samba|festa|Diga uma escola de samba ou um bloco de carnaval|Agremiação ou bloco de qualquer cidade brasileira.|
+fantasia|festa|Diga uma fantasia de festa ou carnaval|Tipo de fantasia que se veste.|
+junina|festa|Diga uma coisa de festa junina que não é de comer|Brincadeira, roupa, enfeite, dança ou personagem.|
+natal|festa|Diga uma coisa do Natal que não é de comer|Enfeite, personagem, costume ou objeto natalino.|
+brincadeira|brincadeira|Diga uma brincadeira de criança|Brincadeira de rua, de pátio ou de casa.|
+brinquedo|brincadeira|Diga um brinquedo|Tipo de brinquedo ou marca conhecida no Brasil.|
+tabuleiro|brincadeira|Diga um jogo de tabuleiro ou de mesa|Jogo de tabuleiro, de peças ou de festa, com nome conhecido.|
+baralho|brincadeira|Diga um jogo de baralho ou de cartas|Jogo de cartas, comum ou de baralho próprio.|
+parquinho|brincadeira|Diga um brinquedo de parque de diversões ou de parquinho|Brinquedo grande, de praça, buffet ou parque.|
+circo|festa|Diga uma coisa ou pessoa de circo|Artista, número, objeto ou parte do circo.|
+material-escolar|escola|Diga um material escolar|O que o aluno leva ou usa na aula.|
+materia|escola|Diga uma matéria de escola ou de faculdade|Disciplina, da escola ou de curso superior.|
+faculdade|escola|Diga um curso de faculdade|Curso superior oferecido no Brasil.|
+escola-lugar|escola|Diga uma coisa que existe na escola|Lugar, pessoa, móvel ou rotina da escola.|
+gramatica|escola|Diga um termo de gramática|Classe de palavra, função, sinal, tempo ou figura de linguagem.|
+pontuacao|escola|Diga um sinal ou símbolo do teclado|Sinal de pontuação, acento ou símbolo, pelo nome.|
+geometria|escola|Diga uma forma geométrica|Figura plana ou sólido com nome.|
+matematica|escola|Diga um termo de matemática|Operação, conceito, número especial ou ramo.|
+unidade|escola|Diga uma unidade de medida|Unidade atual ou antiga, de qualquer grandeza.|
+instrumento-med|ciencia|Diga um aparelho ou instrumento de medir|Instrumento usado para medir alguma coisa.|
+ciencia-ramo|ciencia|Diga uma ciência ou área de estudo|Ramo do conhecimento, como os que terminam em logia.|
+fisica|ciencia|Diga um termo de física ou química|Conceito, partícula, lei, grandeza ou processo.|
+biologia|ciencia|Diga um termo de biologia|Parte da célula, processo, grupo ou conceito.|
+laboratorio|ciencia|Diga um objeto de laboratório|Vidraria, equipamento ou material de laboratório.|
+cor|arte|Diga uma cor|Nome de cor, das básicas às de catálogo.|
+arte-pintor|arte|Diga um pintor, escultor ou desenhista|Artista visual real, do Brasil ou de fora.|f
+arte-obra|arte|Diga uma obra de arte famosa|Pintura, escultura ou instalação com nome.|f
+arte-tecnica|arte|Diga um tipo de artesanato ou trabalho manual|Técnica ou peça de artesanato.|
+arte-material|arte|Diga uma coisa que se usa para desenhar ou pintar|Material, instrumento ou suporte.|
+museu|arte|Diga um museu, teatro ou centro cultural|Instituição com nome próprio, do Brasil ou de fora.|
+carro|transporte|Diga uma marca de carro|Montadora de carro, atual ou extinta.|f
+carro-modelo|transporte|Diga um modelo de carro que rodou no Brasil|Modelo vendido no Brasil, sem precisar dizer a marca.|f
+moto|transporte|Diga uma marca ou modelo de moto|Marca ou modelo de motocicleta.|f
+transporte|transporte|Diga um meio de transporte|Veículo ou modo de levar gente ou carga.|
+carro-parte|transporte|Diga uma parte do carro|Peça, comando ou parte do automóvel.|
+bicicleta|transporte|Diga uma parte da bicicleta ou acessório de ciclista|Peça da bicicleta ou coisa que o ciclista usa.|
+barco|transporte|Diga um tipo de barco ou navio|Tipo de embarcação.|
+aviao|transporte|Diga uma companhia aérea ou fabricante de avião|Empresa atual ou extinta, de qualquer país.|f
+transito|transporte|Diga uma coisa que se vê na rua ou no trânsito|Objeto, sinal, veículo, pessoa ou construção de rua.|
+placa|transporte|Diga uma infração ou um problema de trânsito|Multa, acidente, defeito ou situação de trânsito.|
+profissao|trabalho|Diga uma profissão|Ocupação remunerada, atual ou antiga.|
+profissao-a|trabalho|Diga uma profissão que começa com A|Ocupação, atual ou antiga.|r=starts:a
+profissao-c|trabalho|Diga uma profissão que começa com C|Ocupação, atual ou antiga.|r=starts:c
+profissao-eiro|trabalho|Diga uma profissão que termina em "eiro" ou "eira"|Ocupação, atual ou antiga.|r=ends:eiro/eira
+profissao-velha|trabalho|Diga uma profissão que quase não existe mais|Ocupação antiga ou em extinção.|
+profissao-uniforme|trabalho|Diga uma profissão que usa uniforme ou roupa própria|Ocupação com roupa característica.|
+trabalho-noite|trabalho|Diga uma profissão de quem trabalha com as mãos|Ofício manual.|
+loja-tipo|trabalho|Diga um tipo de loja ou comércio|Estabelecimento pelo tipo, não pela marca.|
+lugar-publico|trabalho|Diga um lugar onde se pega fila|Lugar ou ocasião com fila.|
+escritorio|trabalho|Diga uma coisa que tem em escritório|Objeto, móvel, pessoa ou aparelho.|
+documento|cotidiano|Diga um documento|Documento oficial ou papel que se pede em cadastro.|
+imposto|cotidiano|Diga uma conta, imposto ou taxa que se paga|Conta de casa, tributo ou taxa cobrada no Brasil.|
+orgao-publico|brasil|Diga uma sigla de órgão ou empresa pública|Sigla brasileira de órgão, empresa pública, conselho ou programa.|
+partido|cotidiano|Diga um cargo público ou político|Cargo eletivo, de confiança ou de concurso no Brasil.|
+militar|trabalho|Diga uma patente militar ou policial|Posto ou graduação das Forças Armadas, da polícia ou dos bombeiros.|
+crime|cotidiano|Diga um crime|Crime ou contravenção pela lei brasileira, nome comum ou técnico.|
+roupa|roupa|Diga uma peça de roupa|Peça que se veste, de qualquer época.|
+calcado|roupa|Diga um tipo de calçado|Tipo de calçado, não marca.|
+acessorio|roupa|Diga um acessório que se usa no corpo|Joia, adereço ou acessório.|
+marca-roupa|roupa|Diga uma marca de roupa, tênis ou calçado|Marca conhecida no Brasil.|f
+tecido|roupa|Diga um tecido|Tipo de tecido ou pano.|
+estampa|roupa|Diga uma estampa ou um detalhe de roupa|Estampa, parte, corte ou acabamento.|
+cabelo|roupa|Diga um corte de cabelo, penteado ou jeito de usar barba|Nome de corte, penteado, barba ou bigode.|
+maquiagem|roupa|Diga um item de maquiagem ou cosmético|Produto ou instrumento de beleza.|
+costura|roupa|Diga uma coisa usada em costura|Instrumento, material ou aviamento.|
+esporte|esporte|Diga um esporte|Modalidade esportiva, olímpica ou não.|
+esporte-olimpico|esporte|Diga um esporte que se joga com bola|Modalidade com bola, de qualquer tamanho.|
+esporte-sembola|esporte|Diga um esporte de água, de neve ou de aventura|Modalidade praticada nesses ambientes.|
+luta|esporte|Diga uma luta ou arte marcial|Modalidade de combate.|
+atleta|esporte|Diga um atleta brasileiro que não é do futebol|Esportista real de qualquer outra modalidade.|
+atleta-mundo|esporte|Diga um atleta estrangeiro que não é do futebol|Esportista real de qualquer outra modalidade.|f
+f1|esporte|Diga um piloto de corrida|Piloto de Fórmula 1 ou outra categoria, de qualquer época.|f
+academia|esporte|Diga um exercício ou aparelho de academia|Exercício, aparelho ou modalidade de academia.|
+equipamento-esp|esporte|Diga um equipamento ou objeto usado em esporte|Objeto usado em treino ou competição.|
+clube-br|futebol|Diga um time de futebol brasileiro|Clube profissional, atual ou extinto, de qualquer divisão.|
+clube-mundo|futebol|Diga um time de futebol de fora do Brasil|Clube profissional de qualquer outro país.|f
+jogador-br|futebol|Diga um jogador brasileiro de futebol|Homem ou mulher, de qualquer época, pelo nome conhecido.|
+selecao-copa|futebol|Diga uma seleção que já jogou Copa do Mundo|Seleção masculina que disputou ao menos uma Copa até 2022.|
+futebol-termo|futebol|Diga uma palavra que o narrador de futebol usa|Termo de jogo, posição, lance ou jargão.|
+estadio-br|futebol|Diga um estádio de futebol brasileiro|Estádio ou arena, pelo nome ou apelido.|

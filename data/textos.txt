@@ -1,0 +1,168 @@
+# Textos do jogo, um por linha: nome<TAB>texto. {0}, {1}... são trocados pelo jogo.
+title	Cafundó
+motto	Quanto mais rara a resposta, mais fundo você cava
+daily	Buraco de hoje
+daily.go	Cavar
+daily.resume	Continuar
+daily.done	Ver resultado
+daily.points	{0} pontos
+daily.streak	{0} dias seguidos
+free	Livre
+free.tip	Sete perguntas misturadas, quantas vezes quiser
+reverse	Ao contrário
+reverse.tip	Agora vale a resposta mais óbvia
+archive	Dias perdidos
+archive.tip	Os buracos que você não cavou. Não contam para a sequência
+finds	Achados
+finds.tip	Recordes, médias e as suas respostas mais raras
+options	Opções
+quit	Sair
+pack.new	novo
+pack.seen	{0} de {1}
+pack.more	Mais pacotes
+pack.dig	Cavar
+pack.reverse	Ao contrário
+pack.progress	Você já viu {0} das {1} perguntas
+pack.left	Faltam {0}
+pack.whole	Viu todas. Agora elas voltam, as mais antigas primeiro
+pack.best	Recorde
+pack.mean	Média
+pack.matches	Partidas
+pack.none	Nenhuma partida ainda
+pack.none.short	sem partida
+pack.all	Pacotes
+back	Voltar
+reverse.title	Ao contrário
+reverse.body	Você começa do outro lado do mundo e cava de volta para o quintal. A resposta mais lembrada de todas vale 100, e a rara vale quase nada.
+reverse.pick	Perguntas de onde?
+general	Gerais
+flag	AO CONTRÁRIO: vale a mais óbvia
+start.hint	começar já
+round	{0} de 7
+type.here	digite aqui
+hint.send	responder
+hint.pause	pausa
+clock.off	sem relógio
+asking	Você quis dizer...?
+asking.none	Nenhuma dessas
+timeout	Acabou o pavio
+timeout.body	Rodada sem resposta
+next	Próxima
+finish	Ver o resultado
+points.of	de 700
+place	A sua é a {0}ª mais lembrada, de {1}
+place.first	Ninguém lembra de outra antes dessa
+place.word	Vale, mas é tão rara que nem entrou na conta
+place.own	Aceita por você
+place.none	Você ficou sem resposta
+result.best	Seu recorde é {0}
+result.new	Recorde novo!
+result.first	Primeira partida neste modo
+result.again	Outra partida
+result.copy	Copiar resultado
+result.contest	Contestar
+result.contest.none	Nenhuma resposta sua foi recusada
+result.home	Início
+copied	Resultado copiado, sem entregar as respostas
+no.answer	sem resposta
+contest.title	Contestar
+contest.body	Se estava certa, aceite e escolha a faixa. Ela passa a valer em todos os modos.
+contest.tier	Quanto vale “{0}”?
+contest.tier.reverse	Quão lembrada é “{0}”?
+contest.accepted	Aceita, valendo {0}
+contest.done	Pronto: “{0}” agora vale nessa pergunta
+contest.cancel	Deixa pra lá
+tier.10	Tá na cara
+tier.30	Raspou a terra
+tier.60	Cavou bonito
+tier.85	Lá nos cafundós
+tier.100	Relíquia
+tier.15	Ouro de tolo
+tier.10.what	Todo mundo lembra
+tier.30.what	Muita gente lembra
+tier.60.what	Pouca gente lembra
+tier.85.what	Quase ninguém lembra
+tier.100.what	Dá orgulho de lembrar
+tier.15.what	Parece rara, mas muita gente pensa nela
+rev.0	Se perdeu no fundo
+rev.1	Cavou torto
+rev.2	No rumo certo
+rev.3	Já vê a luz
+rev.4	Em casa!
+pause.title	Pausa
+pause.body	A pergunta fica escondida enquanto o pavio espera.
+pause.go	Voltar a cavar
+pause.leave	Sair da partida
+pause.leave.tip	Ela fica guardada para continuar depois
+archive.none	Nenhum dia perdido neste mês
+archive.count	{0} dias por cavar
+archive.one	1 dia por cavar
+month.prev	Mês anterior
+month.next	Mês seguinte
+month.end	Não há buracos para esse lado
+finds.numbers	Números
+finds.rare	Mais raras
+finds.none	As respostas de 60 pontos para cima ficam guardadas aqui. Cave um pouco.
+finds.streak	Sequência
+finds.streak.best	Maior sequência
+finds.mode	Modo
+finds.matches	Partidas
+finds.best	Recorde
+finds.mean	Média
+finds.day	Achada em {0} de {1}
+book.diario	Diário
+book.arquivo	Dias perdidos
+book.livre	Livre
+book.avesso	ao contrário
+options.game	Jogo
+options.sound	Som
+options.screen	Tela
+options.about	Sobre
+clock	Relógio fora do diário
+clock.0	25 segundos
+clock.1	50 segundos
+clock.2	Sem relógio
+clock.tip	O diário sempre tem 25 segundos
+calm	Menos movimento
+calm.tip	Sem tremor, sem faíscas e com a descida curta
+master	Volume geral
+music	Música
+effects	Efeitos
+fullscreen	Tela cheia
+scale	Tamanho da interface
+limit	Limite de quadros
+limit.0	60 por segundo
+limit.1	Igual ao monitor
+limit.2	Sem limite
+about.version	Versão {0}
+about.made	As posições são estimativa, não pesquisa com gente.
+about.sources	As fontes de cada lista estão no arquivo FONTES.md, na pasta do jogo.
+update.check	Procurar versão nova
+update.checking	Procurando...
+update.none	Esta já é a mais nova
+update.found	Atualizar para a {0}
+update.installing	Baixando e conferindo...
+update.offline	Não consegui falar com o GitHub
+update.notfound	Ainda não há versão publicada
+update.broken	O pacote veio diferente do que o GitHub diz. Nada foi trocado
+update.replace	Não consegui trocar o programa. Nada foi mudado
+ask.leave	Largar a partida guardada?
+ask.leave.body	Há uma partida pela metade em outro modo. Começar outra apaga aquela.
+ask.leave.yes	Começar outra
+ask.leave.no	Deixar como está
+ask.quit	Sair do jogo?
+ask.quit.body	Seu progresso já está guardado.
+ask.quit.yes	Sair
+ask.quit.no	Ficar
+save.recovered	O progresso estava quebrado e voltou da cópia de segurança
+save.lost	O progresso não abriu. O arquivo foi guardado ao lado e um novo começou
+save.failed	Não consegui salvar o progresso no disco
+clock.back	O relógio do PC voltou. Os dias jogados à frente não contam para a sequência
+new.day	Virou o dia: tem buraco novo
+pad.delete	apagar
+pad.space	espaço
+pad.send	responder
+ruler.best	recorde
+sheet	Folha de peças
+yes	Sim
+no	Não

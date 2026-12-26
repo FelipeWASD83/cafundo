@@ -1,0 +1,9 @@
+[package]
+name = "cafundo-check"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+cafundo-core = { path = "../core" }
+serde_json = "1"

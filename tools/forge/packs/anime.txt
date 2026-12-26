@@ -1,0 +1,62 @@
+ani-anime|obra|Diga um anime|Série ou filme de animação japonesa, em qualquer idioma do nome.|f
+ani-manchete|obra|Diga um anime que passou na TV aberta brasileira|Manchete, Globo, Band, SBT, Record, RedeTV e outras.|f
+ani-shonen|obra|Diga um anime de luta ou de batalha|Obra em que o combate move a história.|f
+ani-romance|obra|Diga um anime de romance, escola ou dia a dia|Comédia romântica, vida escolar ou cotidiano.|f
+ani-filme|obra|Diga um filme de anime|Longa-metragem, original ou ligado a série.|f
+ani-ghibli|obra|Diga um filme ou personagem do Studio Ghibli|Obra ou personagem do estúdio. Vale Nausicaä.|f
+ani-esporte|obra|Diga um anime de esporte, música ou jogo|Obra centrada em competição, banda ou jogo.|f
+ani-robo|obra|Diga um anime de robô, espaço ou ficção científica|Mecha, espacial, cyberpunk ou futurista.|f
+ani-magica|obra|Diga um anime de garota mágica ou feito para meninas|Mahou shoujo ou shoujo.|f
+ani-terror|obra|Diga um anime de terror, suspense ou mistério|Obra com esse tom principal.|f
+ani-isekai|obra|Diga um anime de fantasia ou de outro mundo|Fantasia, magia medieval ou isekai.|f
+ani-comedia|obra|Diga um anime engraçado|Obra em que a comédia é parte principal.|f
+ani-manga|obra|Diga um mangá|Quadrinho japonês, com ou sem anime.|f
+ani-curto|obra|Diga um anime com nome de uma palavra só|O nome mais usado, em português, inglês ou japonês.|f;r=words1
+ani-triste|obra|Diga um anime conhecido por fazer chorar|Série ou filme com fama de triste.|f
+ani-2020|obra|Diga um anime que estreou de 2015 para cá|Série cuja primeira temporada saiu de 2015 a 2025.|f
+ani-antigo|obra|Diga um anime que estreou antes do ano 2000|Série, OVA ou filme lançado até 1999.|f
+ani-naruto|personagem|Diga um personagem de Naruto|Naruto, Shippuden ou Boruto.|f
+ani-dbz|personagem|Diga um personagem de Dragon Ball|De qualquer série ou filme.|f
+ani-onepiece|personagem|Diga um personagem de One Piece|Do mangá, do anime ou dos filmes.|f
+ani-cdz|personagem|Diga um personagem de Os Cavaleiros do Zodíaco|Cavaleiro, deus, marina, espectro ou civil.|f
+ani-bleach|personagem|Diga um personagem de Bleach ou de Hunter x Hunter|De qualquer fase das duas obras.|f
+ani-deathnote|personagem|Diga um personagem de Death Note ou de Fullmetal Alchemist|De mangá, anime ou filme.|f
+ani-aot|personagem|Diga um personagem de Attack on Titan|Humano ou titã.|f
+ani-kimetsu|personagem|Diga um personagem de Demon Slayer|Caçador, oni ou civil.|f
+ani-jujutsu|personagem|Diga um personagem de Jujutsu Kaisen ou de Chainsaw Man|Do mangá ou do anime.|f
+ani-bnha|personagem|Diga um personagem de My Hero Academia|Aluno, professor, herói ou vilão.|f
+ani-sailor|personagem|Diga um personagem de Sailor Moon ou de Sakura Card Captors|Do mangá ou do anime.|f
+ani-pokemon|personagem|Diga um personagem humano ou um Pokémon do anime Pokémon|Treinador, vilão, parente ou Pokémon que aparece na série.|f
+ani-digimon|personagem|Diga um Digimon ou um personagem de Digimon|De qualquer temporada.|f
+ani-yuyu|personagem|Diga um personagem de Yu Yu Hakusho, Inuyasha ou Samurai X|De qualquer uma das três obras.|f
+ani-jojo|personagem|Diga um personagem de JoJo ou o nome de um Stand|De qualquer parte.|f
+ani-yugioh|personagem|Diga um personagem ou uma carta de Yu-Gi-Oh!|De qualquer série.|f
+ani-protagonista|personagem|Diga um protagonista de anime|Personagem principal de alguma obra.|f
+ani-vilao|personagem|Diga um vilão de anime|Antagonista de qualquer obra.|f
+ani-garota|personagem|Diga uma personagem feminina de anime|De qualquer obra.|f
+ani-mestre|personagem|Diga um mestre, professor ou mentor de anime|Quem ensina ou treina alguém na história.|f
+ani-pet|personagem|Diga um mascote, bicho ou criatura de anime|Com nome próprio. Vale Pokémon e Digimon.|f
+ani-espada|personagem|Diga um espadachim ou guerreiro de anime|Personagem conhecido por lutar com lâmina.|f
+ani-loiro|personagem|Diga um personagem de anime de cabelo loiro ou branco|Pela cor habitual no anime, transformado ou não.|f
+ani-oculos|personagem|Diga um personagem de anime que é criança ou adolescente gênio|Conhecido pela inteligência.|f
+ani-morre|personagem|Diga um personagem de anime que morre na história|Morte mostrada na obra, mesmo que volte depois.|f
+ani-golpe|mundo|Diga um golpe, técnica ou magia de anime|Com o nome usado na dublagem ou no original.|f
+ani-jutsu|mundo|Diga um jutsu, uma aldeia ou um clã de Naruto|Nome em português ou em japonês.|f
+ani-transform|mundo|Diga uma transformação ou forma especial de anime|Estado, nível ou modo com nome.|f
+ani-arma|mundo|Diga uma arma ou um objeto famoso de anime|Espada, caderno, esfera, chave, carta e outros com nome.|f
+ani-akuma|mundo|Diga um poder, uma fruta ou uma habilidade de anime|Fruta do diabo, dom, nen, stand ou poder com nome.|f
+ani-lugar|mundo|Diga um lugar de anime|Vila, planeta, cidade, escola ou reino inventado.|f
+ani-grupo|mundo|Diga uma organização, equipe ou grupo de anime|Time, tripulação, esquadrão ou bando com nome.|f
+ani-raca|mundo|Diga uma raça, espécie ou tipo de ser de anime|Povo, monstro ou classe de criatura.|f
+ani-termo|cultura|Diga uma palavra que todo otaku usa|Termo de fã de anime e mangá.|f
+ani-honorifico|cultura|Diga uma palavra japonesa que se aprende vendo anime|Expressão, tratamento ou exclamação, com nossas letras.|f
+ani-genero|cultura|Diga um gênero ou tipo de anime e mangá|Classificação por público, tema ou formato.|f
+ani-cliche|cultura|Diga um clichê de anime|Situação ou tipo de personagem que se repete.|f
+ani-comida|cultura|Diga uma comida ou bebida que aparece em anime|Prato ou bebida japonesa comum nas histórias.|f
+ani-cosplay|cultura|Diga uma coisa que se encontra em evento de anime|Objeto, atração, comida ou pessoa.|f
+ani-estudio|bastidor|Diga um estúdio de animação japonês|Atual ou extinto.|f
+ani-autor|bastidor|Diga um mangaká ou diretor de anime|Pessoa real.|f
+ani-dublador|bastidor|Diga um dublador brasileiro de anime|Pessoa real que dublou ao menos um anime.|
+ani-canal|bastidor|Diga um canal, programa, site ou editora que trouxe anime ou mangá ao Brasil|Atual ou extinto.|f
+ani-abertura|bastidor|Diga uma música, banda ou cantor de abertura de anime|Tema, artista japonês ou intérprete da versão brasileira.|f
+ani-tokusatsu|obra|Diga um tokusatsu ou herói japonês de carne e osso|Série ou personagem com atores.|f

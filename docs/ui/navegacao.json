@@ -1,0 +1,77 @@
+{
+  "controle": {
+    "lugares": [
+      "archive",
+      "contest",
+      "finds",
+      "finds (aba 2)",
+      "menu",
+      "menu#dialog",
+      "options",
+      "options (aba 2)",
+      "options (aba 3)",
+      "options (aba 4)",
+      "pack",
+      "pack#dialog",
+      "pause",
+      "play",
+      "result",
+      "reverse",
+      "reverse#dialog",
+      "tier"
+    ],
+    "problemas": [],
+    "telas": 18,
+    "usados": 593
+  },
+  "mouse": {
+    "lugares": [
+      "archive",
+      "contest",
+      "finds",
+      "finds (aba 2)",
+      "menu",
+      "menu#dialog",
+      "options",
+      "options (aba 2)",
+      "options (aba 3)",
+      "options (aba 4)",
+      "pack",
+      "pack#dialog",
+      "pause",
+      "play",
+      "result",
+      "reverse",
+      "reverse#dialog",
+      "tier"
+    ],
+    "problemas": [],
+    "telas": 18,
+    "usados": 693
+  },
+  "teclado": {
+    "lugares": [
+      "archive",
+      "contest",
+      "finds",
+      "finds (aba 2)",
+      "menu",
+      "menu#dialog",
+      "options",
+      "options (aba 2)",
+      "options (aba 3)",
+      "options (aba 4)",
+      "pack",
+      "pack#dialog",
+      "pause",
+      "play",
+      "result",
+      "reverse",
+      "reverse#dialog",
+      "tier"
+    ],
+    "problemas": [],
+    "telas": 18,
+    "usados": 589
+  }
+}
