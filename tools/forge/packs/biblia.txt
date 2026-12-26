@@ -40,23 +40,23 @@ bib-profissao|objeto|Diga uma profissão ou função da Bíblia|Ocupação, carg
 bib-milagre|historia|Diga um milagre da Bíblia|De qualquer Testamento, em poucas palavras.|bib
 bib-milagre-jesus|historia|Diga um milagre de Jesus|Narrado nos Evangelhos, em poucas palavras.|bib
 bib-parabola|historia|Diga uma parábola ou comparação que Jesus contou|Pelo título comum ou pela ideia principal.|bib
-bib-historia|historia|Diga uma história famosa da Bíblia|Episódio conhecido pelo nome ou pela ideia.|bib
+# cut: bib-historia|historia|Diga uma história famosa da Bíblia|Episódio conhecido pelo nome ou pela ideia.|bib
 bib-paixao|historia|Diga uma coisa ou pessoa da Semana Santa na Bíblia|Pessoa, objeto, lugar ou momento, da entrada em Jerusalém à ressurreição.|bib
-bib-natal|historia|Diga uma pessoa ou coisa do nascimento de Jesus|Pessoa, lugar, presente, sinal ou visitante dos Evangelhos.|bib
-bib-criacao|historia|Diga uma coisa que aparece na Criação, no Éden ou no Dilúvio|Do primeiro ao nono capítulo do Gênesis.|bib
+# cut: bib-natal|historia|Diga uma pessoa ou coisa do nascimento de Jesus|Pessoa, lugar, presente, sinal ou visitante dos Evangelhos.|bib
+# cut: bib-criacao|historia|Diga uma coisa que aparece na Criação, no Éden ou no Dilúvio|Do primeiro ao nono capítulo do Gênesis.|bib
 bib-praga|historia|Diga um castigo, praga ou desastre da Bíblia|Enviado ou anunciado no texto.|bib
-bib-morte|historia|Diga alguém que morreu de um jeito marcante na Bíblia|Morte narrada, com o nome da pessoa.|bib
+# cut: bib-morte|historia|Diga alguém que morreu de um jeito marcante na Bíblia|Morte narrada, com o nome da pessoa.|bib
 bib-sonho|historia|Diga alguém que teve sonho, visão ou visita de anjo|Pessoa com nome citado. Valem os deuterocanônicos.|bib
 bib-idade|historia|Diga alguém que viveu mais de cem anos na Bíblia|Pessoa com a idade citada no texto.|bib
 bib-anjo|crenca|Diga um anjo, demônio, deus falso ou ser espiritual da Bíblia|Nome ou tipo de ser citado. Valem os deuterocanônicos.|bib
 bib-titulo|crenca|Diga um nome ou título de Deus ou de Jesus|Usado em alguma tradução da Bíblia.|bib
-bib-pecado|crenca|Diga um pecado ou coisa errada que a Bíblia condena|Citado em mandamento, lista ou história.|bib
+# cut: bib-pecado|crenca|Diga um pecado ou coisa errada que a Bíblia condena|Citado em mandamento, lista ou história.|bib
 bib-virtude|crenca|Diga uma virtude, dom ou fruto do Espírito|Qualidade ou dom citado na Bíblia.|bib
 bib-mandamento|crenca|Diga um mandamento ou ensinamento da Bíblia|Ordem ou conselho conhecido, em poucas palavras.|bib
 bib-frase|crenca|Diga uma frase ou versículo famoso da Bíblia|Vale começo da frase ou a referência.|bib
 bib-expressao|crenca|Diga uma expressão do dia a dia que veio da Bíblia|Expressão usada em português.|bib
 bib-festa|crenca|Diga uma festa, costume ou cerimônia da Bíblia|Festa, sacrifício, rito ou costume do povo.|bib
-bib-numero|historia|Diga alguém ou algo da Bíblia que está sempre com um número|Pessoa, coisa ou grupo ligado a um número conhecido.|bib
+# cut: bib-numero|historia|Diga alguém ou algo da Bíblia que está sempre com um número|Pessoa, coisa ou grupo ligado a um número conhecido.|bib
 bib-apocalipse|historia|Diga uma coisa ou criatura do Apocalipse ou das visões dos profetas|Ser, objeto ou sinal citado.|bib
-bib-corpo|natureza|Diga uma parte do corpo importante em alguma história da Bíblia|Parte do corpo citada em episódio conhecido.|bib
+# cut: bib-corpo|natureza|Diga uma parte do corpo importante em alguma história da Bíblia|Parte do corpo citada em episódio conhecido.|bib
 bib-salmo|livro|Diga um salmo, cântico ou oração da Bíblia|Número, começo ou nome conhecido.|bib

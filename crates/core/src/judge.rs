@@ -152,7 +152,7 @@ impl Judge {
         // "umarosacomamor": without the spaces, the article cannot be told from the name.
         let whole: String = plain(form).chars().filter(|c| c.is_alphanumeric()).collect();
         if whole != k {
-            put(&mut self.folds, whole, hit.clone());
+            put(&mut self.folds, fold(&whole, self.gender), hit.clone());
         }
         put(&mut self.folds, fold(form, self.gender), hit.clone());
         for lead in &self.leads {

@@ -31,25 +31,25 @@ giria-velha|giria|Diga uma gíria antiga, do tempo dos seus pais ou avós|Gíria
 giria-net|giria|Diga uma abreviação ou expressão da internet|Sigla, abreviação ou gíria usada em mensagem e rede social no Brasil.|
 giria-dinheiro|giria|Diga um jeito popular de falar dinheiro|Gíria ou apelido para dinheiro ou para uma quantia.|
 giria-bebado|giria|Diga um jeito de dizer que alguém está bêbado|Palavra ou expressão popular.|
-giria-morrer|giria|Diga um jeito de dizer que alguém morreu|Palavra ou expressão, séria ou engraçada.|
+# cut: giria-morrer|giria|Diga um jeito de dizer que alguém morreu|Palavra ou expressão, séria ou engraçada.|
 giria-bonito|giria|Diga uma palavra para elogiar alguém bonito|Adjetivo ou gíria de elogio à aparência.|
 giria-bobo|giria|Diga um xingamento leve, desses que dá para falar na escola|Ofensa sem palavrão e sem preconceito.|
 giria-legal|giria|Diga um jeito de dizer que uma coisa é muito boa|Palavra ou gíria de aprovação, de qualquer época.|
-giria-cansado|giria|Diga um jeito de dizer que está cansado ou com sono|Palavra ou expressão popular.|
-giria-confusao|giria|Diga uma palavra para confusão ou briga|Palavra ou gíria para bagunça, tumulto ou briga.|
-giria-pouco|giria|Diga um jeito de dizer "muito" ou "um monte"|Palavra ou expressão popular de grande quantidade.|
-giria-embora|giria|Diga um jeito de dizer "ir embora"|Verbo ou expressão popular.|
-giria-namorar|giria|Diga um jeito de falar que duas pessoas estão se paquerando ou namorando|Verbo, gíria ou expressão de paquera, namoro ou beijo.|
+# cut: giria-cansado|giria|Diga um jeito de dizer que está cansado ou com sono|Palavra ou expressão popular.|
+# cut: giria-confusao|giria|Diga uma palavra para confusão ou briga|Palavra ou gíria para bagunça, tumulto ou briga.|
+# cut: giria-pouco|giria|Diga um jeito de dizer "muito" ou "um monte"|Palavra ou expressão popular de grande quantidade.|
+# cut: giria-embora|giria|Diga um jeito de dizer "ir embora"|Verbo ou expressão popular.|
+# cut: giria-namorar|giria|Diga um jeito de falar que duas pessoas estão se paquerando ou namorando|Verbo, gíria ou expressão de paquera, namoro ou beijo.|
 giria-amigo|giria|Diga um jeito de chamar um amigo|Palavra ou gíria que se usa no lugar do nome.|
-giria-crianca|giria|Diga um jeito de chamar criança|Palavra, gíria ou regionalismo para criança.|
-apelido-carinho|giria|Diga um apelido carinhoso de casal|O que namorados dizem no lugar do nome.|
+# cut: giria-crianca|giria|Diga um jeito de chamar criança|Palavra, gíria ou regionalismo para criança.|
+# cut: apelido-carinho|giria|Diga um apelido carinhoso de casal|O que namorados dizem no lugar do nome.|
 regional-sul|giria|Diga uma gíria ou expressão gaúcha|Palavra ou expressão típica do Rio Grande do Sul.|
 regional-ne|giria|Diga uma gíria ou expressão nordestina|Palavra ou expressão típica de algum estado do Nordeste.|
 regional-mg|giria|Diga uma gíria ou expressão carioca ou paulista|Palavra ou expressão típica do Rio ou de São Paulo.|
 ditado|lingua|Diga um ditado popular|Ditado conhecido no Brasil. Vale escrever só o começo.|
-expressao-corpo|lingua|Diga uma expressão com parte do corpo|Expressão de sentido figurado, como as com pé, mão ou cabeça.|
-expressao-bicho|lingua|Diga uma expressão ou ditado que tem bicho no meio|Expressão figurada ou ditado que cita um animal.|
-expressao-comida|lingua|Diga uma expressão que tem comida no meio|Expressão figurada que cita um alimento.|
+# cut: expressao-corpo|lingua|Diga uma expressão com parte do corpo|Expressão de sentido figurado, como as com pé, mão ou cabeça.|
+# cut: expressao-bicho|lingua|Diga uma expressão ou ditado que tem bicho no meio|Expressão figurada ou ditado que cita um animal.|
+# cut: expressao-comida|lingua|Diga uma expressão que tem comida no meio|Expressão figurada que cita um alimento.|
 interjeicao|lingua|Diga uma interjeição|Palavra ou expressão curta de susto, dor, alegria, nojo ou chamado.|
 saudacao|lingua|Diga um jeito de cumprimentar ou se despedir|Palavra ou expressão de chegada ou de despedida.|
 coletivo|lingua|Diga um substantivo coletivo|Palavra no singular que nomeia um conjunto.|
@@ -99,7 +99,7 @@ mito-criatura|historia|Diga uma criatura ou monstro de lenda|Ser imaginário de 
 heroi-mito|historia|Diga um orixá, santo ou santa|Santo católico ou orixá cultuado no Brasil.|
 religiao|mundo|Diga uma religião, igreja ou filosofia religiosa|Religião, denominação ou doutrina.|
 feriado|cotidiano|Diga uma data comemorativa|Feriado ou dia especial comemorado no Brasil.|
-simbolo|brasil|Diga uma empresa brasileira|Empresa ou marca nascida no Brasil, ativa ou extinta.|
+# cut: simbolo|brasil|Diga uma empresa brasileira|Empresa ou marca nascida no Brasil, ativa ou extinta.|
 banco|cotidiano|Diga um banco ou empresa de cartão ou pagamento|Instituição que atende ou atendeu no Brasil.|
 loja|cotidiano|Diga uma loja ou rede de varejo|Rede que vende ou vendeu no Brasil, física ou na internet.|
 supermercado|cotidiano|Diga uma marca de produto de limpeza ou de higiene|Marca vendida no Brasil, hoje ou no passado.|

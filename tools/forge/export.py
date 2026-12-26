@@ -6,7 +6,7 @@
 import json
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from bank import PACKS
@@ -36,7 +36,7 @@ def saved(name):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
-TITLES, TELL = saved("titles"), saved("tell")
+TITLES, TELL, CONFIRMED = saved("titles"), saved("tell"), saved("confirm")
 
 
 def sourced(q, i):
@@ -44,6 +44,8 @@ def sourced(q, i):
     return bool(i.get("page") or i.get("refs") or q.exact or q.city is not None or any(o.startswith("D:") for o in i["from"]) or "review" in i["from"] or i["name"] in TITLES)
 
 
+# Closed sets with more names than anybody would rank: all of them are right.
+WHOLE = {"pokemon": "pokemon", "ani-pokemon": "pokemon"}
 # What people call these towns.
 SHORT = {"Campos dos Goytacazes": ["Campos"], "Armação dos Búzios": ["Búzios"], "Jaboatão dos Guararapes": ["Jaboatão"], "Foz do Iguaçu": ["Foz"], "Rio de Janeiro": ["Rio"],
          "Sant'Ana do Livramento": ["Livramento", "Santana do Livramento"], "São Paulo": ["Sampa", "SP"], "Belo Horizonte": ["BH", "Belô", "Beagá"], "Balneário Camboriú": ["Balneário", "BC"],
@@ -140,12 +142,18 @@ def steps(items):
 
 
 POINTS = [10, 30, 60, 85, 100]
+# Turns of blind.py made by different models, each one telling the most obvious answer.
+FIRST = (1, 4, 7, 8)
 # Characters are called by the first name or by the last one; not by what is only a title or a colour.
 PEOPLE = re.compile(r"personagem|garota|menina|vil[ãa]|her[óo][ií]|protagonista|ninja|pirata|chefe|lutador|mulher|menino|mestre|cavaleiro|sensei|professor", re.I)
 TITLED = set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
 
 SAME_VERB = [{"por", "botar", "colocar", "meter"}, {"ficar", "estar", "ta", "to", "tar", "andar"}, {"pegar", "agarrar"}, {"falar", "dizer"}, {"jogar", "atirar"}, {"nao ter", "sem"}]
+
+
+# A club is called by its short name on screen; the whole one is still accepted.
+CLUB = re.compile(r"^(?:Clube de Regatas d[oe] |Associação |Sport Club d[oe] |Sociedade Esportiva d[oe] )|(?: (?:Futebol|Esporte|Sport|Football|Foot-Ball|Sporting|Atlético))? Clu(?:be|b)(?: de (?:Futebol|Regatas))?$| de Futebol$")
 
 
 def said_otherwise(name):
@@ -178,6 +186,12 @@ def build(q):
     if q.city is not None:
         for i in items:
             i["forms"] += SHORT.get(i["name"], [])
+    if q.pack == "futebol":
+        taken = Counter(CLUB.sub("", i["name"]).strip() for i in items)
+        for i in items:
+            short = CLUB.sub("", i["name"]).strip()
+            if short != i["name"] and short and taken[short] == 1:
+                i["name"], i["forms"] = short, i["forms"] + [i["name"]]
     items = by_rule(q, once(items))
     judge = read("judge", q.id) or {"bad": {}}
     commands = REVIEWS.get(q.id, [])
@@ -250,6 +264,12 @@ def build(q):
                 extra.append((a, int(name)))
         else:
             notes.append(c)
+    # Two who never saw the list begin by the same answer: that is the first one, whatever our numbers say.
+    votes = Counter(id(i) for n in FIRST if (r := read("blind", f"{q.id}.{n}")) and "obvious" in r and (i := find(items, r["obvious"])))
+    for i in items:
+        if votes[id(i)] > 1 and i is not max(items, key=lambda o: o["score"]):
+            i["score"] = max(o["score"] for o in items) + 0.08
+            extra = [e for e in extra if find(items, e[0]) is not i]
     items.sort(key=lambda i: -i["score"])
     # What only the review brought has its points written there: it does not move the borders of the others.
     ranked = [i for i in items if i["score"] > -8.9]
@@ -332,6 +352,11 @@ def build(q):
             origin = "Wikcionário"
         elif i["name"] in TITLES:
             origin = "Wikipédia em inglês: " + TITLES[i["name"]]
+        if i["points"] == 100 and not origin:
+            origin = CONFIRMED.get(f"{q.id}/{shown(i['name'])}")
+            if origin == "":
+                i["points"] = 85
+            origin = "?" if origin is None else origin
         what = i["what"].strip().rstrip(".") or TELL.get(q.id, {}).get(i["name"], ["", ""])[1]
         if i["points"] == 10 and q.pack == "gerais":
             what = ""
@@ -348,11 +373,15 @@ def build(q):
         others = sorted((c for c in cities() if c["name"] not in inside), key=lambda c: -c["pop"])[:400]
         if q.city:
             nope.update({c["name"]: f"fica em {c['uf']}" for c in others})
+    if q.id in WHOLE:
+        have = {key(f.lstrip("?")) for i in items for f in [i["name"], *i["forms"]]}
+        rest = [n for n in (REVIEW.parent / "whole" / f"{WHOLE[q.id]}.txt").read_text(encoding="utf-8").splitlines() if n and n[0] != "#" and key(n) not in have]
+        tail = {"points": 85, "names": "; ".join(rest)}
     top = [i["score"] for i in items[:3]]
     if reverse is None:
         reverse = len(top) > 2 and top[0] - top[1] > 0.05
         # Who never saw the list has to begin by the same answer. By our second one, twice: the two are worth the same.
-        said = [next((n for n, a in enumerate(answers) if key(a[0]) == key(r["obvious"])), 99) for r in (read("blind", f"{q.id}.{n}") for n in (1, 4)) if r and "obvious" in r]
+        said = [next((n for n, a in enumerate(answers) if key(a[0]) == key(r["obvious"])), 99) for r in (read("blind", f"{q.id}.{n}") for n in FIRST) if r and "obvious" in r]
         if any(n > 1 for n in said):
             reverse = False
         elif said and all(n == 1 for n in said):

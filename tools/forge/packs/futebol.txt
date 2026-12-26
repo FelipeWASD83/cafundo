@@ -16,11 +16,11 @@ fut-gringo-br|jogador|Diga um estrangeiro que jogou em clube brasileiro|Jogador 
 fut-br-europa|jogador|Diga um brasileiro que jogou na Europa|De qualquer época, por qualquer clube europeu.|
 fut-goleiro-mundo|jogador|Diga um goleiro estrangeiro|De qualquer época.|f
 fut-bola-ouro|jogador|Diga alguém que ganhou ou ficou entre os três da Bola de Ouro|Premiação da France Football ou da Fifa, masculina ou feminina.|f
-fut-artilheiro|jogador|Diga um jogador com fama de craque ou de artilheiro nos anos 90|Homem que atuou naquela década, de qualquer país.|f
+# cut: fut-artilheiro|jogador|Diga um jogador com fama de craque ou de artilheiro nos anos 90|Homem que atuou naquela década, de qualquer país.|f
 fut-apelido-jog|apelido|Diga um jogador conhecido por apelido|O nome de campo não é o nome nem o sobrenome dele.|
 fut-apelido-craque|apelido|Diga um apelido de craque|Como "Fenômeno": o título, não o nome.|
 fut-dim|apelido|Diga um jogador com nome terminado em "inho" ou "ão"|O nome de campo tem de terminar assim.|r=ends:inho/ao
-fut-composto|apelido|Diga um jogador brasileiro com nome duplo ou com lugar no nome|Como os que levam "Paulista", "Carioca" ou dois prenomes.|
+# cut: fut-composto|apelido|Diga um jogador brasileiro com nome duplo ou com lugar no nome|Como os que levam "Paulista", "Carioca" ou dois prenomes.|
 fut-clube-sp|clube|Diga um clube paulista|Clube profissional do estado de São Paulo, atual ou extinto.|
 fut-clube-rj|clube|Diga um clube do Rio, de Minas ou do Espírito Santo|Clube profissional, atual ou extinto.|
 fut-clube-sul|clube|Diga um clube da região Sul|Clube profissional, atual ou extinto.|
@@ -34,7 +34,7 @@ fut-clube-ita|clube|Diga um clube italiano ou francês|De qualquer divisão, atu
 fut-clube-ale|clube|Diga um clube alemão, holandês ou belga|De qualquer divisão, atual ou extinto.|f
 fut-clube-arg|clube|Diga um clube sul-americano de fora do Brasil|De qualquer divisão, atual ou extinto.|f
 fut-clube-resto|clube|Diga um clube da Ásia, da África, da América do Norte ou do leste da Europa|De qualquer divisão, atual ou extinto.|f
-fut-cor|clube|Diga um clube que usa vermelho|Clube de qualquer país com vermelho entre as cores principais.|f
+# cut: fut-cor|clube|Diga um clube que usa vermelho|Clube de qualquer país com vermelho entre as cores principais.|f
 fut-apelido-clube|apelido|Diga um apelido de clube brasileiro|O apelido, não o nome oficial.|
 fut-mascote|clube|Diga um mascote de clube|O bicho, objeto ou personagem que representa um clube daqui.|
 fut-torcida|torcida|Diga uma torcida organizada ou um apelido de torcida|De clube brasileiro.|
@@ -50,15 +50,15 @@ fut-posicao|regra|Diga uma posição ou função no futebol|Nome atual ou antigo
 fut-giria|giria|Diga uma gíria do futebol|Palavra ou expressão de boleiro, torcida ou narrador.|
 fut-drible|giria|Diga um drible, passe, chute ou jeito de fazer gol|Nome de lance ou de jogada.|
 fut-regra|regra|Diga uma coisa da regra do jogo|Infração, punição, marcação do campo ou tempo de jogo.|
-fut-objeto|regra|Diga uma coisa que se vê num estádio em dia de jogo|Objeto, pessoa, comida ou parte do estádio.|
+# cut: fut-objeto|regra|Diga uma coisa que se vê num estádio em dia de jogo|Objeto, pessoa, comida ou parte do estádio.|
 fut-narrador|midia|Diga um narrador, comentarista ou repórter de futebol|Pessoa real do rádio, da TV ou da internet no Brasil.|
-fut-bordao|midia|Diga um bordão de narrador ou uma frase do futebol|Frase conhecida de narração, entrevista ou torcida.|
+# cut: fut-bordao|midia|Diga um bordão de narrador ou uma frase do futebol|Frase conhecida de narração, entrevista ou torcida.|
 fut-arbitro|midia|Diga um juiz ou um cartola|Árbitro, bandeirinha ou dirigente, do Brasil ou de fora.|f
 fut-idolo-rj|idolo|Diga um ídolo de Flamengo, Fluminense, Vasco ou Botafogo|Jogador ou técnico que marcou um dos quatro.|
 fut-idolo-sp|idolo|Diga um ídolo de Corinthians, Palmeiras, São Paulo ou Santos|Jogador ou técnico que marcou um dos quatro.|
 fut-idolo-sul|idolo|Diga um ídolo de Grêmio, Inter, Cruzeiro ou Atlético Mineiro|Jogador ou técnico que marcou um dos quatro.|
 fut-real-barca|idolo|Diga alguém que jogou no Real Madrid ou no Barcelona|Jogador de qualquer época.|f
-fut-premier|idolo|Diga alguém que jogou num grande da Inglaterra ou da Itália|United, City, Liverpool, Chelsea, Arsenal, Milan, Inter ou Juventus.|f
-fut-pai-filho|jogador|Diga um jogador que virou técnico, comentarista ou político|Ex-jogador, do Brasil ou de fora.|f
+# cut: fut-premier|idolo|Diga alguém que jogou num grande da Inglaterra ou da Itália|United, City, Liverpool, Chelsea, Arsenal, Milan, Inter ou Juventus.|f
+# cut: fut-pai-filho|jogador|Diga um jogador que virou técnico, comentarista ou político|Ex-jogador, do Brasil ou de fora.|f
 fut-escandalo|jogador|Diga um jogador folclórico do futebol brasileiro|Conhecido por confusão, frase, personagem ou lance curioso.|
 fut-marca|regra|Diga uma marca que já patrocinou ou vestiu time de futebol|Fornecedora de uniforme ou patrocinadora, do Brasil ou de fora.|f

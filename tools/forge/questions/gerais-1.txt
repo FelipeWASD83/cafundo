@@ -17,7 +17,7 @@ bebida-alc|comida|Diga uma bebida alcoólica|Tipo de bebida, não marca. Drinque
 drinque|comida|Diga um drinque ou coquetel|Mistura com nome próprio, como as de carta de bar.|
 bebida-sem|comida|Diga uma bebida sem álcool|Tipo de bebida, não marca.|
 cha|comida|Diga um chá|Planta ou mistura de que se faz chá.|
-cafe|comida|Diga um jeito de tomar ou preparar café|Nome de preparo ou de bebida com café.|
+# cut: cafe|comida|Diga um jeito de tomar ou preparar café|Nome de preparo ou de bebida com café.|
 carne-corte|comida|Diga um corte de carne de boi|Corte vendido em açougue no Brasil.|
 churrasco|comida|Diga uma coisa que vai na grelha do churrasco|Carne, legume ou outro alimento que se assa na churrasqueira.|
 peixe-comida|bicho|Diga um peixe|Peixe de rio, de mar ou de aquário.|
@@ -64,11 +64,11 @@ bicho-p|bicho|Diga um animal que começa com P|Nome comum do animal em portuguê
 bicho-t|bicho|Diga um animal que começa com T|Nome comum do animal em português.|r=starts:t
 bicho-4|bicho|Diga um animal com até cinco letras|Nome comum em português, contando as letras.|r=maxlen:5
 bicho-o|bicho|Diga um animal que termina em O|Nome comum do animal em português.|r=ends:o
-filhote|bicho|Diga um coletivo ou grupo de animais|A palavra para um grupo de bichos, como a de peixes ou a de abelhas.|
+# cut: filhote|bicho|Diga um coletivo ou grupo de animais|A palavra para um grupo de bichos, como a de peixes ou a de abelhas.|
 som-bicho|bicho|Diga um verbo que é som de bicho|O verbo do som que o animal faz, no infinitivo.|
 macaco|bicho|Diga um primata|Macaco, símio ou parente, com nome comum.|
 felino|bicho|Diga um felino ou canino selvagem|Espécie selvagem das famílias do gato e do cachorro.|
-aranha|bicho|Diga uma parte do corpo de bicho que gente não tem|Estrutura do corpo de animal que não existe no ser humano.|
+# cut: aranha|bicho|Diga uma parte do corpo de bicho que gente não tem|Estrutura do corpo de animal que não existe no ser humano.|
 desenho-cachorro|tv|Diga um cachorro famoso da ficção|De desenho, filme, quadrinho, livro, série ou jogo.|f
 bicho-ficcao|tv|Diga um bicho famoso de desenho ou filme, sem ser cachorro|Animal com nome próprio em desenho, filme, quadrinho ou série.|f
 flor|natureza|Diga uma flor|Planta conhecida pela flor.|

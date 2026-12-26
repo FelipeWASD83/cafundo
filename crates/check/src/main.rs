@@ -112,6 +112,9 @@ fn check_data(bank: &Bank, data: &Path, which: &[String]) -> bool {
         }
         let mut owner: HashMap<String, (usize, bool)> = HashMap::new();
         for (n, a) in q.answers.iter().enumerate() {
+            if a.tier == Tier::Bottom && a.source == "?" {
+                say(format!("“{}” is worth 100 and nobody looked for a source", a.name));
+            }
             let k = my_key(q, &a.name);
             if k.is_empty() {
                 say(format!("“{}” cannot be typed", a.name));
@@ -281,6 +284,10 @@ fn careless(name: &str) -> Vec<String> {
     out
 }
 
+fn apart(a: &str, b: &str) -> usize {
+    slips(&key(a).chars().collect::<Vec<_>>(), &key(b).chars().collect::<Vec<_>>(), 4)
+}
+
 /// One finger out of place.
 fn slip(bare: &str, luck: &mut Luck) -> String {
     let mut c: Vec<char> = bare.chars().collect();
@@ -323,6 +330,8 @@ fn typing_one(bank: &Bank, q: &Question) -> (usize, usize, usize, usize, usize, 
             clean += 1;
             match j.judge(&t, bank) {
                 Verdict::Accepted(Hit::Ranked(i)) if i == n => {}
+                // "Rio Preto" is a town and what people call another one: asking is right.
+                Verdict::Unsure(l) if l.contains(&Hit::Ranked(n)) && l.iter().any(|h| key(j.name(q, h)) == key(&t)) => {}
                 v => bad.push(format!("{}: “{t}” should be “{}” and was {}", q.id, a.name, tell(&j, q, &v))),
             }
         }
@@ -340,7 +349,7 @@ fn typing_one(bank: &Bank, q: &Question) -> (usize, usize, usize, usize, usize, 
                 match j.judge(&t, bank) {
                     Verdict::Accepted(Hit::Ranked(i)) if i == n => taken += 1,
                     Verdict::Unsure(list) if list.contains(&Hit::Ranked(n)) => asked += 1,
-                    Verdict::Accepted(h) if slips(&key(&t).chars().collect::<Vec<_>>(), &key(j.name(q, &h)).chars().collect::<Vec<_>>(), 1) > 0 && !std::iter::once(&q.answers[ranked(&h)].name).chain(&q.answers[ranked(&h)].forms).any(|f| cafundo_core::text::fold(f, q.gender) == cafundo_core::text::fold(&t, q.gender)) => {
+                    Verdict::Accepted(h) if apart(&t, j.name(q, &h)) > apart(&t, &a.name) && cafundo_core::text::fold(j.name(q, &h), q.gender) != cafundo_core::text::fold(&t, q.gender) && !std::iter::once(&q.answers[ranked(&h)].name).chain(&q.answers[ranked(&h)].forms).any(|f| cafundo_core::text::fold(f, q.gender) == cafundo_core::text::fold(&t, q.gender)) => {
                         // Became another answer that is not what was written.
                         bad.push(format!("{}: “{t}”, a slip of “{}”, was taken as “{}”", q.id, a.name, j.name(q, &h)));
                     }
@@ -358,7 +367,10 @@ fn typing_one(bank: &Bank, q: &Question) -> (usize, usize, usize, usize, usize, 
             }
             near += 1;
             if let Verdict::Accepted(Hit::Ranked(i)) = j.judge(&t, bank) {
-                let same = |s: &str| cafundo_core::text::fold(s, q.gender) == cafundo_core::text::fold(&t, q.gender) || key(s) == key(&t);
+                let same = |s: &str| {
+                    let bare = |k: &str| q.lead.iter().any(|l| k.strip_prefix(key(l).as_str()).is_some_and(|r| cafundo_core::text::fold(r, q.gender) == cafundo_core::text::fold(&t, q.gender)));
+                    cafundo_core::text::fold(s, q.gender) == cafundo_core::text::fold(&t, q.gender) || key(s) == key(&t) || bare(&key(s))
+                };
                 let right = std::iter::once(&q.answers[i].name).chain(&q.answers[i].forms).any(|f| same(f));
                 if !right {
                     bad.push(format!("{}: “{t}” is another word and was taken as “{}”", q.id, q.answers[i].name));
@@ -513,7 +525,8 @@ fn round(bank: &Bank, q: &Question, j: &Judge, fast: &[Vec<String>], smart: &[St
     match skill {
         // Whatever comes, not what everybody says.
         Skill::Weak => row.get(luck.below(row.len())).map_or(0, |a| value(a)),
-        Skill::Common => row.iter().map(|a| value(a)).find(|v| *v > 0).unwrap_or(0),
+        // In a hurry, one of the first two things that come.
+        Skill::Common => row.iter().skip(luck.below(2.min(row.len().max(1)))).map(|a| value(a)).find(|v| *v > 0).unwrap_or(0),
         Skill::Strong => {
             let mut votes: HashMap<String, usize> = HashMap::new();
             for _ in 0..7 {

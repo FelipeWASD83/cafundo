@@ -1,6 +1,8 @@
 """Somebody from another family of models, who never saw the lists, answers every question with all it remembers.
 
     python blind.py ROUND [ids or packs...]      ROUND 1 and 2: asks from nothing; 3 and 6: looks for more; 4 and 5: another model asks
+    python blind.py 7                            what another agent wrote in .forge/agent/respostas*.txt: "id: answer; answer; ..."; 8 and 9: the same, from respostas8* and
+                                                 respostas9*; 9 is a deep list to fill what is missing, not a test
 
 What is right and was refused goes to review/cego.txt. Prints the share of right answers that were refused, by pack, and
 the questions where the most obvious answer is not ours.
@@ -12,7 +14,7 @@ from collections import defaultdict
 
 import export
 from forge import QUESTIONS, read, save
-from llm import LUNA, ROOT, SOL, SONNET, WORK, ask, many, spent
+from llm import HAIKU, LUNA, ROOT, SOL, SONNET, WORK, ask, many, spent
 from text import key, plain
 
 ASK = {
@@ -68,12 +70,12 @@ def near(names, refused):
     return [n for i, n in enumerate(names) if i < 60 or any(w[:4] in pieces for w in plain(n).replace("-", " ").split())][:260]
 
 
-def judged(q, refused, listed):
+def judged(q, refused, listed, second_judge=SONNET):
     """A cheap judge looks at all of them. It is too strict, so what it calls wrong goes to a better one."""
     if not refused:
         return []
     first, wrong = opinion(LUNA, q, [a for a, _ in refused], listed)
-    second, _ = opinion(SONNET, q, wrong, listed) if wrong else ([], [])
+    second, _ = opinion(second_judge, q, wrong, listed) if wrong else ([], [])
     return first + second
 
 
@@ -104,7 +106,11 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     turn, wanted = sys.argv[1], set(sys.argv[2:])
     qs = [q for q in QUESTIONS if (not wanted or q.id in wanted or q.pack in wanted) and read("rank", q.id) and "out" not in export.REVIEWS.get(q.id, [])]
-    given = dict(zip((q.id for q in qs), many([lambda q=q: answers(q, turn) for q in qs], 48)))
+    if turn >= "7":
+        lines = [l for p in sorted((WORK / "agent").glob(f"respostas{'' if turn == '7' else turn}*.txt")) for l in p.read_text(encoding="utf-8").splitlines() if ":" in l]
+        written = {l.partition(":")[0].strip(): list({key(a): a.strip() for a in l.partition(":")[2].split(";") if key(a)}.values()) for l in lines}
+        qs = [q for q in qs if q.id in written]
+    given = written if turn >= "7" else dict(zip((q.id for q in qs), many([lambda q=q: answers(q, turn) for q in qs], 48)))
     given = {k: v for k, v in given.items() if v}
     table = WORK / f"blind{turn}.json"
     table.write_text(json.dumps(given, ensure_ascii=False), encoding="utf-8")
@@ -112,7 +118,7 @@ def main():
     got = json.loads(got)
     qs = [q for q in qs if q.id in got]
     names = {q.id: export.build(q)[0]["answers"] for q in qs}
-    right = many([lambda q=q: judged(q, [r for r in got[q.id]["refused"] if "Rule" not in r[1]], names[q.id]) for q in qs], 32)
+    right = many([lambda q=q: judged(q, [r for r in got[q.id]["refused"] if "Rule" not in r[1]], names[q.id], HAIKU if turn == "9" else SONNET) for q in qs], 32)
     table, obvious, lines = defaultdict(lambda: [0, 0, 0]), [], []
     for q, r in zip(qs, right):
         g = got[q.id]

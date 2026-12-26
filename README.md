@@ -1,0 +1,61 @@
+# Cafundó
+
+![Uma resposta rara achada no fundo do buraco](docs/fotos/rara.png)
+
+Jogo de conhecimentos gerais em português do Brasil. São sete perguntas abertas, do tipo "Diga uma fruta", com 25 segundos cada. Você escreve o que quiser e aperta Enter: quanto mais rara a resposta certa, mais fundo o Bolota, um tatu-bola de capacete, cava no quintal, e mais pontos você ganha. O máximo é 700.
+
+Um jogador, sem internet, no Windows. Feito em Rust, com Vulkan ou D3D12.
+
+## Como se pontua
+
+| Faixa | Pontos |
+|---|---|
+| Tá na cara | 10 |
+| Raspou a terra | 30 |
+| Cavou bonito | 60 |
+| Lá nos cafundós | 85 |
+| Relíquia | 100 |
+| Ouro de tolo (parece rara, mas todo mundo lembra) | 15 |
+
+Resposta recusada não encerra a rodada: dá para tentar outra enquanto houver pavio.
+
+## Modos
+
+- **Diário:** as mesmas sete perguntas para aquela data, uma tentativa, vira à meia-noite.
+- **Livre:** partidas à vontade, sem repetir pergunta recente nem gastar as próximas do diário.
+- **Arquivo:** os dias perdidos, sem contar para a sequência.
+- **Pacotes:** futebol, anime, jogos e Bíblia, cada um com recorde e progresso próprios.
+- **Ao contrário:** ganha quem der a resposta mais óbvia. O mundo vira do avesso e a placa muda de cor, para não haver engano.
+
+Os Achados guardam a sequência, os recordes, as médias e as respostas mais raras. Recusou uma resposta certa? No fim da partida dá para contestar, escolher a faixa, e ela passa a valer dali em diante.
+
+## Teclas
+
+Tudo funciona só com o teclado, só com o mouse ou só com o controle (menos escrever a resposta, que é do teclado).
+
+| Tecla | O que faz |
+|---|---|
+| Letras e Enter | escreve e manda a resposta |
+| Enter ou Espaço | pula a animação e segue |
+| Setas e Enter | anda pelos menus |
+| Esc | pausa ou volta |
+
+## Instalar
+
+```powershell
+cargo build --release -p cafundo
+```
+
+```powershell
+python tools\package.py
+```
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\install.ps1
+```
+
+Instala em `%LOCALAPPDATA%\Programs\Cafundo` e põe o atalho no Menu Iniciar. O progresso fica em `%LOCALAPPDATA%\Cafundo`, com cópia de segurança, e nenhuma versão nova apaga. Com `-Remove`, desinstala.
+
+## Conteúdo
+
+As perguntas, as respostas e os textos ficam em `data/`, separados do programa. Pacote novo é uma pasta em `data/pacotes`. De onde veio cada lista está em [FONTES.md](FONTES.md). As posições são estimativa, não pesquisa com gente.

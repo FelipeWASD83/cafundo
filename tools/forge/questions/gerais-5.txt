@@ -1,6 +1,6 @@
 comida-p|comida|Diga uma coisa de comer que começa com P|Ingrediente, prato, fruta, doce ou salgado. Marca não vale.|r=starts:p
 comida-c|comida|Diga uma coisa de comer que começa com C|Ingrediente, prato, fruta, doce ou salgado. Marca não vale.|r=starts:c
-comida-b|comida|Diga uma coisa de comer que começa com B|Ingrediente, prato, fruta, doce ou salgado. Marca não vale.|r=starts:b
+# cut: comida-b|comida|Diga uma coisa de comer que começa com B|Ingrediente, prato, fruta, doce ou salgado. Marca não vale.|r=starts:b
 comida-m|comida|Diga uma coisa de comer que começa com M|Ingrediente, prato, fruta, doce ou salgado. Marca não vale.|r=starts:m
 comida-jp|comida|Diga uma comida japonesa, chinesa ou coreana|Prato, doce ou ingrediente típico, com o nome usado no Brasil.|f
 comida-it|comida|Diga uma comida italiana ou francesa|Prato, doce, pão ou molho típico, com o nome usado no Brasil.|f
@@ -11,25 +11,25 @@ marca-snack|comida|Diga uma marca de biscoito, salgadinho ou sorvete|Marca ou pr
 bicho-m|bicho|Diga um animal que começa com M|Nome comum do animal em português.|r=starts:m
 bicho-g|bicho|Diga um animal que começa com G|Nome comum do animal em português.|r=starts:g
 bicho-l|bicho|Diga um animal que começa com L|Nome comum do animal em português.|r=starts:l
-bicho-b|bicho|Diga um animal que começa com B|Nome comum do animal em português.|r=starts:b
+# cut: bicho-b|bicho|Diga um animal que começa com B|Nome comum do animal em português.|r=starts:b
 bicho-australia|bicho|Diga um animal que não existe solto no Brasil|Animal silvestre que não é nativo nem invasor aqui.|
 pais-m|mundo|Diga um país que começa com M ou com B|País reconhecido, com o nome usado no Brasil. O Brasil vale.|r=starts:m/b
-pais-g|mundo|Diga um país que começa com G, T ou N|País reconhecido, com o nome usado no Brasil.|r=starts:g/t/n
+# cut: pais-g|mundo|Diga um país que começa com G, T ou N|País reconhecido, com o nome usado no Brasil.|r=starts:g/t/n
 pais-duas|mundo|Diga um país com o nome de mais de uma palavra|País reconhecido, com o nome usado no Brasil.|r=words:2
-cidade-s|brasil|Diga uma cidade brasileira que começa com S e não é nome de santo|Município do Brasil. Vale capital.|city;r=starts:s+notsaint
+cidade-s|brasil|Diga uma cidade brasileira que começa com S, sem ser São, Santo ou Santa|Município do Brasil. Vale capital.|city;r=starts:s+notsaint
 cidade-b|brasil|Diga uma cidade brasileira que começa com B|Município do Brasil. Vale capital.|city;r=starts:b
 cidade-g|brasil|Diga uma cidade brasileira que começa com G|Município do Brasil. Vale capital.|city;r=starts:g
 cidade-t|brasil|Diga uma cidade brasileira que começa com T|Município do Brasil. Vale capital.|city;r=starts:t
 cidade-r|brasil|Diga uma cidade brasileira que começa com R|Município do Brasil. Vale capital.|city;r=starts:r
-cidade-agua|brasil|Diga uma cidade brasileira com nome de mais de duas palavras|Município do Brasil. Conta "do", "de" e "da" como palavra.|city;r=words:3
+# cut: cidade-agua|brasil|Diga uma cidade brasileira com nome de mais de duas palavras|Município do Brasil. Conta "do", "de" e "da" como palavra.|city;r=words:3
 nome-mulher-c|nomes|Diga um nome de mulher que começa com C|Prenome usado no Brasil.|r=starts:c
 nome-mulher-r|nomes|Diga um nome de mulher que começa com R|Prenome usado no Brasil.|r=starts:r
 nome-homem-e|nomes|Diga um nome de homem que começa com E|Prenome usado no Brasil.|r=starts:e
 nome-homem-m|nomes|Diga um nome de homem que começa com M|Prenome usado no Brasil.|r=starts:m
-nome-homem-o|nomes|Diga um nome de homem que não termina em O|Prenome masculino usado no Brasil.|r=notends:o
-nome-curto|nomes|Diga um nome de pessoa com até quatro letras|Prenome usado no Brasil, de homem ou de mulher.|r=maxlen:4
-musica-mulher|musica|Diga uma música brasileira com nome de mulher no título|Canção de artista brasileiro com nome feminino no título.|
-musica-lugar|musica|Diga uma música brasileira que tem lugar, bicho ou comida no título|Canção de artista brasileiro.|
+# cut: nome-homem-o|nomes|Diga um nome de homem que não termina em O|Prenome masculino usado no Brasil.|r=notends:o
+# cut: nome-curto|nomes|Diga um nome de pessoa com até quatro letras|Prenome usado no Brasil, de homem ou de mulher.|r=maxlen:4
+# cut: musica-mulher|musica|Diga uma música brasileira com nome de mulher no título|Canção de artista brasileiro com nome feminino no título.|
+# cut: musica-lugar|musica|Diga uma música brasileira que tem lugar, bicho ou comida no título|Canção de artista brasileiro.|
 novela-7|tv|Diga uma novela das seis ou das sete|Novela da Globo exibida num desses horários, estreada até 2025.|
 novela-9|tv|Diga uma novela das oito ou das nove|Novela da Globo exibida no horário nobre, estreada até 2025.|
 infantil-tv|tv|Diga um programa ou apresentador infantil da TV brasileira|Programa, apresentador, personagem ou grupo infantil.|
@@ -37,7 +37,7 @@ hanna|tv|Diga um personagem de desenho antigo, dos tempos da TV de tubo|Personag
 potter|livro|Diga um personagem de Harry Potter ou de O Senhor dos Anéis|Personagem dos livros ou dos filmes das duas sagas.|f
 starwars|cinema|Diga um personagem de saga de cinema, como Star Wars ou Matrix|Personagem de filme com atores que tem continuação.|f
 marvel|cinema|Diga um personagem da Marvel ou da DC|Herói, vilão ou coadjuvante das duas editoras.|f
-aeroporto|brasil|Diga um aeroporto, rodovia, avenida ou ponte do Brasil|Via ou aeroporto com nome próprio ou número conhecido.|
+# cut: aeroporto|brasil|Diga um aeroporto, rodovia, avenida ou ponte do Brasil|Via ou aeroporto com nome próprio ou número conhecido.|
 universidade|escola|Diga uma universidade ou faculdade do Brasil|Instituição de ensino superior. Vale a sigla.|
 marca-beleza|roupa|Diga uma marca de perfume, maquiagem ou cosmético|Marca vendida no Brasil.|f
 marca-luxo|roupa|Diga uma marca de luxo, de relógio ou de joia|Marca de qualquer país.|f
@@ -48,9 +48,9 @@ palavra-gu|palavra|Diga uma palavra que começa com I|Palavra do dicionário. No
 palavra-l|palavra|Diga uma palavra que termina em L|Palavra do dicionário. Nome próprio não vale.|x;r=ends:l
 palavra-fim-z|palavra|Diga uma palavra que termina em Z|Palavra do dicionário. Nome próprio não vale.|x;r=ends:z
 palavra-v|palavra|Diga uma palavra que começa com V e tem até cinco letras|Palavra do dicionário. Nome próprio não vale.|x;r=starts:v+maxlen:5
-corpo-doenca-crianca|corpo|Diga uma coisa que se faz ou se usa quando se está gripado|Remédio, comida, objeto ou costume.|
+# cut: corpo-doenca-crianca|corpo|Diga uma coisa que se faz ou se usa quando se está gripado|Remédio, comida, objeto ou costume.|
 pimenta|comida|Diga uma fruta que não nasceu no Brasil|Fruta de origem estrangeira, mesmo que se plante aqui.|
 fruta-br|comida|Diga uma fruta nativa do Brasil|Fruta que já existia aqui antes dos portugueses.|
-sobremesa|comida|Diga uma sobremesa de restaurante|Doce servido depois da refeição, brasileiro ou de fora.|
+# cut: sobremesa|comida|Diga uma sobremesa de restaurante|Doce servido depois da refeição, brasileiro ou de fora.|
 comida-mandioca|comida|Diga uma comida feita de milho ou de mandioca|Prato, doce, farinha ou bebida que leva um dos dois como base.|
-comida-ovo|comida|Diga um prato que leva ovo, leite ou queijo como ingrediente principal|Prato doce ou salgado conhecido no Brasil.|
+# cut: comida-ovo|comida|Diga um prato que leva ovo, leite ou queijo como ingrediente principal|Prato doce ou salgado conhecido no Brasil.|

@@ -47,6 +47,11 @@ def main():
             items = got[2]
             best = [i["name"] for i in items if i["points"] == 100 and len(old.get(i["name"], [])) < 3]
             rest = [i["name"] for i in items if i["points"] in (15, 60, 85) and not i["what"] and i["name"] not in old]
+            # In the packs, what has a page of its own was already checked twice: the cheap one only writes the line.
+            if q.pack != "gerais":
+                paged = {i["name"] for i in items if i.get("page") or i["name"] in export.TITLES}
+                rest += [n for n in best if n in paged and n not in old]
+                best = [n for n in best if n not in paged]
             jobs += [(q, SONNET, best, "tell-best")] * bool(best) + [(q, LUNA, rest, "tell")] * bool(rest)
         if not jobs:
             break

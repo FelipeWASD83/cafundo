@@ -1,15 +1,18 @@
 """Normalising and spelling rules shared by the data tools. The game has its own copy in Rust (crates/core/src/text.rs)."""
+from functools import lru_cache
 import re
 import unicodedata
 
 ARTICLES = {"o", "a", "os", "as", "um", "uma"}
 
 
+@lru_cache(None)
 def plain(s):
-    s = unicodedata.normalize("NFD", s.lower().replace("ß", "ss").replace("æ", "ae").replace("ø", "o"))
+    s = unicodedata.normalize("NFD", s.lower().replace("ß", "ss").replace("æ", "ae").replace("ø", "o").replace("\u00b5", "\u03bc"))
     return "".join(c for c in s if not unicodedata.combining(c))
 
 
+@lru_cache(None)
 def words(s):
     s = plain(s).replace("&", " e ")
     s = re.sub(r"['’`´.]", "", s)
@@ -19,6 +22,7 @@ def words(s):
     return out
 
 
+@lru_cache(None)
 def key(s):
     return "".join(words(s))
 

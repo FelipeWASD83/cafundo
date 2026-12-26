@@ -15,7 +15,7 @@ jog-navegador|jogo|Diga um jogo de navegador, de rede social ou de site de jogui
 jog-tiro|genero|Diga um jogo de tiro|Primeira ou terceira pessoa, ou de nave.|f
 jog-luta|genero|Diga um jogo de luta ou de briga de rua|Um contra um ou de andar e bater.|f
 jog-corrida|genero|Diga um jogo de corrida|De carro, kart, moto ou outro veículo.|f
-jog-esporte|genero|Diga um jogo de esporte|Qualquer modalidade.|f
+jog-esporte|genero|Diga um videogame de esporte|O nome do jogo, de qualquer modalidade. O nome do esporte não vale.|f
 jog-rpg|genero|Diga um RPG|De turno, de ação, de mesa adaptado ou online.|f
 jog-plataforma|genero|Diga um jogo de plataforma ou de pular|Em 2D ou 3D.|f
 jog-terror|genero|Diga um jogo de terror ou sobrevivência|Com medo, zumbi ou sobrevivência como tema.|f
@@ -25,8 +25,8 @@ jog-indie|genero|Diga um jogo indie|Feito por estúdio pequeno ou independente.|
 jog-mundo|genero|Diga um jogo de mundo aberto|Mapa livre para explorar.|f
 jog-online|genero|Diga um jogo online de várias pessoas|MMO, MOBA, battle royale ou competitivo.|f
 jog-brasil|genero|Diga um jogo brasileiro ou que se passa no Brasil|Feito aqui, adaptado aqui ou com fase brasileira.|f
-jog-coop|genero|Diga um jogo para jogar junto no sofá|Com dois ou mais jogadores na mesma tela.|f
-jog-dificil|genero|Diga um jogo famoso por ser difícil|Com reputação de difícil.|f
+# cut: jog-coop|genero|Diga um jogo para jogar junto no sofá|Com dois ou mais jogadores na mesma tela.|f
+# cut: jog-dificil|genero|Diga um jogo famoso por ser difícil|Com reputação de difícil.|f
 jog-franquia|jogo|Diga uma série de jogos com três jogos ou mais|Nome da franquia.|f
 jog-mario|personagem|Diga um personagem do universo do Mario|Aliado, inimigo ou chefe de qualquer jogo.|f
 jog-sonic|personagem|Diga um personagem de Sonic, Crash ou Mega Man|De qualquer jogo das três séries.|f
@@ -48,15 +48,15 @@ jog-poke-ini|personagem|Diga um Pokémon inicial, lendário ou uma evolução de
 jog-arma|coisa|Diga uma arma de videogame|Com nome próprio ou tipo marcante, inclusive as reais de jogo de tiro.|f
 jog-item|coisa|Diga um item ou poder que se pega em jogo|Moeda, cura, melhoria ou poder.|f
 jog-fase|coisa|Diga uma fase, mapa ou lugar de videogame|Com nome próprio.|f
-jog-golpe|coisa|Diga um golpe, magia ou código famoso de videogame|Com nome, comando ou código conhecido.|f
+# cut: jog-golpe|coisa|Diga um golpe, magia ou código famoso de videogame|Com nome, comando ou código conhecido.|f
 jog-veiculo|coisa|Diga um veículo, nave ou montaria de videogame|Com nome ou de tipo marcante.|f
 jog-console|aparelho|Diga um videogame que não é PlayStation nem Xbox|Console, portátil, clone ou micro.|f
-jog-acessorio|aparelho|Diga um acessório ou uma peça de videogame|Controle, cartão, cabo, pistola e outros.|f
+# cut: jog-acessorio|aparelho|Diga um acessório ou uma peça de videogame|Controle, cartão, cabo, pistola e outros.|f
 jog-empresa|empresa|Diga uma empresa de videogame|Produtora, publicadora ou fabricante, atual ou extinta.|f
 jog-criador|empresa|Diga um criador, dublador, streamer ou jogador profissional de videogame|Pessoa real.|f
 jog-genero|cultura|Diga um gênero ou tipo de jogo|Gênero, subgênero ou modo.|f
 jog-termo|cultura|Diga uma gíria ou palavra de gamer|Termo usado por quem joga.|f
-jog-tela|cultura|Diga uma coisa que aparece na tela durante o jogo|Elemento de interface ou de menu.|f
-jog-musica|cultura|Diga um jogo com música inesquecível|Conhecido pela trilha ou por um tema.|f
-jog-loja|cultura|Diga uma loja, revista, site, evento ou canal de videogame|Do Brasil ou de fora, atual ou extinto.|f
+# cut: jog-tela|cultura|Diga uma coisa que aparece na tela durante o jogo|Elemento de interface ou de menu.|f
+# cut: jog-musica|cultura|Diga um jogo com música inesquecível|Conhecido pela trilha ou por um tema.|f
+# cut: jog-loja|cultura|Diga uma loja, revista, site, evento ou canal de videogame|Do Brasil ou de fora, atual ou extinto.|f
 jog-filme|cultura|Diga um jogo que virou filme, série ou desenho|Adaptação lançada até 2025.|f

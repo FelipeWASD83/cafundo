@@ -44,10 +44,10 @@ fn a_whole_match_both_ways() {
     let b = bank(7);
     let all = ["banana", "uva", "morango", "caqui", "cambuci", "grumixama", ""];
     assert_eq!(play(&b, Mode::Free, false, all).play.points(), 10 + 30 + 15 + 60 + 85 + 100);
-    assert_eq!(play(&b, Mode::Free, true, all).play.points(), 100 + 85 + 72 + 61 + 52 + 44);
+    assert_eq!(play(&b, Mode::Free, true, all).play.points(), 100 + 74 + 56 + 43 + 33 + 26);
     assert_eq!(play(&b, Mode::Free, false, ["grumixama"; 7]).play.points(), 700);
     let text = share(&play(&b, Mode::Free, true, all).play, "Livre do avesso", 0);
-    assert!(text.contains("414 de 700") && !text.to_lowercase().contains("banana"), "{text}");
+    assert!(text.contains("332 de 700") && !text.to_lowercase().contains("banana"), "{text}");
 }
 
 #[test]

@@ -1,0 +1,20 @@
+# Hand review of the anime pack.
+ani-deathnote: add=L|10|L Lawliet,Ryuzaki,Lawliet|o detetive que caça o Kira;; 100=Naomi Misora,Rei Penber,Raye Penber,Gelus,Solf J. Kimblee,Selim Bradley,Van Hohenheim,Izumi Curtis,Scieszka
+ani-aot: 100=Keith Shadis,Onyankopon,Dot Pixis,Kenny Ackerman,Mike Zacharias,Hannes,Moblit,Ilse Langnar,Kiyomi Azumabito,Willy Tybur
+ani-jujutsu: 100=Hiromi Higuruma,Quanxi,Kishibe,Hajime Kashimo,Naobito Zenin,Yuki Tsukumo,Kobeni Higashiyama,Kobeni,Himeno,Atsuya Kusakabe,Angel Devil
+ani-kimetsu: 100=Yoriichi Tsugikuni,Yoriichi,Gyutaro,Susamaru,Kaigaku,Murata,Hotaru Haganezuka,Kagaya Ubuyashiki,Enmu,Hantengu
+ani-naruto: drop=Victor;; 100=Hanzo,Shisui Uchiha,Kimimaro,Konan,Chiyo,Shizune,Kushina Uzumaki,Kaguya Otsutsuki,Hashirama Senju,Zabuza Momochi
+ani-magica: drop=Winx;; nope=Winx>é desenho italiano;; nope=O Clube das Winx>é desenho italiano;; nope=Três Espiãs Demais>é desenho francês;; nope=As Meninas Superpoderosas>é desenho americano
+ani-grupo: drop=Santuário
+ani-espada: 100=Jubei Yagyu,Mugen,Jin,Toshiro Hijikata,Hijikata Toshiro,Thorfinn,Griffith,Hajime Saito,Sesshomaru,Himura,Ryoma,Goemon Ishikawa
+ani-golpe: 100=Cólera do Dragão,Trovão Aurora,Execução Aurora,Makankosappo,Exclamação de Atena,Explosão Galáctica,Rei Gun,Black Kamehameha,Tsubame Gaeshi,Kaio-ken,Corrente de Andrômeda
+ani-jutsu: 100=Edo Tensei,Kirin,Hiraishin no Jutsu,Izanagi,Aldeia Oculta da Grama,Aldeia Oculta da Chuva,Clã Senju,Clã Kaguya,Kuchiyose no Jutsu,Clã Hozuki
+ani-transform: 100=Mugetsu,Vasto Lorde,Modo Barion,Hollowficação,Tensa Zangetsu,Armadura Divina,Oozaru,Marca do Caçador,Gear 3,Susanoo
+ani-arma: 100=Tessaiga,Dragon Slayer,Sakabatou,Báculo Lunar,Scouter,Rastreador,Armadura de Sagitário,Samehada,Radar do Dragão,Nimbus,Poneglyph,Log Pose
+ani-akuma: 100=Mera Mera no Mi,Ope Ope no Mi,Bara Bara no Mi,Suna Suna no Mi,Kira Kira no Mi,Alquimia,Reatsu,Cosmo,Zawarudo
+ani-lugar: 100=Skypiea,Karakura,Magnolia,Tokyo-3,Tóquio-3,Jusenkyo,Kame House,Ilha Greed,Thriller Bark,Santuário de Atena,Amestris,Impel Down
+ani-dublador: 100=Letícia Quinto,Tânia Gaidarji,Fátima Noya,Luiz Antônio Lobue,Francisco Bretas,Marcelo Pissardini,Raquel Marinho,Jorge Vasconcellos,Gileno Santoro
+ani-mestre: drop=Mestre Splinter;; nope=Mestre Splinter>é das Tartarugas Ninja, desenho americano;; nope=Mestre Yoda>é de Star Wars
+ani-vilao: drop=Coringa,Shredder;; nope=Coringa>é dos quadrinhos do Batman;; nope=Thanos>é da Marvel
+ani-tokusatsu: nope=Power Rangers>é a versão americana dos Super Sentai
+ani-magica: drop=K-On!

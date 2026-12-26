@@ -23,6 +23,8 @@ pub fn plain(s: &str) -> String {
             'ß' => out.push_str("ss"),
             'æ' => out.push_str("ae"),
             'œ' => out.push_str("oe"),
+            // The sign of "micro" and the Greek letter are the same to who types.
+            '\u{b5}' => out.push('\u{3bc}'),
             // Combining accents: what some keyboards and pasted text send.
             '\u{300}'..='\u{36f}' => {}
             c => out.push(c),

@@ -1,0 +1,64 @@
+# Hand review of the general questions, first part.
+queijo: nope=Catupiry>é marca: o tipo é requeijão;; 100=Halloumi,Pecorino,Queijo do Marajó,Manchego,Gorgonzola dolce,Grana padano,Queijo Serra da Estrela,Queijo de coalho com orégano,Limburger,Taleggio
+bebida-alc: nope=Caipirinha>é drinque: aqui vale o tipo de bebida
+biscoito: nope=Passatempo>é marca, e aqui vale o tipo
+bombom: nope=Ypê>não é comida nem bebida;; nope=Omo>não é comida nem bebida
+refrigerante: add=Tubaína|30||marca de São Paulo que virou nome de refrigerante popular;; form=Guaraná Antarctica>guaraná
+cafe-manha: nope=Café com leite>é de beber, e aqui vale o que se come
+ave: 85=Pimentão
+cachorro: nope=Vira-lata>é o cachorro sem raça definida
+gato: nope=Vira-lata>é o gato sem raça definida;; nope=Frajola>é um jeito de ser malhado, não uma raça
+bicho-mar: nope=Tubarão>é peixe
+osso: drop=Canela;; form=Tíbia>canela;; 30=Tíbia;; nope=Braço>é parte do corpo: tem mais de um osso;; nope=Perna>é parte do corpo: tem mais de um osso;; nope=Coluna>é um conjunto de ossos: vale o nome de um deles;; 85=Os acetabuli
+praia: drop=Salvador,Mata de São João,Salvador
+parque-br: drop=Cachoeira,Gruta
+pedra: 85=Diamante Cullinan,Diamante Hope,Diamante Koh-i-Noor,Safira Logan,Safira Stuart,Pedra Dom Pedro,Pérola Quahog
+clima: 85=Grande Mancha Vermelha
+corpo-fora: 100=Lóbulo da orelha,Cutícula,Cangote,Jarrete,Têmpora,Dobra do cotovelo,Buço
+musculo: name=Bíceps braquial>Bíceps;; name=Tríceps braquial>Tríceps;; name=Peitoral maior>Peitoral;; name=Glúteo máximo>Glúteo;; form=Gastrocnêmio>panturrilha,batata da perna;; form=Reto abdominal>abdômen,abdominal,abdome;; nope=Coxa>é parte do corpo, com vários músculos;; nope=Perna>é parte do corpo, com vários músculos
+fobia: 100=Tanatofobia,Triscaidecafobia,Hipopotomonstrosesquipedaliofobia,Catsaridafobia,Gerascofobia,Ailurofobia
+coisa-hospital: 85=Endocrinologista
+cidade-ne: nope=Porto de Galinhas>é praia de Ipojuca, não cidade
+cidade-m: 100=Marechal Deodoro,Mangaratiba,Morro do Chapéu,Milagres
+cidade-i: 100=Itacaré,Ilha Solteira,Igarassu,Itapipoca
+cidade-sp: 100=Ilha Solteira,Holambra,São Luiz do Paraitinga,Iguape
+cidade-fim-o: 100=Canindé de São Francisco,Rio do Fogo
+giria-net: drop=Beleza,Tá
+giria-bebado: 100=Borracho,Pra lá de Bagdá,Com os pés redondos,Truviscado
+giria-bonito: add=Cheiroso|60
+giria-amigo: 85=Nakama;; 100=Chapa,Chegado,Truta,Tchê,Camaradinha
+regional-sul: drop=Bah tchê,Bah tri;; name=Capaz vivente>Capaz;; 100=Lagartear,Guaipeca,Pechada,Tchê loco
+regional-ne: drop=Isso é massa;; 60=Égua
+saudacao: 85=Güle güle,Ahoy
+nome-flor: 60=Berilo,Regina
+pais-i: 100=Letônia,Liechtenstein,Ilhas Marshall
+pais-america: 100=Dominica,Belize,Granada,Santa Lúcia
+lingua-morta: 100=Samba Lelê,Sinhá Marreca,Num ninho de mafagafos
+presidente: drop=Hamilton Mourão;; drop=José Alencar;; nope=Hamilton Mourão>foi vice, e não presidente;; nope=José Alencar>foi vice, e não presidente
+militar: 85=Prefeito do acampamento,Prefeito da frota,Rittmeister,Jemadar,Optio,Wonsu,Primipilo,Marechal da União Soviética,Almirante da Frota da União Soviética;; 100=Contra-almirante,Capitão de corveta,Vice-almirante,Brigadeiro,Capitão de mar e guerra,Aspirante a oficial,Taifeiro
+profissao-a: 85=Alvazil,Arrabi-mor,Arquiatro,Áugure
+navegador: name=Bandeirante Domingos Jorge Velho>Domingos Jorge Velho
+escritorio: add=Café|30||;; form=Café>cafezinho
+escola-samba: 100=Cacique de Ramos,Simpatia é Quase Amor,Suvaco do Cristo,Tom Maior,Águia de Ouro,Paraíso do Tuiuti,Rosas de Ouro
+circo: drop=Circo;; 100=Piolin,Carequinha,Mulher barbada
+costura: 100=Bastidor,Overloque,Giz de alfaiate
+maquiagem: drop=Maquiagem
+operadora: out
+monica: 100=Thuga,Cranicola,Bugu,Chovinista,Nimbus,Muminho,Ozzy
+musica-crianca: 100=Samba Lelê,Fui no Itororó,A Linda Rosa Juvenil,Capelinha de melão,Peixe vivo
+verbo-boca: 100=Bochechar,Gargarejar,Abocanhar
+personagem-desenho: 85=Professor Girafales
+novela-mexicana: form=Rebelde>RBD;; nope=Chaves>é seriado, não novela;; nope=Chapolin>é seriado, não novela
+bordao: add=Cala a boca, Galvão|85||a frase que virou o assunto mais falado do mundo na Copa de 2010
+musica-carnaval: add=Parabéns pra Você|30
+console: drop=Videogame
+computador: drop=Adaptador de vídeo;; form=Placa de vídeo>Adaptador de vídeo
+pais-ilha: nope=Austrália>costuma contar como continente, não como ilha
+cobra: 100=Boiuçu,Suaçuboia,Cobra-papagaio,Salamanta
+fruta-br: drop=Mamão;; drop=Acerola;; nope=Mamão>veio do México e da América Central;; nope=Acerola>veio das Antilhas e da América Central;; nope=Banana>veio da Ásia;; nope=Manga>veio da Índia
+pimenta: nope=Abacaxi>nasceu por aqui mesmo, na América do Sul
+bicho-m: 100=Mutum,Mocó,Maçarico,Mão-pelada,Muçurana,Mangusto
+palavra-v: 100=Viés,Verve,Vetor
+parente: 100=Concunhado,Trisavô,Consogro,Tio-avô,Tataravô,Bisneto;; nope=Padrinho>é de batismo ou de casamento: pode nem ser da família
+universidade: 100=Universidade Federal da Integração Latino-Americana,Instituto Tecnológico de Aeronáutica,Universidade Federal do Recôncavo da Bahia
+bicho-l: 85=Leontopithecus rosalia,Leopardus wiedii,Leontopithecus chrysomelas,Leopardus pardalis

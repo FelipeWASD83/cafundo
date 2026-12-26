@@ -11,8 +11,8 @@ ani-terror|obra|Diga um anime de terror, suspense ou mistério|Obra com esse tom
 ani-isekai|obra|Diga um anime de fantasia ou de outro mundo|Fantasia, magia medieval ou isekai.|f
 ani-comedia|obra|Diga um anime engraçado|Obra em que a comédia é parte principal.|f
 ani-manga|obra|Diga um mangá|Quadrinho japonês, com ou sem anime.|f
-ani-curto|obra|Diga um anime com nome de uma palavra só|O nome mais usado, em português, inglês ou japonês.|f;r=words1
-ani-triste|obra|Diga um anime conhecido por fazer chorar|Série ou filme com fama de triste.|f
+# cut: ani-curto|obra|Diga um anime com nome de uma palavra só|O nome mais usado, em português, inglês ou japonês.|f;r=words1
+# cut: ani-triste|obra|Diga um anime conhecido por fazer chorar|Série ou filme com fama de triste.|f
 ani-2020|obra|Diga um anime que estreou de 2015 para cá|Série cuja primeira temporada saiu de 2015 a 2025.|f
 ani-antigo|obra|Diga um anime que estreou antes do ano 2000|Série, OVA ou filme lançado até 1999.|f
 ani-naruto|personagem|Diga um personagem de Naruto|Naruto, Shippuden ou Boruto.|f
@@ -38,8 +38,8 @@ ani-mestre|personagem|Diga um mestre, professor ou mentor de anime|Quem ensina o
 ani-pet|personagem|Diga um mascote, bicho ou criatura de anime|Com nome próprio. Vale Pokémon e Digimon.|f
 ani-espada|personagem|Diga um espadachim ou guerreiro de anime|Personagem conhecido por lutar com lâmina.|f
 ani-loiro|personagem|Diga um personagem de anime de cabelo loiro ou branco|Pela cor habitual no anime, transformado ou não.|f
-ani-oculos|personagem|Diga um personagem de anime que é criança ou adolescente gênio|Conhecido pela inteligência.|f
-ani-morre|personagem|Diga um personagem de anime que morre na história|Morte mostrada na obra, mesmo que volte depois.|f
+# cut: ani-oculos|personagem|Diga um personagem de anime que é criança ou adolescente gênio|Conhecido pela inteligência.|f
+# cut: ani-morre|personagem|Diga um personagem de anime que morre na história|Morte mostrada na obra, mesmo que volte depois.|f
 ani-golpe|mundo|Diga um golpe, técnica ou magia de anime|Com o nome usado na dublagem ou no original.|f
 ani-jutsu|mundo|Diga um jutsu, uma aldeia ou um clã de Naruto|Nome em português ou em japonês.|f
 ani-transform|mundo|Diga uma transformação ou forma especial de anime|Estado, nível ou modo com nome.|f
@@ -51,9 +51,9 @@ ani-raca|mundo|Diga uma raça, espécie ou tipo de ser de anime|Povo, monstro ou
 ani-termo|cultura|Diga uma palavra que todo otaku usa|Termo de fã de anime e mangá.|f
 ani-honorifico|cultura|Diga uma palavra japonesa que se aprende vendo anime|Expressão, tratamento ou exclamação, com nossas letras.|f
 ani-genero|cultura|Diga um gênero ou tipo de anime e mangá|Classificação por público, tema ou formato.|f
-ani-cliche|cultura|Diga um clichê de anime|Situação ou tipo de personagem que se repete.|f
-ani-comida|cultura|Diga uma comida ou bebida que aparece em anime|Prato ou bebida japonesa comum nas histórias.|f
-ani-cosplay|cultura|Diga uma coisa que se encontra em evento de anime|Objeto, atração, comida ou pessoa.|f
+# cut: ani-cliche|cultura|Diga um clichê de anime|Situação ou tipo de personagem que se repete.|f
+# cut: ani-comida|cultura|Diga uma comida ou bebida que aparece em anime|Prato ou bebida japonesa comum nas histórias.|f
+# cut: ani-cosplay|cultura|Diga uma coisa que se encontra em evento de anime|Objeto, atração, comida ou pessoa.|f
 ani-estudio|bastidor|Diga um estúdio de animação japonês|Atual ou extinto.|f
 ani-autor|bastidor|Diga um mangaká ou diretor de anime|Pessoa real.|f
 ani-dublador|bastidor|Diga um dublador brasileiro de anime|Pessoa real que dublou ao menos um anime.|
