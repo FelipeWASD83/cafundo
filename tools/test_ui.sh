@@ -6,7 +6,7 @@ out="$TEMP/cafundo-tests"; mkdir -p "$out"
 newest() { ls -t target/debug/build/cafundo/*/out/$1-*.exe | head -1; }
 i=$PWD/$(newest interface); s=$PWD/$(newest sound)
 cd crates/game
-for t in a_whole every_letter controller every_text everything; do nice -n 19 timeout 500 "$i" $t --nocapture > "$out/$t" 2>&1 & done
+for t in a_whole every_letter controller every_text everything slow_mouse; do nice -n 19 timeout 500 "$i" $t --nocapture > "$out/$t" 2>&1 & done
 nice -n 19 timeout 500 "$s" > "$out/sound" 2>&1 &
 wait
-for t in a_whole every_letter controller every_text everything sound; do echo "== $t: $(grep "test result" "$out/$t")"; grep -v "^test \|^running\|^$\|BACKTRACE\|^failures\|test result\|^    [a-z_]*$" "$out/$t" | cut -c1-230 | head -${1:-45}; done
+for t in a_whole every_letter controller every_text everything slow_mouse sound; do echo "== $t: $(grep "test result" "$out/$t")"; grep -v "^test \|^running\|^$\|BACKTRACE\|^failures\|test result\|^    [a-z_]*$" "$out/$t" | cut -c1-230 | head -${1:-45}; done

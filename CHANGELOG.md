@@ -1,5 +1,12 @@
 # Mudanças
 
+## 1.1.1 (27/12/2026)
+
+**Corrigido**
+
+- O botão debaixo do mouse acende mesmo com a mão devagar. Em monitor de muitos quadros por segundo ele podia ficar apagado.
+- Com o mouse, só acende o que está debaixo dele. Antes o último botão continuava aceso depois que o cursor saía, e a área de clique parecia errada.
+
 ## 1.1.0 (26/12/2026)
 
 **Novo**
