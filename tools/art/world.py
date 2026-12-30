@@ -371,7 +371,7 @@ def main():
         if name.startswith(("bolota_", "ball_", "tier_", "rev_")):
             ALL[name + "_big"] = ALL[name].double()
     # what belongs to a pack goes to the folder of the pack: the game does not know its name
-    for pack in ("futebol", "anime", "jogos", "biblia", "telas", "musica", "desenhos", "historia"):
+    for pack in ("futebol", "anime", "jogos", "biblia", "telas", "musica", "desenhos", "historia", "comida", "natureza", "esportes", "internet", "mundo"):
         folder = ROOT / "data" / "pacotes" / pack / "arte"
         folder.mkdir(parents=True, exist_ok=True)
         ALL.pop(f"pack_{pack}").image().save(folder / "icone.png", optimize=True)

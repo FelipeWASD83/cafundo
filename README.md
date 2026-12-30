@@ -25,7 +25,7 @@ Resposta recusada não encerra a rodada: dá para tentar outra enquanto houver p
 - **Livre:** partidas à vontade, sem repetir pergunta recente nem gastar as próximas do diário.
 - **Arquivo:** os dias perdidos, sem contar para a sequência.
 - **Infinito:** três lampiões e nenhum fim marcado. Pergunta sem resposta apaga um, resposta de 100 pontos acende um de volta, e o pavio encurta a cada pergunta. Acabou a luz, acabou o buraco.
-- **Pacotes:** futebol, anime, jogos, Bíblia, filmes e séries, música, desenhos, e história e mitos, cada um com recorde e progresso próprios.
+- **Pacotes:** futebol, anime, jogos, Bíblia, filmes e séries, música, desenhos, história e mitos, comida e bebida, bichos e natureza, esportes, mundo digital e volta ao mundo, cada um com recorde e progresso próprios.
 - **Ao contrário:** ganha quem der a resposta mais óbvia. O mundo vira do avesso e a placa muda de cor, para não haver engano.
 
 ![O Infinito, na segunda volta do chão, com um lampião apagado](docs/fotos/infinito.png)

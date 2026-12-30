@@ -28,6 +28,7 @@ FOLDER = WORK / "agent" / "new"
 DOUBT = FOLDER / "doubt.json"
 # How the pages of each subject are told apart from others with the same title, and what their first line speaks of.
 KIND = {
+    "gerais": ([], ""),
     "telas": (["filme", "série", "série de televisão", "personagem", "telessérie", "franquia"],
               r"filme|série|cinema|cineasta|diretor|ator|atriz|personagem|sitcom|seriado|franquia|telenovela|minissérie|roteirist|produtor|pel[ií]cula|estúdio|oscar|televis"),
     "musica": (["canção", "álbum", "banda", "cantor", "cantora", "músico", "instrumento musical", "dupla", "música"],
@@ -36,6 +37,16 @@ KIND = {
                  r"anima|desenho|personagem|série|filme|quadrinhos|infantil|disney|programa|brinquedo|televis|apresentador|dublador"),
     "historia": (["mitologia", "imperador", "rei", "político", "história", "presidente", "deus", "deusa", "faraó"],
                  r"mitolog|deus|rei |rainha|imperador|imperatriz|guerra|batalha|presidente|político|históri|século|império|revol|general|militar|faraó|her[óo]i|civiliza|povo|criatura|filósofo|civilização|antig|governo|partido|constitui|tratado|monumento|movimento|titã|ninfa|lend|folclor|ditad|nav[ei]"),
+    "comida": (["culinária", "comida", "prato", "doce", "bebida", "fruta", "planta", "queijo", "pão"],
+               r"aliment|comida|prato|culinár|doce|bebida|fruta|legume|verdura|tempero|especiaria|queijo|p[aã]o|bolo|molho|carne|peixe|massa|sobremesa|planta|cozinha|gastron|sopa|salgado|gr[aã]o|cereal|utens[ií]lio"),
+    "natureza": (["animal", "planta", "ave", "peixe", "árvore", "mineral", "inseto", "dinossauro", "flor"],
+                 r"animal|esp[eé]cie|g[eê]nero|fam[ií]lia|planta|[aá]rvore|ave|peixe|mam[ií]fero|r[eé]ptil|anf[ií]bio|inseto|flor|fruto|mineral|rocha|pedra|dinossauro|fen[oô]meno|clima|vento|estrela|planeta|constela|bioma|floresta|fungo|crust|molusco|arac"),
+    "esportes": (["esporte", "desporto", "futebolista", "basquetebolista", "tenista", "lutador", "atleta", "piloto", "voleibolista"],
+                 r"esport|desport|atlet|jogador|piloto|lutador|boxe|t[eê]nis|basquet|v[oô]lei|futs|nata[cç]|olimp|campeon|campe[aã]|equipe|clube|torneio|corrida|autom[oó]|modalidade|gin[aá]st|surf|skat|judo|judoca|treinador|est[aá]dio|circuito"),
+    "internet": (["software", "aplicativo", "site", "youtuber", "empresa", "linguagem de programação", "rede social", "meme", "internet"],
+                 r"software|aplicativo|programa|site|s[ií]tio|plataforma|rede social|youtube|influenc|criador|empresa|computa|inform[aá]tica|tecnolog|internet|meme|linguagem|sistema operacional|celular|telefone|console|dispositivo|navegador|jogo|humorista|apresentador"),
+    "mundo": (["país", "cidade", "ilha", "rio", "montanha", "monumento", "povo", "língua", "moeda", "capital"],
+              r"pa[ií]s|cidade|capital|ilha|rio|montanha|serra|lago|mar|deserto|vulc[aã]o|monumento|museu|parque|povo|etnia|l[ií]ngua|idioma|moeda|bairro|estado|prov[ií]ncia|regi[aã]o|munic[ií]pio|praia|ponte|torre|castelo|templo|igreja|pra[cç]a|munic|territ[oó]rio|continente|festa"),
 }
 
 
@@ -196,8 +207,10 @@ def make(q, a, b, c, gone):
         i["name"] = i["name"][:1].upper() + i["name"][1:]
         i["forms"] = list(dict.fromkeys(f for f in i["forms"] if key(f) != key(i["name"])))
         # Someone from inside a story, or a song by somebody, is looked for in the pages about it: a title alone may be another thing.
-        p = None if q.pack != "historia" and subjects(q) or q.exact else page_of(q.pack, i, bool(PLAIN.match(q.id)), q.id in POOL)
-        i["page"], i["views"], i["from"], i["refs"] = p["title"] if p else "", p["views"] if p else 0, ["models"], []
+        # With no dump on disk there is only the list of titles: no first line to read, and two hands plus a judge do that part.
+        blind = not wiki.DB["p"].exists()
+        p = None if q.pack != "historia" and subjects(q) or q.exact else page_of(q.pack, i, blind or bool(PLAIN.match(q.id)), q.id in POOL)
+        i["page"], i["views"], i["from"], i["refs"] = p["title"] if p else "", p["views"] if p else 0, ["models", "titles"] if p and blind else ["models"], []
         near = texts or q.id in POOL and about(pool(POOL[q.id]), i["what"])
         title = near and inside(near, i) or q.id in POOL and len(i["name"].split()) > 1 and inside(pool(POOL[q.id]), i)
         if not p and title:

@@ -1,0 +1,14 @@
+{
+ "id": "natureza",
+ "name": "Bichos e natureza",
+ "line": "Tem bicho, planta, pedra e trovão. Só não tem Wi-Fi.",
+ "order": 10,
+ "decor": {
+  "accent": "#3fbf86",
+  "props": [
+   "folha",
+   "pegada",
+   "cogumelo"
+  ]
+ }
+}

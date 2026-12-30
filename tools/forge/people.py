@@ -137,6 +137,66 @@ Clara, 22, universitária de letras, gosta de mitologia
 Josué, 47, pastor, conhece o mundo antigo pela Bíblia
 Patrícia, 30, viu novela e série de rainha e de viking
 Murilo, 16, aprende história por vídeo na internet""",
+    "comida": """Dona Zilda, 66, cozinha para a família toda e anota receita da televisão
+Caio, 19, vive de lanche, delivery e miojo, Campinas
+Marina, 29, vê reality de cozinha e testa receita nova, Recife
+Seu Ademir, 58, feirante, conhece toda fruta e verdura, interior de Goiás
+Juliana, 37, confeiteira, faz bolo de festa para fora
+Otávio, 45, churrasqueiro de domingo, Porto Alegre
+Nathália, 24, vegetariana, gosta de comida asiática, São Paulo
+Raimunda, 52, cozinheira de restaurante por quilo, Belém
+Hugo, 33, gosta de bar, petisco e cerveja artesanal, Curitiba
+Bia, 14, faz brigadeiro e vê vídeo de comida no celular
+Antônio, 71, mineiro da roça, fogão a lenha e queijo
+Fabrício, 41, viaja a trabalho e prova comida de fora""",
+    "natureza": """Vanessa, 34, bióloga, faz trilha no fim de semana
+Davi, 10, sabe nome de dinossauro e de tubarão
+Seu Zico, 68, pescador, conhece peixe e tempo, litoral do Maranhão
+Larissa, 22, tem gato e cachorro e segue perfil de bicho, Rio
+Joaquim, 57, agricultor, planta de tudo, Triângulo Mineiro
+Renata, 40, cuida de um jardim e de suculentas, Florianópolis
+Pedro, 16, vê documentário de animal no YouTube
+Dona Aparecida, 73, entende de erva e chá de quintal
+Luan, 27, acampa, observa o céu e gosta de astronomia, Brasília
+Cristina, 49, professora de ciências do fundamental
+Ítalo, 31, mergulha e surfa, Fortaleza
+Márcia, 62, observa passarinho e viajou ao Pantanal""",
+    "esportes": """Rogério, 48, vê Fórmula 1 desde a época do Senna
+Camila, 26, jogou vôlei na escola e acompanha a seleção
+Wallace, 21, segue NBA de madrugada, Belo Horizonte
+Seu Nivaldo, 70, acompanha esporte pelo rádio e pela TV aberta
+Thaís, 33, corre maratona e vê Olimpíada inteira
+Bruno, 29, vê UFC e treina jiu-jítsu, Manaus
+Letícia, 17, anda de skate e vê surfe
+Paulo, 55, joga tênis e sinuca no clube, São Paulo
+Débora, 40, professora de educação física
+Enzo, 13, faz natação e vê desafio de esporte na internet
+Valéria, 61, vê ginástica e patinação sempre que passa
+Igor, 36, joga pôquer, boliche e pelada de basquete""",
+    "internet": """Matheus, 24, desenvolvedor de software, Curitiba
+Sofia, 15, vive no TikTok e sabe os memes da semana
+Fábio, 46, usa computador desde a internet discada
+Aline, 31, trabalha com redes sociais, São Paulo
+Kauã, 12, vê youtuber o dia todo e joga no celular
+Dona Teresa, 59, usa WhatsApp e Facebook e compra pela internet
+Rodrigo, 38, monta PC e acompanha lançamento de peça
+Gabi, 20, vê streamer na Twitch e usa Discord
+Sandro, 43, técnico de informática de bairro
+Luísa, 28, designer, usa muito aplicativo de criação, Recife
+Vítor, 33, saudoso de Orkut e MSN, Goiânia
+Ana Paula, 50, professora que aprendeu a dar aula pela internet""",
+    "mundo": """Professora Célia, 54, dá aula de geografia
+Henrique, 27, mochileiro, já cruzou a América do Sul
+Bianca, 19, quer fazer intercâmbio e vê vlog de viagem
+Seu Osvaldo, 69, viu o mundo pela Copa e pelo Globo Repórter
+Murilo, 14, gosta de mapa e de bandeira
+Priscila, 36, agente de viagens, Salvador
+Carlos, 45, caminhoneiro, conhece cidade do Brasil inteiro
+Yasmin, 23, fã de k-pop e de anime, sonha com a Ásia
+Dr. Renato, 50, médico que viaja de férias para a Europa
+Josiane, 41, missionária, morou fora, Manaus
+Tales, 31, joga quiz de geografia na internet
+Dona Irene, 63, fez excursão de ônibus e de cruzeiro""",
 }
 
 

@@ -161,12 +161,45 @@ def rows(sql, args=(), kind="p"):
         return base(kind).execute(sql, args).fetchall()
 
 
+# Under this many views in a month a title is as likely a typo somebody followed as a page.
+SEEN = 5
+
+
+@lru_cache
+def titles():
+    """Every title of the list of views, by itself and by its letters: what is left to go by when the dump is not on disk."""
+    exact, loose = {}, {}
+    with open(LISTS / "views.tsv", encoding="utf-8") as f:
+        for line in f:
+            title, _, n = line.rstrip("\n").rpartition("\t")
+            if int(n) < SEEN or not title or ":" in title[:12]:
+                continue
+            exact[title] = int(n)
+            k = key(title)
+            if k and exact[title] > exact.get(loose.get(k), 0):
+                loose[k] = title
+    return exact, loose
+
+
+def viewed(name):
+    """The page with this title as far as a list of titles can tell: no text, and no redirects followed."""
+    exact, loose = titles()
+    asked = name[:1].upper() + name[1:]
+    title = asked if asked in exact else loose.get(key(name))
+    if not title:
+        return None
+    return {"title": title, "text": "", "amb": "(desambiguação)" in title,
+            "views": exact[title], "own": exact[title], "exact": title == asked, "asked": title}
+
+
 @lru_cache(maxsize=200000)
 def find(name, kind="p"):
     """The page with this title (or with the same letters), after redirects: title, intro, amb, views, exact."""
     name = name.strip()
     if not name:
         return None
+    if not DB[kind].exists():
+        return viewed(name) if kind == "p" else None
     tries = [name[:1].upper() + name[1:]] if kind == "p" else [name, name.lower()]
     got = None
     for t in tries:

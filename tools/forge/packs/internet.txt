@@ -1,0 +1,56 @@
+rede-conversa|app|Diga um aplicativo ou programa de conversa ou chamada|Para mandar mensagem, ligar ou fazer reunião. Atual ou extinto.|f
+rede-corrida|app|Diga um aplicativo de transporte, entrega ou viagem|Corrida, comida, mapa, passagem ou hospedagem. Atual ou extinto.|f
+rede-estudo|app|Diga um aplicativo ou site para estudar ou aprender|Idiomas, escola, cursos, consulta ou estudo para prova.|f
+rede-edicao|app|Diga um programa ou aplicativo de editar foto, vídeo ou áudio|Editor, filtro ou montagem, no computador ou no celular.|f
+rede-google|app|Diga um produto ou serviço do Google|Aplicativo, site ou aparelho do Google, atual ou encerrado.|f
+rede-apple-ms|app|Diga um produto ou serviço da Apple ou da Microsoft|Aparelho, programa ou serviço de uma das duas, atual ou encerrado.|f
+rede-funcao|app|Diga um botão ou recurso de rede social|O que se usa dentro de uma rede social para ver, postar ou interagir.|f
+rede-ia|app|Diga uma inteligência artificial ou assistente virtual|Robô de conversa, gerador de imagem, som ou vídeo, ou assistente de voz ou de loja.|f
+rede-portal|site|Diga um portal ou site brasileiro de notícia, humor ou fofoca|Portal, site ou página conhecida no Brasil, atual ou extinta.|f
+rede-dominio|site|Diga uma terminação de endereço na internet, como .com|Terminação de domínio, genérica ou de país. Extensão de arquivo não vale.|f
+rede-golpe|site|Diga um golpe, vírus ou ameaça da internet|Tipo de fraude, praga digital ou ataque, ou um vírus famoso pelo nome.|f
+rede-navegador|site|Diga um navegador ou buscador de internet|Programa de abrir sites ou site de busca, atual ou extinto.|f
+rede-fundador|site|Diga um nome famoso da tecnologia ou da internet|Fundador, chefe, inventor ou pioneiro de empresa, site ou programa.|f
+rede-pagina|site|Diga uma coisa que se encontra em muitos sites|Parte da página, aviso, campo ou recurso.|f
+rede-icone|site|Diga um desenho usado como ícone de botão em aplicativo ou site|O nome do desenho: o que ele mostra. Logotipo de marca não vale.|f
+rede-gringo|criador|Diga um youtuber, streamer ou influenciador estrangeiro|Pessoa ou canal de fora do Brasil que ficou famoso na internet.|f
+rede-ciencia|criador|Diga um canal de ciência, história ou curiosidade na internet|Canal ou criador que ensina, explica ou mostra curiosidades. Do Brasil ou de fora.|f
+rede-cozinha|criador|Diga um canal ou criador de receita, beleza ou faça você mesmo|Canal ou pessoa que faz sucesso na internet com um desses assuntos.|f
+rede-podcast|criador|Diga um podcast ou um programa de entrevista da internet|Nome do programa, em áudio ou vídeo, do Brasil ou de fora.|f
+rede-formato|criador|Diga um tipo de vídeo que se faz na internet|Formato ou gênero de vídeo comum no YouTube, TikTok ou lives.|f
+rede-publi|criador|Diga uma palavra do mundo de quem vive de criar conteúdo|Termo de trabalho, dinheiro, alcance ou fama de youtuber e influenciador.|f
+rede-revelado|criador|Diga um artista ou famoso que surgiu na internet|Ficou conhecido primeiro em site ou rede e só depois fora dela ou além dela.|f
+rede-meme-fora|meme|Diga um meme de fora do Brasil|Imagem, vídeo, bordão ou personagem que virou meme no mundo.|f
+rede-bicho|meme|Diga um bicho que ficou famoso na internet|O nome do animal famoso ou o bicho que virou meme. Desenho vale.|f
+rede-desafio|meme|Diga um desafio, dancinha ou febre que viralizou|Brincadeira, moda ou coreografia que muita gente copiou na internet.|f
+rede-viral|meme|Diga uma música que viralizou na internet|Do Brasil ou de fora, famosa em vídeo, meme ou dancinha.|f
+rede-risada|meme|Diga um jeito de rir ou mostrar risada digitando|Letras, sigla, palavra ou carinha que quer dizer risada.|f
+rede-tribo|meme|Diga uma tribo ou um fã-clube que se vê na internet|Nome de grupo de fãs ou de gente com o mesmo gosto ou estilo.|f
+rede-usuario|meme|Diga um tipo de gente que existe na internet|Nome ou apelido dado a um jeito de usar a internet.|f
+rede-marca-pc|pc|Diga uma marca de computador, peça ou periférico|Fabricante de PC, notebook, componente ou acessório.|f
+rede-chip|pc|Diga um processador ou uma placa de vídeo|Nome, família ou modelo de processador ou placa. Só a marca não vale.|f
+rede-atalho|pc|Diga um atalho de teclado|Tecla ou combinação que faz uma ação no computador.|f
+rede-sistema|pc|Diga um sistema operacional ou uma versão dele|De computador, celular, TV ou outro aparelho.|f
+rede-defeito|pc|Diga um problema que dá no computador|Defeito, erro, travamento ou incômodo, na máquina ou no programa.|f
+rede-cabo|pc|Diga um cabo, uma entrada ou um conector|Cabo, porta, tomada de dados ou adaptador de aparelhos eletrônicos.|f
+rede-verbo|pc|Diga um verbo de quem usa computador ou internet|Verbo no infinitivo ligado a computador, celular ou rede.|f
+rede-modelo|celular|Diga um modelo ou linha de celular|Nome do aparelho ou da linha. Só a marca não vale.|f
+rede-emoji|celular|Diga um emoji|Um emoji do teclado, pelo que ele mostra ou pelo apelido.|f
+rede-peca|celular|Diga uma peça ou parte de um celular|O que existe no aparelho, por fora ou por dentro.|f
+rede-ajuste|celular|Diga uma opção das configurações ou da barra de atalhos do celular|Função que se liga, desliga ou ajusta no aparelho.|f
+rede-acessorio|celular|Diga um acessório para celular|O que se compra à parte para usar com o aparelho.|f
+rede-operadora|celular|Diga uma operadora ou provedora de telefone, internet ou TV|Empresa que vende linha, internet ou TV paga, atual ou extinta.|f
+rede-substituiu|celular|Diga um objeto que o celular substituiu ou faz o papel dele|Coisa que muita gente deixou de usar porque o celular faz.|f
+rede-gadget|celular|Diga um aparelho inteligente ou novidade eletrônica|Eletrônico moderno além do celular, do computador e do videogame.|f
+rede-linguagem|codigo|Diga uma linguagem de programação ou de código|Linguagem usada para programar, marcar páginas ou consultar dados.|f
+rede-comando|codigo|Diga uma palavra ou um comando que se escreve ao programar|Palavra do código, função ou comando de terminal, em qualquer linguagem.|f
+rede-ferramenta|codigo|Diga uma ferramenta ou tecnologia que programador usa|Editor, biblioteca, framework, banco de dados, site ou serviço. Linguagem não vale.|f
+rede-conceito|codigo|Diga um termo ou conceito de programação|Ideia, estrutura ou prática de quem faz programas, em português ou inglês.|f
+rede-cargo|codigo|Diga um cargo ou uma função da área de tecnologia|Profissão ou função de quem trabalha com computador, sistema ou internet.|f
+rede-extensao|codigo|Diga uma extensão de arquivo|As letras que vêm depois do ponto no nome do arquivo.|f
+rede-sigla|codigo|Diga uma sigla da tecnologia|Sigla ligada a computador, celular, internet ou eletrônica.|f
+rede-aparelho|antigo|Diga um aparelho ou objeto eletrônico antigo|Tecnologia que já foi comum e hoje é rara ou saiu de uso.|f
+rede-extinto|antigo|Diga um site, aplicativo ou serviço da internet que acabou|Saiu do ar, foi encerrado ou trocado por outro.|f
+rede-guardar|antigo|Diga um lugar ou objeto onde se guardam arquivos|Mídia, aparelho ou serviço de guardar dados, antigo ou atual.|f
+rede-micro|antigo|Diga um computador ou calculadora antiga, ou marcante|Micro, máquina ou modelo clássico da história, até os anos 2000.|f
+rede-baixar|antigo|Diga um programa de baixar, tocar ou gravar música e vídeo|Para baixar, reproduzir ou gravar, no computador. Atual ou antigo.|f

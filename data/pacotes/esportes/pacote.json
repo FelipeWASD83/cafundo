@@ -1,0 +1,14 @@
+{
+ "id": "esportes",
+ "name": "Esportes",
+ "line": "Tudo que tem placar, menos o futebol, que já tem casa própria.",
+ "order": 11,
+ "decor": {
+  "accent": "#ff5a5a",
+  "props": [
+   "bola",
+   "raquete",
+   "medalha"
+  ]
+ }
+}

@@ -1,5 +1,17 @@
 # Mudanças
 
+## 1.2.0 (30/12/2026)
+
+**Novo**
+
+- Cinco pacotes: Comida e bebida, Bichos e natureza, Esportes, Mundo digital (internet e tecnologia), e Volta ao mundo. Cada um tem perguntas, desenhos, recorde e progresso próprios, no normal, no Ao contrário e no Infinito.
+- 56 perguntas gerais novas.
+
+**Mudou**
+
+- Os pacotes antigos e as perguntas gerais aceitam muito mais respostas e outras formas de escrever.
+- Respostas e explicações que estavam erradas saíram ou foram reescritas.
+
 ## 1.1.1 (27/12/2026)
 
 **Corrigido**

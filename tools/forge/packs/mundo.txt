@@ -1,0 +1,55 @@
+mapa-ingles|paises|Diga um país onde o inglês é língua oficial|Oficial na lei ou na prática. Território com governo próprio também vale.|f
+mapa-bandeira-astro|paises|Diga um país com estrela, lua ou sol na bandeira|Vale a bandeira nacional atual, com o astro em qualquer tamanho.|f
+mapa-tropicos|paises|Diga um país cortado pelo Equador ou por um dos trópicos|Linha do Equador, Trópico de Câncer ou de Capricórnio, em terra ou nas águas.|f
+mapa-populoso|paises|Diga um país com mais de 40 milhões de habitantes|Conta a população de hoje. O Brasil vale.|f
+mapa-colonia-inglesa|paises|Diga um país que já foi colônia da Inglaterra|Colônia, protetorado ou território britânico no passado.|f
+mapa-colonia-latina|paises|Diga um país que foi colônia de Portugal, da Espanha ou da França|Pelo menos parte do território foi colônia de um dos três. O Brasil vale.|f
+mapa-monarquia|paises|Diga um país que tem rei, rainha, emir, sultão ou outro monarca|Monarquia hoje, inclusive país que tem o rei britânico como chefe de Estado.|f
+mapa-mao-inglesa|paises|Diga um lugar onde o carro anda pelo lado esquerdo|País ou território de mão inglesa hoje.|f
+mapa-muculmano|paises|Diga um país onde a maioria do povo é muçulmana|Mais da metade da população segue o islã.|f
+mapa-pacifico|paises|Diga um país banhado pelo oceano Pacífico|Litoral no Pacífico ou nos mares dele, como o da China. Território vale.|f
+mapa-cidade-europa|cidades|Diga uma cidade da Alemanha, da França ou da Inglaterra|Capital vale. Só cidade desses três países.|f
+mapa-cidade-asia|cidades|Diga uma cidade do Japão, da China ou da Índia|Capital vale. Só cidade desses três países; Hong Kong e Macau contam.|f
+mapa-cidade-africa|cidades|Diga uma cidade da África ou do Oriente Médio|Qualquer cidade da África ou do Oriente Médio, capital ou não.|f
+mapa-cidade-latina|cidades|Diga uma cidade de outro país da América Latina|Cidade de país latino-americano que não seja o Brasil. Capital vale.|f
+mapa-olimpiada|cidades|Diga uma cidade que já foi sede de Olimpíada|Jogos de verão ou de inverno já realizados. Os da Juventude não valem.|f
+mapa-cidade-m|cidades|Diga uma cidade de fora do Brasil que começa com M|Nome como se usa em português. Capital vale.|f
+mapa-nome-indigena|cidades|Diga uma cidade brasileira com nome de origem indígena|Nome vindo do tupi, do guarani ou de outra língua indígena.|f
+mapa-nome-gente|cidades|Diga uma cidade brasileira batizada com nome de gente|Homenagem a uma pessoa real. Santos e santas não valem.|f
+mapa-porto-rio|cidades|Diga uma cidade brasileira com Porto, Rio ou Campo no nome|A palavra inteira no nome; Campos também vale. Campinas não.|f
+mapa-nova|cidades|Diga uma cidade brasileira com Nova ou Novo no nome|Município brasileiro com uma dessas palavras no nome.|f
+mapa-nome-serra|cidades|Diga uma cidade brasileira com Serra, Lagoa ou Monte no nome|A palavra inteira no nome; plural vale. Montes Claros vale.|f
+mapa-estado|brasil|Diga um estado ou uma capital do Brasil|Os 26 estados, o Distrito Federal e as capitais.|f
+mapa-litoral|brasil|Diga uma cidade brasileira que tem praia de mar|Município do litoral. Praia de rio ou de lagoa não conta.|f
+mapa-historica|brasil|Diga uma cidade histórica do Brasil|Cidade conhecida por casario, igrejas ou fortes da Colônia ou do Império.|f
+mapa-frio|brasil|Diga uma cidade brasileira de serra ou de frio que atrai turista|Destino de montanha ou de inverno no Brasil.|f
+mapa-regiao-br|brasil|Diga uma região do Brasil, como o Sertão ou o Triângulo Mineiro|Região, vale, chapada ou zona com nome conhecido. Estado não vale.|f
+mapa-rio-lugar|brasil|Diga um lugar conhecido da cidade do Rio de Janeiro|Bairro, praia, morro, rua ou ponto turístico da capital fluminense.|f
+mapa-sampa-lugar|brasil|Diga um lugar conhecido da cidade de São Paulo|Bairro, rua, parque, prédio ou ponto turístico da capital paulista.|f
+mapa-estreito|natureza|Diga um estreito, um cabo ou uma península|Pelo nome, em qualquer parte do mundo.|f
+mapa-regiao-mundo|natureza|Diga uma região famosa do mundo que não é um país|Como a Patagônia ou a Toscana. Continente e país não valem.|f
+mapa-praia-fora|natureza|Diga uma praia ou um balneário famoso fora do Brasil|Praia, cidade ou ilha de fora do Brasil procurada para banho de mar.|f
+mapa-igreja|monumentos|Diga uma igreja, um templo ou uma mesquita famosa|Prédio religioso com nome próprio, no Brasil ou fora.|f
+mapa-castelo|monumentos|Diga um castelo, um palácio ou um forte famoso|Pelo nome, no Brasil ou fora. Castelo de história inventada não vale.|f
+mapa-predio|monumentos|Diga um prédio, uma torre ou um arranha-céu famoso|Construção alta ou edifício conhecido pelo nome, no Brasil ou fora.|f
+mapa-estatua|monumentos|Diga uma estátua ou um monumento de homenagem|Estátua, obelisco, arco ou memorial com nome, no Brasil ou fora.|f
+mapa-praca|monumentos|Diga uma praça famosa|Pelo nome, no Brasil ou em outro país.|f
+mapa-rua|monumentos|Diga uma rua, avenida ou bairro famoso de fora do Brasil|Pelo nome, em qualquer cidade estrangeira.|f
+mapa-sagrado|monumentos|Diga um lugar sagrado ou de peregrinação|Cidade, santuário, monte, rio ou templo que recebe fiéis.|f
+mapa-paris|turismo|Diga um ponto turístico de Paris ou de Londres|Monumento, museu, parque, rua ou atração de uma das duas cidades.|f
+mapa-italia|turismo|Diga um lugar que turista visita na Itália|Cidade, monumento, ilha, região ou atração italiana. Vale o Vaticano.|f
+mapa-eua|turismo|Diga um lugar que turista visita nos Estados Unidos|Cidade, parque, monumento ou atração dos Estados Unidos.|f
+mapa-cone-sul|turismo|Diga um lugar turístico da Argentina, do Chile ou do Uruguai|Cidade, bairro, monumento ou atração natural de um dos três.|f
+mapa-lembranca|turismo|Diga uma lembrancinha que turista traz de viagem|Objeto ou gostosura que se compra para levar ou dar de presente.|f
+mapa-parque|turismo|Diga um parque de diversões, parque aquático ou zoológico famoso|Também aquário e parque temático, pelo nome, no Brasil ou fora.|f
+mapa-passeio|turismo|Diga um passeio ou uma atividade que se faz nas férias viajando|O que turista faz para se divertir ou conhecer um lugar.|f
+mapa-hotel|turismo|Diga uma coisa que se encontra num hotel ou pousada|Lugar, objeto, serviço ou funcionário.|f
+mapa-gentilico|culturas|Diga como se chama quem nasce em algum país do mundo|Gentílico de país, como se diz em português. Brasileiro não vale.|f
+mapa-povo|culturas|Diga um povo ou grupo étnico do mundo, de fora do Brasil|Povo, etnia ou tribo, de hoje ou do passado. Gentílico de país não vale.|f
+mapa-ola|culturas|Diga um oi, tchau ou obrigado em outra língua|Cumprimento, despedida ou agradecimento estrangeiro.|f
+mapa-traje|culturas|Diga uma roupa ou acessório típico de algum povo ou país|Peça tradicional ligada a um lugar, do Brasil ou de fora.|f
+mapa-festa|culturas|Diga uma festa ou celebração famosa de outro país|Festa, festival ou feriado conhecido por ser de outro lugar.|f
+mapa-japao|culturas|Diga uma coisa que lembra o Japão|Comida, costume, objeto, lugar, palavra ou criação japonesa.|f
+mapa-estados-unidos|culturas|Diga uma coisa que é a cara dos Estados Unidos|Comida, costume, objeto, lugar ou criação ligada aos EUA.|f
+mapa-franca|culturas|Diga uma coisa que lembra a França|Comida, costume, objeto, lugar, pessoa ou criação francesa.|f
+mapa-mexico|culturas|Diga uma coisa que lembra o México|Comida, costume, objeto, lugar, pessoa ou criação mexicana.|f

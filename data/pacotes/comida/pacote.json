@@ -1,0 +1,14 @@
+{
+ "id": "comida",
+ "name": "Comida e bebida",
+ "line": "Do arroz com feijão ao prato que você só viu na televisão.",
+ "order": 9,
+ "decor": {
+  "accent": "#ff7a4a",
+  "props": [
+   "coxinha",
+   "bolo",
+   "copo"
+  ]
+ }
+}

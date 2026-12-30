@@ -1,0 +1,14 @@
+{
+ "id": "mundo",
+ "name": "Volta ao mundo",
+ "line": "Passaporte carimbado sem sair da cadeira.",
+ "order": 13,
+ "decor": {
+  "accent": "#e86ad0",
+  "props": [
+   "bussola",
+   "aviao",
+   "mala"
+  ]
+ }
+}

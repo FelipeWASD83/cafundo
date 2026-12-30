@@ -1,0 +1,56 @@
+geral-madeira|casa|Diga uma coisa feita de madeira|Objeto, móvel ou construção que costuma ser de madeira.|f
+geral-papel|casa|Diga uma coisa feita de papel ou papelão|Objeto que normalmente é de papel, cartolina ou papelão.|f
+geral-redondo|casa|Diga uma coisa redonda|Objeto, comida ou coisa da natureza com forma de bola, disco ou anel.|f
+geral-furo|casa|Diga uma coisa que tem furo|Coisa que de fábrica ou por natureza tem furo, buraco ou abertura.|f
+geral-tampa|casa|Diga uma coisa que tem tampa|Recipiente, aparelho ou objeto que se fecha com tampa.|f
+geral-parede|casa|Diga uma coisa que se pendura ou se prende na parede|O que costuma ficar preso, pregado, colado ou pendurado na parede.|f
+geral-garagem|casa|Diga uma coisa que se guarda na garagem ou no quartinho|Objeto que costuma ficar na garagem, no depósito ou no quartinho.|f
+geral-cabo|casa|Diga uma coisa que se segura pelo cabo|Objeto com cabo de pegar: não vale fio elétrico.|f
+geral-gira|casa|Diga uma coisa que gira|Objeto, máquina, brinquedo ou astro que roda.|f
+geral-enche|casa|Diga uma coisa que se enche de ar|Objeto que se infla com a boca, com bomba ou sozinho.|f
+geral-luz|casa|Diga uma coisa que dá luz|Objeto, aparelho, bicho ou astro que ilumina ou brilha com luz própria.|f
+geral-apita|casa|Diga uma coisa que apita, toca ou dá alarme|O que emite som para avisar ou chamar. Instrumento musical não vale.|f
+geral-ziper|casa|Diga uma coisa que tem zíper|Roupa, bolsa ou objeto que fecha com zíper.|f
+geral-mola|casa|Diga uma coisa que tem mola|Objeto ou máquina que costuma ter mola dentro ou por fora.|f
+geral-amarra|casa|Diga uma coisa que serve para amarrar, prender ou colar|Objeto ou produto que junta, segura ou fixa.|f
+geral-sozinho|corpo|Diga uma coisa que o corpo faz sem a gente querer|Reflexo, reação ou função involuntária do corpo.|f
+geral-machucado|corpo|Diga um tipo de machucado|Ferimento ou lesão causada por batida, corte, calor ou esforço.|f
+geral-higiene|corpo|Diga um cuidado de higiene ou beleza que se faz no corpo|Ação de limpar ou cuidar do corpo, em casa ou com profissional.|f
+geral-dentista|corpo|Diga uma coisa do consultório ou do trabalho do dentista|Objeto, instrumento, material ou procedimento de dentista.|f
+geral-apoio|corpo|Diga um objeto ou aparelho que ajuda a saúde de alguém|O que ajuda a ver, ouvir, andar, respirar ou se tratar. Remédio não vale.|f
+geral-gesto|corpo|Diga um gesto que se faz com o corpo|Sinal ou movimento com as mãos, a cabeça ou o corpo que diz algo.|f
+geral-protecao|trabalho|Diga um equipamento de proteção ou segurança|O que protege quem trabalha, dirige ou pratica algo, e o que salva num prédio.|f
+geral-cargo-empresa|trabalho|Diga um cargo ou função dentro de uma empresa|Posto de quem trabalha numa firma, do mais baixo ao mais alto.|f
+geral-setor|trabalho|Diga um setor ou departamento de uma empresa|Área em que uma firma se divide.|f
+geral-direito-trab|trabalho|Diga um direito, benefício ou coisa do contracheque|O que o trabalhador recebe, tem direito ou vê descontado.|f
+geral-ista|trabalho|Diga uma profissão que termina em "ista"|Ocupação cujo nome acaba em "ista".|f
+geral-salao|trabalho|Diga uma coisa de salão de beleza ou de barbearia|Objeto, produto, serviço ou profissional desses lugares.|f
+geral-justica|trabalho|Diga uma palavra ligada à justiça ou ao tribunal|Pessoa, lugar, documento ou termo de processo.|f
+geral-festa-tipo|festa|Diga um tipo de festa que alguém pode dar ou frequentar|Festa pelo motivo ou pelo jeito, como a de formatura.|f
+geral-bodas|festa|Diga um nome de bodas de casamento|O material que dá nome ao aniversário de casamento.|f
+geral-adjetivo-a|escola|Diga um adjetivo que começa com A|Palavra que dá qualidade ou estado. Vale masculino ou feminino.|f
+geral-pronome|escola|Diga um pronome|Pessoal, possessivo, demonstrativo, indefinido, relativo ou de tratamento.|f
+geral-conectivo|escola|Diga uma preposição ou uma conjunção|Palavra ou locução que liga termos ou orações.|f
+geral-adverbio|escola|Diga um advérbio|Palavra de tempo, lugar, modo, intensidade, dúvida, afirmação ou negação.|f
+geral-verbo-ear|escola|Diga um verbo terminado em "ear" ou "iar"|Verbo no infinitivo.|f
+geral-feliz|lingua|Diga um sinônimo de "feliz"|Palavra ou expressão que quer dizer alegre, contente. Vale gíria.|f
+geral-irritado|lingua|Diga um jeito de dizer que alguém está irritado|Palavra ou expressão para quem está com raiva.|f
+geral-expr-numero|lingua|Diga uma expressão ou ditado que tem número|Frase feita que cita um número. Vale um, meio e mil.|f
+geral-expr-cor|lingua|Diga uma expressão que tem nome de cor|Expressão de sentido próprio que cita uma cor.|f
+geral-repetida|lingua|Diga uma palavra que repete um pedaço, como "bombom"|Sílaba ou som repetido em seguida ou com pequena variação.|f
+geral-abreviatura|lingua|Diga uma abreviatura que se escreve em texto ou documento|Forma curta de palavra, como "Dr.". Gíria de internet e nome de órgão não valem.|f
+geral-latim|lingua|Diga uma expressão em latim que se usa no Brasil|Expressão ou palavra latina usada sem traduzir.|f
+geral-frances|lingua|Diga uma palavra do português que veio do francês|Palavra de origem francesa, aportuguesada ou não.|f
+geral-mascote|tv|Diga um mascote ou garoto-propaganda famoso|Personagem ou pessoa marcante de propaganda no Brasil. Clube não vale.|f
+geral-tipo-programa|tv|Diga um tipo de programa de televisão|Formato ou gênero de atração, não o nome de um programa.|f
+geral-quadro|tv|Diga um quadro de programa de TV brasileiro|Atração com nome próprio dentro de um programa.|f
+geral-jurado|tv|Diga alguém que foi jurado em programa de TV no Brasil|Pessoa que julgou em show de calouros, reality ou competição.|f
+geral-igreja|cotidiano|Diga uma coisa que tem numa igreja|Objeto, parte da construção ou pessoa que se vê em igreja.|f
+geral-banco|cotidiano|Diga uma palavra do mundo do dinheiro e dos bancos|Operação, papel, serviço ou termo financeiro. Nome de banco não vale.|f
+geral-farmacia|cotidiano|Diga uma coisa que se compra na farmácia sem ser remédio|Produto ou serviço comum em drogaria, fora os medicamentos.|f
+geral-onibus|cotidiano|Diga uma coisa que se vê dentro de um ônibus ou metrô|Parte do veículo, objeto ou pessoa que se vê lá dentro.|f
+geral-aeroporto|cotidiano|Diga uma coisa que se vê num aeroporto|Lugar, objeto, pessoa ou serviço de aeroporto.|f
+geral-abrigo|cotidiano|Diga uma coisa que protege da chuva, do sol ou do frio|Objeto, roupa, produto ou construção que abriga.|f
+geral-eleicao|cotidiano|Diga uma palavra ligada a eleição|Pessoa, objeto, etapa ou termo de votação. Nome de político não vale.|f
+geral-dobra|cotidiano|Diga uma coisa que se dobra|Objeto que se dobra para usar ou guardar.|f
+geral-aperta|cotidiano|Diga uma coisa que se aperta|O que se pressiona, se espreme ou se ajusta apertando.|f

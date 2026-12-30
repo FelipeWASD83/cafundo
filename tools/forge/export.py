@@ -25,6 +25,7 @@ SOURCES = {
     "tipnr": ("STEPBible TIPNR, com nomes de NTLH, NAA, ARA, ARC e NVI", "https://github.com/STEPBible/STEPBible-Data", "2026-12-25", "CC BY 4.0"),
     "enwiki": ("Títulos da Wikipédia em inglês (nomes estrangeiros)", "https://dumps.wikimedia.org/enwiki/latest/", "2026-12-26", "CC BY-SA 4.0"),
     "wikipages": ("Páginas da Wikipédia em português e em inglês, lidas uma a uma", "https://pt.wikipedia.org/", "2026-12-26", "CC BY-SA 4.0"),
+    "wikititles": ("Títulos e acessos da Wikipédia em português (lista do mês)", "https://dumps.wikimedia.org/other/pageview_complete/", "2026-12-25", "CC0 1.0"),
     "models": ("Lista feita com modelos de linguagem e revisada", "", "2026-12-25", "própria"),
 }
 LEAD = {"rio": ["rio"], "suco": ["suco de"], "praia": ["praia de", "praia do", "praia da"], "estadio": ["estádio"], "cha": ["chá de"],
@@ -153,7 +154,7 @@ BALL = re.compile(r"jogador|t[ée]cnico|goleiro|zagueiro|lateral|atacante|meia|v
 # In the packs written by hand, only when the question asks for nobody but people.
 HUMAN = re.compile(r"personagem|pessoa|ator ou atriz|general|ditador|presidente|político|grego famoso|romano famoso|mulher famosa|líder|Prêmio Nobel|pirata|cangaceiro|guitarrista|rapper|cantora? |vilão|criança|pai, mãe|assassino", re.I)
 THINGS = re.compile(r"lugar|coisa|lei\b|acontecimento|país|objeto|grupo|banda|planeta|casa\b|criatura|filme, |carro|música|instrumento|um filme|um desenho (?:para|em)|uma série")
-HAND = ("telas", "musica", "desenhos", "historia")
+HAND = ("telas", "musica", "desenhos", "historia", "comida", "natureza", "esportes", "internet", "mundo")
 BARE = set("dom dona sao santa papa rei tia tio vovo vovó vo papai mamae seu mc dj ze joao jose maria ".split())
 TITLED = set("river plate santos junior filho neto silva souza ".split()) | set("dark black white blue green gold golden king queen lord lady prince princess captain capitao doctor doutor doutora professor professora general mister miss master mestre super mega great grande little baby metal iron shadow mecha senhor senhora princesa principe rainha senator senador agent agente knight cavaleiro soldier soldado saint santo sargento sergeant commander comandante major colonel coronel giant gigante demon dragon dragao death evil dona uncle uncle ancient young slave mother father sister brother".split())
 
@@ -380,7 +381,7 @@ def build(q):
             what = ""
         answers.append([shown(i["name"]), i["points"], "; ".join(forms), what, origin])
     used = {o for i in items for o in i["from"]}
-    kinds = [k for k, on in (("wikipedia", any(i.get("page") for i in items) or any(o[:2] in ("W:", "C:") for o in used)), ("wiktionary", any(o.startswith("D:") for o in used)),
+    kinds = [k for k, on in (("wikititles", "titles" in used), ("wikipedia", any(i.get("page") and "titles" not in i["from"] for i in items) or any(o[:2] in ("W:", "C:") for o in used)), ("wiktionary", any(o.startswith("D:") for o in used)),
                              ("ibge", q.city is not None), ("vero", q.exact), ("tipnr", "tipnr" in used), ("enwiki", q.pack not in HAND and any(a[4].startswith("Wikipédia em inglês") for a in answers)), ("wikipages", q.pack in HAND and any(i.get("refs") for i in items)), ("models", q.city is None)) if on]
     for name, why in judge["bad"].items():
         if why and key(name) not in names and not any(key(name) == key(f) for i in items for f in i["forms"]) and len(name) < 50:

@@ -1,0 +1,56 @@
+mesa-docinho|doce|Diga um docinho de festa, de enrolar ou de forminha|Vale doce pequeno de mesa de festa; bolo e torta inteiros não.|f
+mesa-compota|doce|Diga um doce de fruta: em calda, em pasta, de corte ou cristalizado|Vale o doce feito de fruta, abóbora ou batata-doce; sorvete e bolo não.|f
+mesa-doce-fora|doce|Diga uma sobremesa ou um doce que veio de outro país|Vale doce de origem estrangeira conhecido pelo nome; doce brasileiro não.|f
+mesa-chocolate|doce|Diga uma comida ou bebida que leva chocolate|Vale comida, doce ou bebida que normalmente tem chocolate ou cacau.|f
+mesa-cobertura|doce|Diga uma coisa que se põe por cima do açaí ou do sorvete|Vale calda, fruta, grão, doce ou farelo usado como acompanhamento.|f
+mesa-adocante|doce|Diga um tipo de açúcar, de adoçante ou de calda doce|Vale o que serve para adoçar ou regar doce; o doce pronto não.|f
+mesa-cachaca|bebida|Diga uma marca de cachaça|Vale nome de cachaça ou aguardente à venda, antiga ou atual.|f
+mesa-uva-vinho|bebida|Diga um tipo de uva ou de vinho|Vale uva, estilo de vinho ou vinho de região; marca ou vinícola não.|f
+mesa-estilo-cerveja|bebida|Diga um tipo ou estilo de cerveja|Vale estilo ou classificação de cerveja; marca não.|f
+mesa-marca-destilado|bebida|Diga uma marca de uísque, vodca, gim, rum, tequila ou licor|Vale marca de destilado ou licor; cachaça e cerveja não.|f
+mesa-marca-cafe|bebida|Diga uma marca de café, de cafeteria ou de cápsula de café|Vale marca de café em pó, grão, solúvel, cápsula ou rede de cafeteria.|f
+mesa-bebida-fora|bebida|Diga uma bebida típica de outro país|Vale bebida ligada a um país estrangeiro, com ou sem álcool; marca não.|f
+mesa-marca-suco|bebida|Diga uma marca de suco, de água, de achocolatado ou de energético|Vale marca dessas bebidas vendida no Brasil; refrigerante e cerveja não.|f
+mesa-panela|cozinha|Diga um tipo de panela, frigideira, forma ou assadeira|Vale o recipiente que vai ao fogo ou ao forno; talher e eletrodoméstico não.|f
+mesa-copo|cozinha|Diga um tipo de copo, taça, caneca ou outra coisa de onde se bebe|Vale o recipiente de onde se bebe, pelo tipo ou nome popular.|f
+mesa-chef|cozinha|Diga um chef ou cozinheiro famoso|Vale chef, cozinheiro, confeiteiro ou apresentador de culinária conhecido.|f
+mesa-programa|cozinha|Diga um programa, série ou filme sobre comida|Vale programa de culinária, reality, documentário ou filme em torno de comida.|f
+mesa-crua|cozinha|Diga uma comida que se come crua|Vale prato ou alimento consumido sem cozinhar, assar nem fritar.|f
+mesa-sopa|cozinha|Diga uma sopa ou um caldo|Vale sopa, creme ou caldo, do Brasil ou de fora, pelo nome ou ingrediente.|f
+mesa-arroz|cozinha|Diga um prato que tem arroz|Vale prato salgado ou doce em que o arroz faz parte; bebida não.|f
+mesa-batata|cozinha|Diga um prato ou um jeito de fazer batata|Vale preparo ou prato em que a batata (qualquer tipo) é importante.|f
+mesa-frango|cozinha|Diga um prato ou uma comida feita com frango|Vale receita, petisco ou lanche em que o frango (ou galinha) é a base.|f
+mesa-porco|cozinha|Diga uma comida feita de carne de porco|Vale corte, prato ou produto feito de porco.|f
+mesa-gordura|cozinha|Diga um óleo, azeite ou gordura usado na cozinha|Vale qualquer gordura de comer, para fritar, refogar ou temperar.|f
+mesa-farofa|cozinha|Diga uma coisa que se põe na farofa|Vale ingrediente que costuma ir em algum tipo de farofa.|f
+mesa-coco|cozinha|Diga uma comida ou bebida que leva coco|Vale o que normalmente leva coco, leite de coco ou água de coco.|f
+mesa-azedo|cozinha|Diga uma coisa azeda ou amarga que se come ou se bebe|Vale alimento ou bebida conhecido pelo gosto azedo ou amargo.|f
+mesa-folha|feira|Diga uma folha que se come ou se usa na cozinha|Vale folha de salada, de refogar, de embrulhar ou de temperar.|f
+mesa-raiz|feira|Diga uma raiz, um tubérculo ou um bulbo que se come|Vale o que cresce debaixo da terra e se come.|f
+mesa-castanha|feira|Diga uma castanha, noz, semente de beliscar ou fruta seca|Vale oleaginosa, semente que se petisca e fruta desidratada.|f
+mesa-feira|feira|Diga uma coisa que se vê na feira livre, sem ser fruta, legume nem verdura|Vale produto, objeto, pessoa ou coisa comum de feira; fruta, legume e verdura não.|f
+mesa-feijao-arroz|feira|Diga um tipo de feijão ou de arroz|Vale variedade de feijão ou de arroz; prato pronto não.|f
+mesa-farinha|feira|Diga um tipo de farinha, fécula ou pó de engrossar|Vale farinha, amido, polvilho, fubá, sêmola e parecidos.|f
+mesa-carne-bicho|feira|Diga um bicho cuja carne se come, sem ser peixe nem fruto do mar|Vale bicho de criação ou de caça comido no Brasil ou no mundo.|f
+mesa-laticinio|feira|Diga uma marca de leite, iogurte, queijo ou manteiga|Vale marca de laticínio ou margarina vendida no Brasil.|f
+mesa-pimenta|feira|Diga um tipo de pimenta ou pimentão|Vale variedade, mistura ou molho de pimenta conhecido pelo nome.|f
+mesa-embutido|feira|Diga um frio, um embutido ou uma carne curada ou salgada|Vale linguiça, presunto, carne seca, defumados e parecidos.|f
+mesa-cachorro|lanche|Diga uma coisa que vai no cachorro-quente|Vale ingrediente, molho ou acompanhamento usado em algum lugar do Brasil.|f
+mesa-petisco|lanche|Diga um petisco ou tira-gosto de boteco|Vale porção ou beliscada de bar; bebida não.|f
+mesa-lancheira|lanche|Diga uma coisa que vai na lancheira de criança|Vale comida ou bebida que se manda de lanche para a escola.|f
+mesa-palito|lanche|Diga uma comida que vem no palito ou no espeto|Vale doce ou salgado servido em palito ou espeto.|f
+mesa-frito|lanche|Diga uma comida frita|Vale o que é preparado em óleo ou gordura quente.|f
+mesa-torta|lanche|Diga um tipo ou sabor de torta ou de quiche|Vale torta doce ou salgada, pelo sabor ou nome.|f
+mesa-fastfood|lanche|Diga um item do cardápio de uma lanchonete de fast-food|Vale lanche, acompanhamento, bebida ou sobremesa de fast-food.|f
+mesa-tipo-casa|restaurante|Diga um tipo de restaurante ou de casa de comida|Vale o tipo de estabelecimento; nome de rede não.|f
+mesa-mesa-posta|restaurante|Diga uma coisa que se vê na mesa de um restaurante|Vale objeto ou tempero que fica ou é posto na mesa.|f
+mesa-entrada|restaurante|Diga uma entrada ou um acompanhamento de restaurante|Vale o que se serve antes ou ao lado do prato principal.|f
+mesa-funcao|restaurante|Diga uma profissão ou função de quem trabalha com comida|Vale cargo ou ofício de cozinha, salão, bar ou produção de alimento.|f
+mesa-boi-prato|restaurante|Diga um prato feito com carne de boi, pelo nome|Vale prato ou preparo pronto; só o nome do corte não vale.|f
+mesa-nome-proprio|restaurante|Diga um prato ou comida com nome de lugar ou de pessoa|Vale comida cujo nome cita cidade, país, povo ou pessoa.|f
+mesa-norte|tipica|Diga uma comida, fruta ou bebida típica do Norte do Brasil|Vale o que é marca registrada da culinária amazônica.|f
+mesa-sul|tipica|Diga uma comida ou bebida típica do Sul ou do Centro-Oeste|Vale prato, doce ou bebida tradicional dessas duas regiões.|f
+mesa-europa|tipica|Diga uma comida típica de Portugal, da Espanha ou da Alemanha|Vale prato, doce, embutido ou pão tradicional de um desses três países.|f
+mesa-latina|tipica|Diga uma comida ou bebida típica da América Latina, sem ser do Brasil nem do México|Vale da América do Sul, Central ou Caribe; Brasil e México não.|f
+mesa-estrangeirismo|tipica|Diga uma comida ou bebida com nome em língua estrangeira|Vale nome de fora usado como é, sem tradução.|f
+mesa-sushi|tipica|Diga uma coisa que se pede ou se vê num restaurante japonês|Vale prato, ingrediente, bebida, molho ou utensílio.|f

@@ -1,0 +1,14 @@
+{
+ "id": "internet",
+ "name": "Mundo digital",
+ "line": "Da conexão discada ao meme que você fingiu que entendeu.",
+ "order": 12,
+ "decor": {
+  "accent": "#4aa8ff",
+  "props": [
+   "celular",
+   "mouse",
+   "disquete"
+  ]
+ }
+}

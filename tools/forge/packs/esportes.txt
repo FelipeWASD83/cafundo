@@ -1,0 +1,52 @@
+quadra-volei-homem|volei|Diga um jogador de vôlei do Brasil|Homem, de quadra ou de praia, de qualquer época. Só técnico não vale.|f
+quadra-volei-mulher|volei|Diga uma jogadora de vôlei do Brasil|Mulher, de quadra ou de praia, de qualquer época.|f
+quadra-volei-mundo|volei|Diga um craque de vôlei de outro país|Jogador ou jogadora estrangeiro, de quadra ou de praia.|f
+quadra-volei-termo|volei|Diga um fundamento, lance ou termo do vôlei|Jogada, posição, regra, marcação ou gíria usada no vôlei.|f
+quadra-volei-time|volei|Diga um time de vôlei|Clube do Brasil ou de fora, atual ou extinto. Seleção não vale.|f
+quadra-nba|basquete|Diga um jogador da NBA|Quem já jogou na liga, de qualquer país e época.|f
+quadra-basquete-br|basquete|Diga um nome do basquete brasileiro|Jogador ou jogadora do Brasil, de qualquer época.|f
+quadra-basquete-time|basquete|Diga um time de basquete|Franquia da NBA ou WNBA, ou clube do Brasil ou de fora.|f
+quadra-basquete-termo|basquete|Diga uma jogada, posição ou regra do basquete|Termo de jogo, arremesso, falta, marcação da quadra ou gíria.|f
+quadra-boxe|luta|Diga um boxeador ou uma boxeadora|Lutador de boxe de verdade, de qualquer país e época.|f
+quadra-mma|luta|Diga um lutador ou uma lutadora de MMA|Quem já lutou MMA ou vale-tudo, no UFC ou em outro evento.|f
+quadra-golpe|luta|Diga um golpe de luta|Golpe, chute, queda ou finalização de qualquer luta real.|f
+quadra-luta-livre|luta|Diga um astro da luta livre de espetáculo|Lutador ou lutadora de WWE, AEW, telecatch e parecidos.|f
+quadra-judoca|luta|Diga um nome do judô|Judoca homem ou mulher, do Brasil ou de fora.|f
+quadra-luta-evento|luta|Diga um evento ou uma organização de lutas|Liga, torneio, entidade ou marca de evento de qualquer luta.|f
+quadra-equipe|motor|Diga uma equipe de corrida|Equipe de Fórmula 1, Indy, rali, MotoGP, Stock Car e parecidas.|f
+quadra-circuito|motor|Diga um autódromo ou circuito de corrida|Pista de carro ou moto, de rua ou fechada. Vale o nome da cidade-circuito.|f
+quadra-corrida-termo|motor|Diga uma palavra do mundo das corridas|Termo, bandeira, peça de corrida ou manobra do automobilismo.|f
+quadra-prova-motor|motor|Diga uma categoria ou uma prova de automobilismo ou motociclismo|Campeonato, classe ou corrida famosa com motor.|f
+quadra-olimpo-coisa|olimpico|Diga um símbolo, objeto ou momento das Olimpíadas|Cerimônia, prêmio, lugar ou tradição. Nome de esporte não vale.|f
+quadra-ginasta|olimpico|Diga um ou uma ginasta|Ginástica artística, rítmica ou de trampolim, do Brasil ou de fora.|f
+quadra-ginastica-mov|olimpico|Diga um movimento ou aparelho da ginástica|Salto, acrobacia, posição ou aparelho de qualquer ginástica.|f
+quadra-nadador|olimpico|Diga um nadador ou uma nadadora|Atleta de natação ou maratona aquática, do Brasil ou de fora.|f
+quadra-atletismo|olimpico|Diga um atleta do atletismo|Quem corre, salta, lança ou marcha, do Brasil ou de fora.|f
+quadra-atletismo-prova|olimpico|Diga uma prova do atletismo|Corrida, salto, arremesso, lançamento, marcha ou combinada.|f
+quadra-inverno|olimpico|Diga um atleta de esporte de neve ou de gelo|Esqui, snowboard, patinação e afins, de qualquer país.|f
+quadra-paralimpico|olimpico|Diga um atleta paralímpico|Atleta do esporte paralímpico, do Brasil ou de fora.|f
+quadra-tenista-homem|raquete|Diga um tenista homem|Jogador de tênis de qualquer país e época.|f
+quadra-tenista-mulher|raquete|Diga uma tenista mulher|Jogadora de tênis de qualquer país e época.|f
+quadra-tenis-torneio|raquete|Diga um torneio de tênis|Grand Slam, Masters, copa ou outro torneio de tênis.|f
+quadra-tenis-termo|raquete|Diga uma palavra do tênis ou do tênis de mesa|Golpe, pontuação, parte da quadra, regra ou equipamento.|f
+quadra-surfista|prancha|Diga um ou uma surfista|Surfista conhecido, de ondas grandes ou de competição, de qualquer país.|f
+quadra-skatista|prancha|Diga um ou uma skatista|Skatista conhecido, do Brasil ou de fora.|f
+quadra-manobra|prancha|Diga uma manobra de skate, surfe ou snowboard|Nome de manobra ou de movimento com a prancha.|f
+quadra-onda|prancha|Diga um lugar famoso pelas ondas de surfe|Praia, pico, cidade ou região de surfe, no Brasil ou fora.|f
+quadra-prancha-peca|prancha|Diga uma peça ou acessório de skate ou de surfe|Parte da prancha ou do skate, ou coisa que o praticante usa.|f
+quadra-taco|curioso|Diga um esporte ou jogo com raquete ou taco|Vale também o que usa bastão, pá ou martelo.|f
+quadra-animal|curioso|Diga um esporte ou uma competição que usa animal|Prova de montaria, corrida de bicho e parecidos, de qualquer país.|f
+quadra-mira|curioso|Diga um esporte ou jogo em que o que vale é a pontaria|Acertar alvo, buraco, pino ou ponto marcado.|f
+quadra-rodas|curioso|Diga um esporte ou competição sobre rodas|Com ou sem motor: tudo o que se disputa em cima de rodas.|f
+quadra-posicao|curioso|Diga uma posição de jogador que não seja do futebol|Função em quadra ou campo de vôlei, basquete, rúgbi e outros.|f
+quadra-times-eua|curioso|Diga um time de futebol americano, beisebol ou hóquei|Franquia ou clube, atual ou extinto, de qualquer país.|f
+quadra-atleta-eua|curioso|Diga um atleta de futebol americano, beisebol ou golfe|Jogador ou jogadora de qualquer uma das três modalidades.|f
+quadra-termo-eua|curioso|Diga uma palavra do futebol americano ou do beisebol|Jogada, posição, pontuação, objeto ou nome de decisão.|f
+quadra-taco-termo|curioso|Diga um termo de sinuca, boliche ou golfe|Jogada, pontuação, objeto ou parte do campo, mesa ou pista.|f
+quadra-futsal|curioso|Diga um craque de futsal, handebol ou futebol de areia|Jogador ou jogadora de uma das três, de qualquer país.|f
+quadra-xadrez|curioso|Diga um nome do xadrez|Enxadrista homem ou mulher, de qualquer país e época.|f
+quadra-tecnico|curioso|Diga um técnico de outro esporte que não o futebol|Treinador ou treinadora, do Brasil ou de fora.|f
+quadra-liga|curioso|Diga uma liga ou um campeonato que não seja de futebol|Competição de qualquer outro esporte, do Brasil ou de fora.|f
+quadra-sigla|curioso|Diga uma sigla do mundo dos esportes|Liga, federação, entidade, evento ou termo em forma de sigla.|f
+quadra-apelido|curioso|Diga um apelido de atleta que não é do futebol|O apelido de um esportista de outra modalidade.|f
+quadra-lesao|curioso|Diga uma lesão ou um problema físico comum em atleta|Machucado, dor ou mal que o esporte costuma causar.|f

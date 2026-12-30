@@ -1,0 +1,52 @@
+mato-roedor|bicho|Diga um roedor|Mamífero roedor, selvagem ou de estimação. Coelho e morcego não valem.|f
+mato-aracnideo|bicho|Diga uma aranha, um escorpião ou outro aracnídeo|Vale carrapato e ácaro. Inseto não vale.|f
+mato-tubarao|bicho|Diga um tipo de tubarão ou de arraia|Espécie ou nome popular de tubarão, cação ou raia.|f
+mato-aquario|bicho|Diga um peixe de aquário|Peixe ornamental que se cria em aquário ou laguinho.|f
+mato-rapina|bicho|Diga uma ave de rapina ou que come carniça|Águias, gaviões, falcões, corujas, urubus e parentes.|f
+mato-passarinho|bicho|Diga um passarinho que se ouve ou se vê no Brasil|Ave pequena ou média que canta, solta no Brasil ou de gaiola.|f
+mato-aveagua|bicho|Diga uma ave que vive na água ou na beira dela|Ave de rio, lago, brejo ou mar, que nada, mergulha ou pesca.|f
+mato-australia|bicho|Diga um animal da Austrália ou da Nova Zelândia|Bicho nativo ou muito ligado à Oceania.|f
+mato-frio|bicho|Diga um animal que vive no gelo ou no frio|Polos, tundra, taiga ou alta montanha.|f
+mato-deserto|bicho|Diga um animal que vive no deserto|Bicho adaptado a deserto ou lugar muito seco.|f
+mato-ameacado|bicho|Diga um animal do Brasil ameaçado ou já extinto|Espécie brasileira que corre ou já correu risco. Extinta de vez vale.|f
+mato-praga|bicho|Diga um bicho que é praga de casa ou de plantação|Bicho que estraga comida, móvel, roupa, horta ou lavoura.|f
+mato-parasita|bicho|Diga um parasita ou bicho que suga sangue|Verme, inseto ou outro ser que vive ou se alimenta à custa de gente ou bicho.|f
+mato-chifre|bicho|Diga um animal que tem chifre, galhada ou presa grande|Vale bicho vivo ou extinto, inclusive inseto e peixe.|f
+mato-galho|bicho|Diga um animal que vive em árvore|Bicho que passa boa parte da vida trepado ou pousado nelas.|f
+mato-toca|bicho|Diga um animal que mora em toca ou debaixo da terra|Bicho que cava ou usa buraco como casa.|f
+mato-listras|bicho|Diga um animal de listras ou pintas|Bicho que tem, pelo menos em algum tipo, listras ou pintas no corpo.|f
+mato-disfarce|bicho|Diga um animal que se camufla, muda de cor ou brilha|Disfarce no ambiente, troca de cor ou luz própria.|f
+mato-inverno|bicho|Diga um animal que hiberna ou que migra|Dorme no inverno ou viaja longe conforme a época do ano.|f
+mato-filhote|bicho|Diga o nome que se dá ao filhote de algum bicho|A palavra para o filhote, como se diz em português.|f
+mato-abelha|bicho|Diga um tipo de abelha, vespa ou formiga|Espécie ou nome popular. Vale marimbondo e mamangava.|f
+mato-casa|bicho|Diga o nome de uma casa ou abrigo de bicho|Construção ou abrigo, feito pelo bicho ou para ele.|f
+mato-pesado|bicho|Diga um animal que pode passar de 500 quilos|Bicho vivo ou extinto cujos maiores chegam a meia tonelada.|f
+mato-produto|bicho|Diga uma coisa que a gente tira de um bicho|Alimento, material ou substância que vem de animal.|f
+mato-rabo|bicho|Diga um animal de rabo comprido|Cauda longa em relação ao corpo.|f
+mato-parte|planta|Diga uma parte de uma planta ou de uma árvore|Parte de fora ou de dentro, inclusive de flor e de fruto.|f
+mato-cacto|planta|Diga um cacto, suculenta ou planta de lugar seco|Planta que aguenta seca: cacto, suculenta ou da caatinga e do deserto.|f
+mato-veneno|planta|Diga uma planta que é venenosa ou que queima a pele|Planta tóxica, que dá alergia ou irrita ao toque.|f
+mato-daninha|planta|Diga um mato que nasce sozinho no quintal ou no pasto|Erva daninha, capim ou planta espontânea.|f
+mato-fungo|planta|Diga um cogumelo ou outro fungo|Cogumelo de comer ou não, mofo, levedura, micose pelo nome do fungo.|f
+mato-lavoura|planta|Diga uma coisa que se planta na roça|Cultura de lavoura, horta grande ou plantação comercial.|f
+mato-madeira|planta|Diga uma árvore que dá madeira boa|Árvore usada em móvel, obra, barco, instrumento ou lenha.|f
+mato-trepadeira|planta|Diga uma trepadeira ou uma planta de cerca viva|Planta que sobe em muro ou pergolado, ou que serve de cerca.|f
+mato-tirado|planta|Diga algo que se tira de uma planta, sem ser fruta|Material, substância ou produto vindo de planta.|f
+mato-jardim|planta|Diga uma coisa usada para cuidar de planta ou de horta|Ferramenta, recipiente ou produto de jardinagem.|f
+mato-praia|mar|Diga uma coisa do mar que se acha na areia da praia|Ser vivo, resto ou material natural que a maré traz. Lixo não vale.|f
+mato-baleia|mar|Diga um mamífero que vive na água|Baleias, golfinhos, focas, peixes-boi, lontras e parentes.|f
+mato-abismo|mar|Diga um bicho que vive no fundo do mar|Animal do assoalho ou das águas profundas.|f
+mato-lago|mar|Diga um lago, lagoa ou represa pelo nome|Do Brasil ou do mundo, natural ou feito por gente.|f
+mato-cachoeira|mar|Diga uma cachoeira ou queda-d'água famosa|Cachoeira, salto ou catarata com nome próprio.|f
+mato-relevo|terra|Diga uma forma de relevo ou de paisagem|Tipo de formação da terra ou da água, como se aprende em geografia.|f
+mato-rocha|terra|Diga uma rocha ou um tipo de pedra que não é joia|Rocha ou pedra de construção, do chão ou de uso comum.|f
+mato-bioma|terra|Diga um bioma ou tipo de vegetação|Bioma, ecossistema ou formação vegetal, do Brasil ou do mundo.|f
+mato-gruta|terra|Diga uma gruta, caverna, chapada ou cânion pelo nome|Lugar natural com nome próprio, no Brasil ou fora.|f
+mato-polui|terra|Diga uma coisa que polui ou destrói a natureza|Poluente, resíduo ou ação que agride o ambiente.|f
+mato-ecologia|terra|Diga uma palavra de ecologia ou meio ambiente|Termo, conceito ou prática ligada à natureza e à preservação.|f
+mato-chuva|tempo|Diga um tipo de chuva, vento ou nuvem|Nome de chuva, de vento, de tempestade de vento ou de nuvem.|f
+mato-previsao|tempo|Diga uma palavra que aparece na previsão do tempo|Termo de meteorologia que se ouve no jornal.|f
+mato-astronomia|ceu|Diga uma palavra de astronomia|Tipo de astro, fenômeno, medida ou conceito do espaço.|f
+mato-fossil|prehistoria|Diga uma palavra ligada à pré-história ou a fósseis|Termo, era, achado, gente antiga ou objeto da pré-história.|f
+mato-megafauna|prehistoria|Diga um bicho pré-histórico que não era réptil|Animal extinto há muito tempo: mamífero, peixe, ave, inseto e outros.|f
+mato-profissao|terra|Diga uma profissão ligada à natureza ou aos bichos|Quem estuda, cuida, protege ou vive de plantas, bichos ou da terra.|f
